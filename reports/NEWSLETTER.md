@@ -1,54 +1,54 @@
-# Daily Newsletter — Sunday, November 29, 2026
-Generated at 08:48 PM
+# Daily Newsletter — Tuesday, December 01, 2026
+Generated at 02:56 AM
 
 ## Market Sentiment: Bullish
 
-**Strategy Signals:** 55 total &nbsp;·&nbsp; 🟢 25 Bullish &nbsp;·&nbsp; 🔴 30 Bearish
+**Strategy Signals:** 65 total &nbsp;·&nbsp; 🟢 29 Bullish &nbsp;·&nbsp; 🔴 36 Bearish
 
 ## Top Movers
 
 | Ticker | Name | Price | Change |
 |---|---|---|---|
-| **^VIX** | VIX (Fear Index) | $23.81 | 📉 -11.16% |
-| **SI=F** | Silver | $43.70 | 📈 +9.11% |
-| **NG=F** | Natural Gas | $3.49 | 📈 +6.79% |
-| **GC=F** | Gold | $3668.50 | 📈 +3.75% |
-| **XLK** | Tech (XLK) | $160.15 | 📈 +2.80% |
-| **^IXIC** | NASDAQ | $24129.50 | 📈 +2.31% |
-| **XLY** | Consumer Disc. (XLY) | $119.97 | 📈 +2.11% |
-| **SOL-USD** | Solana | $71.88 | 📈 +2.02% |
-| **^TNX** | 10-Year Treasury Yield | $4.94 | 📈 +1.82% |
-| **^TYX** | 30-Year Treasury Yield | $5.32 | 📈 +1.72% |
+| **^VIX** | VIX (Fear Index) | $21.96 | 📉 -7.77% |
+| **SOL-USD** | Solana | $73.44 | 📈 +2.94% |
+| **NG=F** | Natural Gas | $3.41 | 📉 -2.32% |
+| **ETH-USD** | Ethereum | $1686.16 | 📈 +1.90% |
+| **^IXIC** | NASDAQ | $24479.21 | 📈 +1.45% |
+| **XLK** | Tech (XLK) | $161.85 | 📈 +1.06% |
+| **XLE** | Energy (XLE) | $62.22 | 📈 +0.89% |
+| **XLI** | Industrials (XLI) | $166.95 | 📈 +0.84% |
+| **SI=F** | Silver | $43.50 | 📈 +0.77% |
+| **^GSPC** | S&P 500 | $7344.73 | 📈 +0.65% |
 
 ## Top Strategy Signals
 
 | Direction | Ticker | Strategy | Confidence | Win Rate |
 |---|---|---|---|---|
-| 🟢 BULLISH | **PLTR** | Vortex — Bullish | 80.9 | 68.2% |
-| 🟢 BULLISH | **AMD** | Stochastic (Full) — Oversold | 79.1 | 70.0% |
-| 🟢 BULLISH | **AMD** | VWAP Deviation — Oversold | 76.5 | 65.5% |
-| 🟢 BULLISH | **IWM** | OBV — Accumulation | 74.6 | 65.9% |
-| 🟢 BULLISH | **AAPL** | MACD Bullish Crossover | 65.0 | 57.9% |
-| 🟢 BULLISH | **IWM** | Parabolic SAR — Bullish | 59.5 | 52.2% |
-| 🟢 BULLISH | **PLTR** | OBV — Accumulation | 58.6 | 52.9% |
-| 🟢 BULLISH | **QQQ** | Parabolic SAR — Bullish | 55.9 | 69.6% |
-| 🟢 BULLISH | **UPRO** | VWAP Deviation — Oversold | 55.0 | 57.9% |
-| 🟢 BULLISH | **GC=F** | VWAP Deviation — Oversold | 53.9 | 61.3% |
-| 🟢 BULLISH | **XBI** | Supertrend — Bullish Flip | 53.7 | 60.0% |
-| 🟢 BULLISH | **AMD** | CCI — Extreme Oversold | 51.9 | 56.4% |
+| 🟢 BULLISH | **XLE** | Vortex — Bullish | 78.4 | 68.4% |
+| 🟢 BULLISH | **AMD** | VWAP Deviation — Oversold | 76.5 | 65.8% |
+| 🟢 BULLISH | **APP** | Aroon — Strong Uptrend | 72.4 | 58.3% |
+| 🟢 BULLISH | **NVDA** | MACD Bullish Crossover | 72.0 | 66.7% |
+| 🟢 BULLISH | **RKLB** | OBV — Accumulation | 71.0 | 57.7% |
+| 🟢 BULLISH | **CRWD** | Vortex — Bullish | 68.9 | 63.2% |
+| 🟢 BULLISH | **RIOT** | Parabolic SAR — Bullish | 61.8 | 64.0% |
+| 🟢 BULLISH | **MARA** | OBV — Accumulation | 58.9 | 60.0% |
+| 🟢 BULLISH | **APP** | Parabolic SAR — Bullish | 58.4 | 65.2% |
+| 🟢 BULLISH | **MARA** | MACD Bullish Crossover | 58.1 | 65.0% |
+| 🟢 BULLISH | **RKLB** | SMA 30 — Bullish Reclaim | 57.6 | 50.0% |
+| 🟢 BULLISH | **GC=F** | VWAP Deviation — Oversold | 55.9 | 62.5% |
 
 ## Latest News
 
-- [United States Lime & Minerals director sells $2.2M in stock](https://www.investing.com/news/insider-trading-news/united-states-lime--minerals-director-sells-22m-in-stock-93CH-5054707) — *Investing.com*
-- [Veeva Systems director Priscilla Hung sells $195,780 in stock](https://www.investing.com/news/insider-trading-news/veeva-systems-director-priscilla-hung-sells-195780-in-stock-93CH-5054697) — *Investing.com*
-- [Magnite director Paul Caine sells $117,650 in stock](https://www.investing.com/news/insider-trading-news/magnite-director-paul-caine-sells-117650-in-stock-93CH-5054696) — *Investing.com*
-- [GeneDx CFO Kevin Feeley sells $108,220 in company stock](https://www.investing.com/news/insider-trading-news/genedx-cfo-kevin-feeley-sells-108220-in-company-stock-93CH-5054695) — *Investing.com*
-- [Vivmark residential director Chris Carr sells $73,766 in company stock](https://www.investing.com/news/insider-trading-news/vivmark-residential-director-chris-carr-sells-73766-in-company-stock-93CH-5054694) — *Investing.com*
-- [Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction](https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html) — *CNBC Markets*
-- [Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington](https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html) — *CNBC Markets*
-- [Candou Holdings buys $2.2M in United States Lime & Minerals](https://www.investing.com/news/insider-trading-news/candou-holdings-buys-22m-in-united-states-lime--minerals-93CH-5054685) — *Investing.com*
-- [Avalo Therapeutics CFO sells $179,456 in stock](https://www.investing.com/news/insider-trading-news/avalo-therapeutics-cfo-sells-179456-in-stock-93CH-5054684) — *Investing.com*
-- [Armour Residential REIT chairman sells $564,417 in stock](https://www.investing.com/news/insider-trading-news/armour-residential-reit-chairman-sells-564417-in-stock-93CH-5054683) — *Investing.com*
+- [Earnings call transcript: Cango posts Q3 2026 revenue drop as AI starts monetizing](https://www.investing.com/news/transcripts/earnings-call-transcript-cango-posts-q3-2026-revenue-drop-as-ai-starts-monetizing-93CH-5057317) — *Investing.com*
+- [FAA says Airbus A220 jets cannot take off in freezing fog](https://www.investing.com/news/stock-market-news/faa-says-airbus-a220s-cannot-take-off-in-freezing-fog-5057030) — *Investing.com*
+- [Medline executive William Abrams sells $5 million in stock](https://www.investing.com/news/insider-trading-news/medline-executive-william-abrams-sells-5-million-in-stock-93CH-5057316) — *Investing.com*
+- [Nvidia names new compliance chief role reporting to Jensen Huang](https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html) — *CNBC Markets*
+- [NOW OR NEVER: InvestingPro under $1.75 a week (60% off)](https://www.investing.com/news/stock-market-news/now-or-never-investingpro-under-175-a-week-60-off-5057306) — *Investing.com*
+- [Canada detects AI-enabled cyber intrusion, may take public websites offline](https://www.investing.com/news/economy-news/canada-detects-aienabled-cyber-intrusion-may-take-public-websites-offline-5057294) — *Investing.com*
+- [Australian housing market suffers its worst downturn in four decades](https://www.investing.com/news/economy-news/australian-housing-market-suffers-its-worst-downturn-in-four-decades-5055702) — *Investing.com*
+- [Why is Akeso stock surging today?](https://www.investing.com/news/stock-market-news/why-is-akeso-stock-surging-today-93CH-5057295) — *Investing.com*
+- [Australia Q3 current account deficit widens more than expected](https://www.investing.com/news/economic-indicators/australia-q3-current-account-deficit-widens-more-than-expected-5057293) — *Investing.com*
+- [Akeso shares surge to nearly 7-week high after positive lung cancer trial data](https://www.investing.com/news/stock-market-news/akeso-shares-surge-to-nearly-7week-high-after-positive-lung-cancer-trial-data-5057292) — *Investing.com*
 
 ---
 *Investment Daily — Not financial advice.*

@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 205** &nbsp;·&nbsp; Updated: Nov 29 2026 08:48 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 207** &nbsp;·&nbsp; Updated: Dec 01 2026 02:56 AM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.24%** &nbsp; ($+6,283) |
-| SPY Benchmark | +2.90% &nbsp; ($+5,627 if 100% SPY) |
-| Alpha vs SPY | **+0.34%** &nbsp; ✅ Outperforming |
+| Portfolio P&L | **+3.26%** &nbsp; ($+6,331) |
+| SPY Benchmark | +3.55% &nbsp; ($+6,888 if 100% SPY) |
+| Alpha vs SPY | **-0.29%** &nbsp; ❌ Underperforming |
 | Total Capital | $194,000 |
-| Current Value | $200,283 |
+| Current Value | $200,331 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,346 | — | $+4,937 | +2.53% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,346 | — | $+4,985 | +2.55% |
 
 ## Daily Equity Curve
 
@@ -169,29 +169,29 @@
 
 ## Strategy Advisor
 
-_Evaluated Nov 29 2026 08:48 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 01 2026 02:56 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AMD** | Stochastic (Full) — Oversold — Score 79.1, Win Rate 70.0%, Avg 5d Return 4.47%, Max Drawdo… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **PLTR** | Vortex — Bullish — Score 80.9, Win Rate 68.2%, Avg 5d Return 3.29%, Max Drawdown -11.55%, … |
-| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **AAPL** | MACD Bullish Crossover — Score 65.0, Win Rate 57.9%, Avg 5d Return 0.9%, Max Drawdown -4.9… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **APP** | Aroon — Strong Uptrend — Score 72.4, Win Rate 58.3%, Avg 5d Return 2.92%, Max Drawdown -13… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **NVDA** | MACD Bullish Crossover — Score 72.0, Win Rate 66.7%, Avg 5d Return 1.36%, Max Drawdown -7.… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **RKLB** | OBV — Accumulation — Score 71.0, Win Rate 57.7%, Avg 5d Return 3.54%, Max Drawdown -16.55%… |
 
-### 🔍 NEW OPPORTUNITY — AMD
+### 🔍 NEW OPPORTUNITY — APP
 
-**Signal Analysis:** Stochastic (Full) — Oversold — Score 79.1, Win Rate 70.0%, Avg 5d Return 4.47%, Max Drawdown -14.17%, Sharpe 3.75. No conflicting bearish signals.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.
-
-### 🔍 NEW OPPORTUNITY — PLTR
-
-**Signal Analysis:** Vortex — Bullish — Score 80.9, Win Rate 68.2%, Avg 5d Return 3.29%, Max Drawdown -11.55%, Sharpe 2.76. 1 minor bearish signal(s), max confidence 55.5.
+**Signal Analysis:** Aroon — Strong Uptrend — Score 72.4, Win Rate 58.3%, Avg 5d Return 2.92%, Max Drawdown -13.68%, Sharpe 2.52. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.
 
-### 🔍 NEW OPPORTUNITY — AAPL
+### 🔍 NEW OPPORTUNITY — NVDA
 
-**Signal Analysis:** MACD Bullish Crossover — Score 65.0, Win Rate 57.9%, Avg 5d Return 0.9%, Max Drawdown -4.9%, Sharpe 1.7. No conflicting bearish signals.
+**Signal Analysis:** MACD Bullish Crossover — Score 72.0, Win Rate 66.7%, Avg 5d Return 1.36%, Max Drawdown -7.48%, Sharpe 2.21. No conflicting bearish signals.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.
+
+### 🔍 NEW OPPORTUNITY — RKLB
+
+**Signal Analysis:** OBV — Accumulation — Score 71.0, Win Rate 57.7%, Avg 5d Return 3.54%, Max Drawdown -16.55%, Sharpe 2.2. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.
 
