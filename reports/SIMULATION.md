@@ -1,5 +1,5 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 208** &nbsp;·&nbsp; Updated: Dec 02 2026 11:06 AM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 208** &nbsp;·&nbsp; Updated: Dec 02 2026 11:29 AM
 
 ## Performance Summary
 
@@ -167,10 +167,11 @@
 | 2026-11-26 | 📈 +3.20% | +1.26% | ✅ +1.94% |
 | 2026-11-27 | 📈 +3.21% | +2.90% | ✅ +0.31% |
 | 2026-12-01 | 📈 +3.26% | +3.55% | ❌ -0.29% |
+| 2026-12-02 | 📈 +3.28% | +4.42% | ❌ -1.14% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 02 2026 11:06 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 02 2026 11:29 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
