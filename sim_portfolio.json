@@ -1352,33 +1352,33 @@
   "recommendations": [
     {
       "action": "NEW_OPPORTUNITY",
-      "ticker": "APP",
+      "ticker": "META",
       "priority": "high",
-      "reason": "Aroon \u2014 Strong Uptrend \u2014 Score 72.4, Win Rate 58.3%, Avg 5d Return 2.92%, Max Drawdown -13.68%, Sharpe 2.52. No conflicting bearish signals.",
+      "reason": "Supertrend \u2014 Bullish Flip \u2014 Score 80.0, Win Rate 71.4%, Avg 5d Return 4.18%, Max Drawdown -1.5%, Sharpe 6.68. No conflicting bearish signals.",
       "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.",
       "suggested_allocation": 30000,
       "is_crypto": false
     },
     {
       "action": "NEW_OPPORTUNITY",
-      "ticker": "NVDA",
+      "ticker": "RIOT",
       "priority": "high",
-      "reason": "MACD Bullish Crossover \u2014 Score 72.0, Win Rate 66.7%, Avg 5d Return 1.36%, Max Drawdown -7.48%, Sharpe 2.21. No conflicting bearish signals.",
+      "reason": "Chaikin Money Flow \u2014 Bullish \u2014 Score 71.9, Win Rate 60.7%, Avg 5d Return 3.31%, Max Drawdown -61.12%, Sharpe 2.14. No conflicting bearish signals.",
       "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.",
       "suggested_allocation": 30000,
       "is_crypto": false
     },
     {
       "action": "NEW_OPPORTUNITY",
-      "ticker": "RKLB",
-      "priority": "high",
-      "reason": "OBV \u2014 Accumulation \u2014 Score 71.0, Win Rate 57.7%, Avg 5d Return 3.54%, Max Drawdown -16.55%, Sharpe 2.2. No conflicting bearish signals.",
+      "ticker": "PLTR",
+      "priority": "medium",
+      "reason": "TRIX \u2014 Bullish Cross \u2014 Score 68.4, Win Rate 71.4%, Avg 5d Return 1.86%, Max Drawdown -19.53%, Sharpe 1.57. No conflicting bearish signals.",
       "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.",
       "suggested_allocation": 30000,
       "is_crypto": false
     }
   ],
-  "recommendations_updated": "2026-12-01T03:23:14.496139",
+  "recommendations_updated": "2026-12-02T11:06:04.294854",
   "trade_log": [
     {
       "action": "SELL",
