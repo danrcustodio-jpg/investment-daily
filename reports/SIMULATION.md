@@ -1,13 +1,13 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 209** &nbsp;·&nbsp; Updated: Dec 03 2026 03:14 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 209** &nbsp;·&nbsp; Updated: Dec 03 2026 03:25 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
 | Portfolio P&L | **+3.29%** &nbsp; ($+6,379) |
-| SPY Benchmark | +3.89% &nbsp; ($+7,551 if 100% SPY) |
-| Alpha vs SPY | **-0.60%** &nbsp; ❌ Underperforming |
+| SPY Benchmark | +3.88% &nbsp; ($+7,524 if 100% SPY) |
+| Alpha vs SPY | **-0.59%** &nbsp; ❌ Underperforming |
 | Total Capital | $194,000 |
 | Current Value | $200,379 |
 
@@ -168,16 +168,17 @@
 | 2026-11-27 | 📈 +3.21% | +2.90% | ✅ +0.31% |
 | 2026-12-01 | 📈 +3.26% | +3.55% | ❌ -0.29% |
 | 2026-12-02 | 📈 +3.28% | +4.42% | ❌ -1.14% |
+| 2026-12-03 | 📈 +3.29% | +3.89% | ❌ -0.60% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 03 2026 03:14 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 03 2026 03:25 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AMZN** | Awesome Oscillator — Bullish Zero Line — Score 81.2, Win Rate 66.7%, Avg 5d Return 2.33%, … |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **MSFT** | RSI Oversold — Score 83.2, Win Rate 76.0%, Avg 5d Return 2.91%, Max Drawdown -4.15%, Sharp… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **RIOT** | Chaikin Money Flow — Bullish — Score 71.9, Win Rate 60.7%, Avg 5d Return 3.31%, Max Drawdo… |
-| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **RKLB** | TRIX — Bullish Cross — Score 60.4, Win Rate 53.8%, Avg 5d Return 3.51%, Max Drawdown -16.6… |
 
 ### 🔍 NEW OPPORTUNITY — AMZN
 
@@ -185,15 +186,15 @@ _Evaluated Dec 03 2026 03:14 PM · Tax rates: 32% short-term / 15% long-term · 
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.
 
-### 🔍 NEW OPPORTUNITY — RIOT
+### 🔍 NEW OPPORTUNITY — MSFT
 
-**Signal Analysis:** Chaikin Money Flow — Bullish — Score 71.9, Win Rate 60.7%, Avg 5d Return 3.31%, Max Drawdown -61.12%, Sharpe 2.14. No conflicting bearish signals.
+**Signal Analysis:** RSI Oversold — Score 83.2, Win Rate 76.0%, Avg 5d Return 2.91%, Max Drawdown -4.15%, Sharpe 5.3. 2 minor bearish signal(s), max confidence 76.7.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.
 
-### 🔍 NEW OPPORTUNITY — RKLB
+### 🔍 NEW OPPORTUNITY — RIOT
 
-**Signal Analysis:** TRIX — Bullish Cross — Score 60.4, Win Rate 53.8%, Avg 5d Return 3.51%, Max Drawdown -16.62%, Sharpe 2.1. No conflicting bearish signals.
+**Signal Analysis:** Chaikin Money Flow — Bullish — Score 71.9, Win Rate 60.7%, Avg 5d Return 3.31%, Max Drawdown -61.12%, Sharpe 2.14. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.
 
