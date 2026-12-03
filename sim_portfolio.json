@@ -1361,9 +1361,9 @@
   "recommendations": [
     {
       "action": "NEW_OPPORTUNITY",
-      "ticker": "META",
+      "ticker": "AMZN",
       "priority": "high",
-      "reason": "Supertrend \u2014 Bullish Flip \u2014 Score 80.0, Win Rate 71.4%, Avg 5d Return 4.18%, Max Drawdown -1.5%, Sharpe 6.68. No conflicting bearish signals.",
+      "reason": "Awesome Oscillator \u2014 Bullish Zero Line \u2014 Score 81.2, Win Rate 66.7%, Avg 5d Return 2.33%, Max Drawdown -5.97%, Sharpe 2.82. No conflicting bearish signals.",
       "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.",
       "suggested_allocation": 30000,
       "is_crypto": false
@@ -1379,15 +1379,15 @@
     },
     {
       "action": "NEW_OPPORTUNITY",
-      "ticker": "PLTR",
+      "ticker": "RKLB",
       "priority": "medium",
-      "reason": "TRIX \u2014 Bullish Cross \u2014 Score 68.4, Win Rate 71.4%, Avg 5d Return 1.86%, Max Drawdown -19.53%, Sharpe 1.57. No conflicting bearish signals.",
+      "reason": "TRIX \u2014 Bullish Cross \u2014 Score 60.4, Win Rate 53.8%, Avg 5d Return 3.51%, Max Drawdown -16.62%, Sharpe 2.1. No conflicting bearish signals.",
       "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.",
       "suggested_allocation": 30000,
       "is_crypto": false
     }
   ],
-  "recommendations_updated": "2026-12-02T11:29:14.504649",
+  "recommendations_updated": "2026-12-03T15:14:03.784598",
   "trade_log": [
     {
       "action": "SELL",

@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 208** &nbsp;·&nbsp; Updated: Dec 02 2026 11:29 AM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 209** &nbsp;·&nbsp; Updated: Dec 03 2026 03:14 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.28%** &nbsp; ($+6,355) |
-| SPY Benchmark | +4.42% &nbsp; ($+8,568 if 100% SPY) |
-| Alpha vs SPY | **-1.14%** &nbsp; ❌ Underperforming |
+| Portfolio P&L | **+3.29%** &nbsp; ($+6,379) |
+| SPY Benchmark | +3.89% &nbsp; ($+7,551 if 100% SPY) |
+| Alpha vs SPY | **-0.60%** &nbsp; ❌ Underperforming |
 | Total Capital | $194,000 |
-| Current Value | $200,355 |
+| Current Value | $200,379 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,346 | — | $+5,009 | +2.56% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,346 | — | $+5,033 | +2.58% |
 
 ## Daily Equity Curve
 
@@ -171,17 +171,17 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 02 2026 11:29 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 03 2026 03:14 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **META** | Supertrend — Bullish Flip — Score 80.0, Win Rate 71.4%, Avg 5d Return 4.18%, Max Drawdown … |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AMZN** | Awesome Oscillator — Bullish Zero Line — Score 81.2, Win Rate 66.7%, Avg 5d Return 2.33%, … |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **RIOT** | Chaikin Money Flow — Bullish — Score 71.9, Win Rate 60.7%, Avg 5d Return 3.31%, Max Drawdo… |
-| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **PLTR** | TRIX — Bullish Cross — Score 68.4, Win Rate 71.4%, Avg 5d Return 1.86%, Max Drawdown -19.5… |
+| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **RKLB** | TRIX — Bullish Cross — Score 60.4, Win Rate 53.8%, Avg 5d Return 3.51%, Max Drawdown -16.6… |
 
-### 🔍 NEW OPPORTUNITY — META
+### 🔍 NEW OPPORTUNITY — AMZN
 
-**Signal Analysis:** Supertrend — Bullish Flip — Score 80.0, Win Rate 71.4%, Avg 5d Return 4.18%, Max Drawdown -1.5%, Sharpe 6.68. No conflicting bearish signals.
+**Signal Analysis:** Awesome Oscillator — Bullish Zero Line — Score 81.2, Win Rate 66.7%, Avg 5d Return 2.33%, Max Drawdown -5.97%, Sharpe 2.82. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.
 
@@ -191,9 +191,9 @@ _Evaluated Dec 02 2026 11:29 AM · Tax rates: 32% short-term / 15% long-term · 
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.
 
-### 🔍 NEW OPPORTUNITY — PLTR
+### 🔍 NEW OPPORTUNITY — RKLB
 
-**Signal Analysis:** TRIX — Bullish Cross — Score 68.4, Win Rate 71.4%, Avg 5d Return 1.86%, Max Drawdown -19.53%, Sharpe 1.57. No conflicting bearish signals.
+**Signal Analysis:** TRIX — Bullish Cross — Score 60.4, Win Rate 53.8%, Avg 5d Return 3.51%, Max Drawdown -16.62%, Sharpe 2.1. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.
 
