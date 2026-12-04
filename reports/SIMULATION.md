@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 209** &nbsp;·&nbsp; Updated: Dec 03 2026 03:25 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 210** &nbsp;·&nbsp; Updated: Dec 04 2026 08:45 AM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.29%** &nbsp; ($+6,379) |
-| SPY Benchmark | +3.88% &nbsp; ($+7,524 if 100% SPY) |
-| Alpha vs SPY | **-0.59%** &nbsp; ❌ Underperforming |
+| Portfolio P&L | **+3.30%** &nbsp; ($+6,403) |
+| SPY Benchmark | +4.43% &nbsp; ($+8,604 if 100% SPY) |
+| Alpha vs SPY | **-1.13%** &nbsp; ❌ Underperforming |
 | Total Capital | $194,000 |
-| Current Value | $200,379 |
+| Current Value | $200,403 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,346 | — | $+5,033 | +2.58% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,346 | — | $+5,058 | +2.59% |
 
 ## Daily Equity Curve
 
@@ -169,16 +169,17 @@
 | 2026-12-01 | 📈 +3.26% | +3.55% | ❌ -0.29% |
 | 2026-12-02 | 📈 +3.28% | +4.42% | ❌ -1.14% |
 | 2026-12-03 | 📈 +3.29% | +3.89% | ❌ -0.60% |
+| 2026-12-04 | 📈 +3.30% | +4.43% | ❌ -1.13% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 03 2026 03:25 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 04 2026 08:45 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AMZN** | Awesome Oscillator — Bullish Zero Line — Score 81.2, Win Rate 66.7%, Avg 5d Return 2.33%, … |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **MSFT** | RSI Oversold — Score 83.2, Win Rate 76.0%, Avg 5d Return 2.91%, Max Drawdown -4.15%, Sharp… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **RIOT** | Chaikin Money Flow — Bullish — Score 71.9, Win Rate 60.7%, Avg 5d Return 3.31%, Max Drawdo… |
+| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **ATOM-USD** | Keltner — Lower Channel Touch — Score 66.5, Win Rate 61.4%, Avg 5d Return 2.58%, Max Drawd… |
 
 ### 🔍 NEW OPPORTUNITY — AMZN
 
@@ -188,15 +189,15 @@ _Evaluated Dec 03 2026 03:25 PM · Tax rates: 32% short-term / 15% long-term · 
 
 ### 🔍 NEW OPPORTUNITY — MSFT
 
-**Signal Analysis:** RSI Oversold — Score 83.2, Win Rate 76.0%, Avg 5d Return 2.91%, Max Drawdown -4.15%, Sharpe 5.3. 2 minor bearish signal(s), max confidence 76.7.
+**Signal Analysis:** RSI Oversold — Score 83.2, Win Rate 76.0%, Avg 5d Return 2.91%, Max Drawdown -4.15%, Sharpe 5.3. 1 minor bearish signal(s), max confidence 76.7.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.
 
-### 🔍 NEW OPPORTUNITY — RIOT
+### 🔍 NEW OPPORTUNITY — ATOM-USD
 
-**Signal Analysis:** Chaikin Money Flow — Bullish — Score 71.9, Win Rate 60.7%, Avg 5d Return 3.31%, Max Drawdown -61.12%, Sharpe 2.14. No conflicting bearish signals.
+**Signal Analysis:** Keltner — Lower Channel Touch — Score 66.5, Win Rate 61.4%, Avg 5d Return 2.58%, Max Drawdown -49.63%, Sharpe 2.09. No conflicting bearish signals.
 
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,346 deployable. Entry slippage est. $25.
 
 ## Position Rationale
 
