@@ -1,13 +1,13 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 210** &nbsp;·&nbsp; Updated: Dec 04 2026 08:45 AM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 210** &nbsp;·&nbsp; Updated: Dec 04 2026 09:06 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
 | Portfolio P&L | **+3.30%** &nbsp; ($+6,403) |
-| SPY Benchmark | +4.43% &nbsp; ($+8,604 if 100% SPY) |
-| Alpha vs SPY | **-1.13%** &nbsp; ❌ Underperforming |
+| SPY Benchmark | +2.87% &nbsp; ($+5,561 if 100% SPY) |
+| Alpha vs SPY | **+0.43%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
 | Current Value | $200,403 |
 
@@ -173,31 +173,31 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 04 2026 08:45 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 04 2026 09:06 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AMZN** | Awesome Oscillator — Bullish Zero Line — Score 81.2, Win Rate 66.7%, Avg 5d Return 2.33%, … |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **MSFT** | RSI Oversold — Score 83.2, Win Rate 76.0%, Avg 5d Return 2.91%, Max Drawdown -4.15%, Sharp… |
-| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **ATOM-USD** | Keltner — Lower Channel Touch — Score 66.5, Win Rate 61.4%, Avg 5d Return 2.58%, Max Drawd… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | RSI Oversold — Score 72.8, Win Rate 61.7%, Avg 5d Return 7.04%, Max Drawdown -56.68%, Shar… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **IONQ** | PPO — Bullish Cross — Score 85.9, Win Rate 82.4%, Avg 5d Return 11.62%, Max Drawdown -4.05… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **SPY** | PPO — Bullish Cross — Score 74.4, Win Rate 70.6%, Avg 5d Return 0.7%, Max Drawdown -3.19%,… |
 
-### 🔍 NEW OPPORTUNITY — AMZN
+### 🔍 NEW OPPORTUNITY — AERO-USD
 
-**Signal Analysis:** Awesome Oscillator — Bullish Zero Line — Score 81.2, Win Rate 66.7%, Avg 5d Return 2.33%, Max Drawdown -5.97%, Sharpe 2.82. No conflicting bearish signals.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.
-
-### 🔍 NEW OPPORTUNITY — MSFT
-
-**Signal Analysis:** RSI Oversold — Score 83.2, Win Rate 76.0%, Avg 5d Return 2.91%, Max Drawdown -4.15%, Sharpe 5.3. 1 minor bearish signal(s), max confidence 76.7.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.
-
-### 🔍 NEW OPPORTUNITY — ATOM-USD
-
-**Signal Analysis:** Keltner — Lower Channel Touch — Score 66.5, Win Rate 61.4%, Avg 5d Return 2.58%, Max Drawdown -49.63%, Sharpe 2.09. No conflicting bearish signals.
+**Signal Analysis:** RSI Oversold — Score 72.8, Win Rate 61.7%, Avg 5d Return 7.04%, Max Drawdown -56.68%, Sharpe 3.06. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,346 deployable. Entry slippage est. $25.
+
+### 🔍 NEW OPPORTUNITY — IONQ
+
+**Signal Analysis:** PPO — Bullish Cross — Score 85.9, Win Rate 82.4%, Avg 5d Return 11.62%, Max Drawdown -4.05%, Sharpe 7.93. 1 minor bearish signal(s), max confidence 62.2.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.
+
+### 🔍 NEW OPPORTUNITY — SPY
+
+**Signal Analysis:** PPO — Bullish Cross — Score 74.4, Win Rate 70.6%, Avg 5d Return 0.7%, Max Drawdown -3.19%, Sharpe 2.23. No conflicting bearish signals.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.
 
 ## Position Rationale
 

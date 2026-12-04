@@ -1,54 +1,54 @@
-# Daily Newsletter — Thursday, December 03, 2026
-Generated at 03:14 PM
+# Daily Newsletter — Friday, December 04, 2026
+Generated at 09:06 PM
 
 ## Market Sentiment: Bearish
 
-**Strategy Signals:** 67 total &nbsp;·&nbsp; 🟢 27 Bullish &nbsp;·&nbsp; 🔴 40 Bearish
+**Strategy Signals:** 58 total &nbsp;·&nbsp; 🟢 26 Bullish &nbsp;·&nbsp; 🔴 32 Bearish
 
 ## Top Movers
 
 | Ticker | Name | Price | Change |
 |---|---|---|---|
-| **BTC-USD** | Bitcoin | $52855.26 | 📉 -10.21% |
-| **SOL-USD** | Solana | $66.40 | 📉 -5.74% |
-| **^VIX** | VIX (Fear Index) | $19.41 | 📈 +5.60% |
-| **SI=F** | Silver | $46.47 | 📈 +5.04% |
-| **ETH-USD** | Ethereum | $1579.05 | 📉 -4.01% |
-| **GC=F** | Gold | $3786.30 | 📈 +2.90% |
-| **CL=F** | Crude Oil | $84.72 | 📉 -2.61% |
-| **XLF** | Financials (XLF) | $56.26 | 📉 -1.67% |
-| **XLE** | Energy (XLE) | $63.08 | 📉 -0.88% |
-| **XLY** | Consumer Disc. (XLY) | $120.32 | 📉 -0.86% |
+| **^VIX** | VIX (Fear Index) | $21.76 | 📈 +17.88% |
+| **SOL-USD** | Solana | $62.06 | 📉 -9.79% |
+| **BTC-USD** | Bitcoin | $48454.91 | 📉 -8.16% |
+| **ETH-USD** | Ethereum | $1527.90 | 📉 -5.16% |
+| **XLK** | Tech (XLK) | $160.76 | 📉 -3.79% |
+| **NG=F** | Natural Gas | $3.56 | 📉 -2.71% |
+| **^IXIC** | NASDAQ | $24186.78 | 📉 -2.37% |
+| **XLV** | Healthcare (XLV) | $185.36 | 📈 +1.56% |
+| **VOO** | S&P 500 (VOO) | $669.27 | 📉 -1.50% |
+| **^GSPC** | S&P 500 | $7297.07 | 📉 -1.47% |
 
 ## Top Strategy Signals
 
 | Direction | Ticker | Strategy | Confidence | Win Rate |
 |---|---|---|---|---|
-| 🟢 BULLISH | **AMZN** | Awesome Oscillator — Bullish Zero Line | 81.2 | 66.7% |
-| 🟢 BULLISH | **CRWD** | Aroon — Strong Uptrend | 73.3 | 61.5% |
-| 🟢 BULLISH | **RIOT** | Chaikin Money Flow — Bullish | 71.9 | 60.7% |
-| 🟢 BULLISH | **ARKK** | TRIX — Bullish Cross | 69.6 | 61.5% |
-| 🟢 BULLISH | **CRWD** | TRIX — Bullish Cross | 69.4 | 57.1% |
-| 🟢 BULLISH | **CRWD** | Vortex — Bullish | 69.2 | 63.2% |
-| 🟢 BULLISH | **ARKK** | PPO — Bullish Cross | 67.5 | 72.2% |
-| 🟢 BULLISH | **RKLB** | TRIX — Bullish Cross | 60.4 | 53.8% |
-| 🟢 BULLISH | **IONQ** | Supertrend — Bullish Flip | 59.4 | 57.1% |
-| 🟢 BULLISH | **CRWD** | EMA 9/21 — Bullish Cross | 57.8 | 50.0% |
-| 🟢 BULLISH | **XBI** | CCI — Extreme Oversold | 53.0 | 57.9% |
-| 🟢 BULLISH | **IWM** | TRIX — Bullish Cross | 52.6 | 64.3% |
+| 🟢 BULLISH | **IONQ** | PPO — Bullish Cross | 85.9 | 82.4% |
+| 🟢 BULLISH | **MSFT** | RSI Oversold | 83.1 | 76.9% |
+| 🟢 BULLISH | **IWM** | Awesome Oscillator — Bullish Zero Line | 80.0 | 66.7% |
+| 🟢 BULLISH | **AMD** | VWAP Deviation — Oversold | 77.2 | 66.9% |
+| 🟢 BULLISH | **VOO** | PPO — Bullish Cross | 74.7 | 70.6% |
+| 🟢 BULLISH | **SPY** | PPO — Bullish Cross | 74.4 | 70.6% |
+| 🟢 BULLISH | **AERO-USD** | RSI Oversold | 72.8 | 61.7% |
+| 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 70.3 | 60.4% |
+| 🟢 BULLISH | **ATOM-USD** | Keltner — Lower Channel Touch | 66.5 | 61.4% |
+| 🟢 BULLISH | **AERO-USD** | Keltner — Lower Channel Touch | 63.8 | 52.6% |
+| 🟢 BULLISH | **LINK-USD** | RSI Oversold | 56.8 | 54.0% |
+| 🟢 BULLISH | **VOO** | TRIX — Bullish Cross | 53.5 | 50.0% |
 
 ## Latest News
 
-- [Newport Exploration reports  results](https://seekingalpha.com/news/4679205-newport-exploration-reports-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’](https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories) — *MarketWatch*
-- [Coinbase backs off 9% as bitcoin selloff deepens amid AI-driven encryption fears](https://seekingalpha.com/news/4679185-coinbase-backs-off-9-as-bitcoin-selloff-deepens-amid-ai-driven-encryption-fears?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [J&J posts late-stage trial win for drug-releasing platform in bladder cancer](https://seekingalpha.com/news/4679194-jj-bladder-cancer-treatment-succeeds-study?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Tetra Tech wins $1.4B, eight-year NASA purchase agreement](https://seekingalpha.com/news/4679168-tetra-tech-wins-14b-eight-year-nasa-purchase-agreement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Why is Lumentum stock surging today?](https://www.investing.com/news/stock-market-news/why-is-lumentum-stock-surging-today-93CH-5064907) — *Investing.com*
-- [Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?](https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories) — *MarketWatch*
-- [AZIO AI receives $4.4M more in GPU cloud contract deposits](https://www.investing.com/news/company-news/azio-ai-receives-44m-more-in-gpu-cloud-contract-deposits-93CH-5064905) — *Investing.com*
-- [Salesforce drops 11% amid below-consensus Q4 outlook](https://seekingalpha.com/news/4679186-salesforce-drops-11-percent-amid-below-consensus-q4-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Lobo Technologies regains compliance with Nasdaq](https://seekingalpha.com/news/4679191-lobo-technologies-regains-compliance-with-nasdaq?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [CFTC finalizes rules for reviewing prediction-market event contracts](https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html) — *CNBC Markets*
+- [Crescent Biopharma closes $287.5M public offering of shares](https://www.investing.com/news/company-news/crescent-biopharma-closes-2875m-public-offering-of-shares-93CH-5067990) — *Investing.com*
+- [Graco Inc. raises dividend by 5.1% to $0.31](https://seekingalpha.com/news/4679717-graco-inc-raises-dividend-by-51-to-031?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [L.B. Foster CEO John Kasel sells $196,850 in company stock](https://www.investing.com/news/insider-trading-news/lb-foster-ceo-john-kasel-sells-196850-in-company-stock-93CH-5067983) — *Investing.com*
+- [Global Partners LP stock hits 52-week low at 39.56 USD](https://www.investing.com/news/company-news/global-partners-lp-stock-hits-52week-low-at-3956-usd-93CH-5067975) — *Investing.com*
+- [Popular 6.125% Cumulative Monthly Income Trust Preferred Securities declares $0.1276 dividend](https://seekingalpha.com/news/4679715-popular-6_125-percent-cumulative-monthly-income-trust-preferred-securities-declares-0_1276?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Popular 6.375 PFD A shares declares $0.1328 dividend](https://seekingalpha.com/news/4679714-popular-6_375-pfd-a-shares-declares-0_1328-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Bitcoin faces a race against time to prepare for quantum threat](https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html) — *CNBC Markets*
+- [PACCAR upgraded, WAB cut at Jefferies; Caterpillar remains top machinery pick](https://seekingalpha.com/news/4679703-paccar-upgraded-wab-cut-at-jefferies-caterpillar-remains-top-machinery-pick?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [OpenAI tells employees it must ‘lean into the pressures’ of being public company](https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html) — *CNBC Markets*
 
 ---
 *Investment Daily — Not financial advice.*
