@@ -1,21 +1,22 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 210** &nbsp;·&nbsp; Updated: Dec 04 2026 09:06 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 210** &nbsp;·&nbsp; Updated: Dec 04 2026 09:17 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.30%** &nbsp; ($+6,403) |
+| Portfolio P&L | **+2.88%** &nbsp; ($+5,596) |
 | SPY Benchmark | +2.87% &nbsp; ($+5,561 if 100% SPY) |
-| Alpha vs SPY | **+0.43%** &nbsp; ✅ Outperforming |
+| Alpha vs SPY | **+0.02%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $200,403 |
+| Current Value | $199,596 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,346 | — | $+5,058 | +2.59% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $165,316 | — | $+4,280 | +2.59% |
+| **SPY** | SPY | ✅ OPEN | $30,000 | $728.08 | $-0 | -0.00% |
 
 ## Daily Equity Curve
 
@@ -169,40 +170,51 @@
 | 2026-12-01 | 📈 +3.26% | +3.55% | ❌ -0.29% |
 | 2026-12-02 | 📈 +3.28% | +4.42% | ❌ -1.14% |
 | 2026-12-03 | 📈 +3.29% | +3.89% | ❌ -0.60% |
-| 2026-12-04 | 📈 +3.30% | +4.43% | ❌ -1.13% |
+| 2026-12-04 | 📈 +2.88% | +2.87% | ✅ +0.02% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 04 2026 09:06 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 04 2026 09:17 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | RSI Oversold — Score 72.8, Win Rate 61.7%, Avg 5d Return 7.04%, Max Drawdown -56.68%, Shar… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AMD** | VWAP Deviation — Oversold — Score 77.2, Win Rate 66.9%, Avg 5d Return 3.22%, Max Drawdown … |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **IONQ** | PPO — Bullish Cross — Score 85.9, Win Rate 82.4%, Avg 5d Return 11.62%, Max Drawdown -4.05… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **SPY** | PPO — Bullish Cross — Score 74.4, Win Rate 70.6%, Avg 5d Return 0.7%, Max Drawdown -3.19%,… |
+| 🟢 LOW | ✅ HOLD | **SPY** | Signal still net bullish (3 bull score 1.17 vs 0 bear score 0.00). Gross P&L: $0. Holding … |
 
 ### 🔍 NEW OPPORTUNITY — AERO-USD
 
 **Signal Analysis:** RSI Oversold — Score 72.8, Win Rate 61.7%, Avg 5d Return 7.04%, Max Drawdown -56.68%, Sharpe 3.06. No conflicting bearish signals.
 
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,346 deployable. Entry slippage est. $25.
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $165,316 deployable. Entry slippage est. $25.
+
+### 🔍 NEW OPPORTUNITY — AMD
+
+**Signal Analysis:** VWAP Deviation — Oversold — Score 77.2, Win Rate 66.9%, Avg 5d Return 3.22%, Max Drawdown -23.65%, Sharpe 2.97. No conflicting bearish signals.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $165,316 deployable. Entry slippage est. $30.
 
 ### 🔍 NEW OPPORTUNITY — IONQ
 
 **Signal Analysis:** PPO — Bullish Cross — Score 85.9, Win Rate 82.4%, Avg 5d Return 11.62%, Max Drawdown -4.05%, Sharpe 7.93. 1 minor bearish signal(s), max confidence 62.2.
 
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $165,316 deployable. Entry slippage est. $30.
 
-### 🔍 NEW OPPORTUNITY — SPY
+### ✅ HOLD — SPY
 
-**Signal Analysis:** PPO — Bullish Cross — Score 74.4, Win Rate 70.6%, Avg 5d Return 0.7%, Max Drawdown -3.19%, Sharpe 2.23. No conflicting bearish signals.
+**Signal Analysis:** Signal still net bullish (3 bull score 1.17 vs 0 bear score 0.00). Gross P&L: $0. Holding avoids $0 in taxes.
 
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.
+**Tax & Cost:** Held 0 days (short-term). Exiting now costs $0 tax + $30 slippage = $30 total friction.
 
 ## Position Rationale
 
-### CASH — $195,346 (62%)
+### CASH — $165,316 (62%)
 > SPY & QQQ both showing highest-confidence bearish signals. Holding 62% in T-Bills (~4.5% APY) until pullback confirmed.
+
+### SPY — SPY
+**Signal:** Strategy signal &nbsp; **Confidence:** None &nbsp; **Win Rate:** None% &nbsp; **Entry:** $728.08
+> PPO — Bullish Cross — Score 74.4, Win Rate 70.6%, Avg 5d Return 0.7%, Max Drawdown -3.19%, Sharpe 2.23. No conflicting bearish signals.
 
 ---
 *Simulated portfolio for educational purposes. Not financial advice.*

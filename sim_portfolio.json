@@ -5,12 +5,26 @@
   "positions": {
     "CASH": {
       "name": "Cash / Money Market",
-      "allocation": 195345.74,
+      "allocation": 165315.74,
       "type": "cash",
       "annual_rate": 0.045,
       "rationale": "SPY & QQQ both showing highest-confidence bearish signals. Holding 62% in T-Bills (~4.5% APY) until pullback confirmed.",
       "status": "open",
       "triggered_date": null
+    },
+    "SPY": {
+      "name": "SPY",
+      "allocation": 30000.0,
+      "type": "market",
+      "entry_price": 728.0800170898438,
+      "shares": 41.204262,
+      "signal": "Strategy signal",
+      "confidence": null,
+      "win_rate": null,
+      "sharpe": null,
+      "rationale": "PPO \u2014 Bullish Cross \u2014 Score 74.4, Win Rate 70.6%, Avg 5d Return 0.7%, Max Drawdown -3.19%, Sharpe 2.23. No conflicting bearish signals.",
+      "status": "open",
+      "triggered_date": "2026-12-04"
     }
   },
   "benchmark": {
@@ -1368,11 +1382,11 @@
     },
     {
       "date": "2026-12-04",
-      "total_value": 200403.32,
-      "portfolio_pnl": 3.301,
-      "benchmark_pnl": 4.435,
+      "total_value": 199595.83,
+      "portfolio_pnl": 2.884,
+      "benchmark_pnl": 2.867,
       "prices": {
-        "SPY": 739.1799926757812
+        "SPY": 728.0800170898438
       }
     }
   ],
@@ -1382,30 +1396,37 @@
       "ticker": "AERO-USD",
       "priority": "high",
       "reason": "RSI Oversold \u2014 Score 72.8, Win Rate 61.7%, Avg 5d Return 7.04%, Max Drawdown -56.68%, Sharpe 3.06. No conflicting bearish signals.",
-      "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$25,000 of $195,346 deployable. Entry slippage est. $25.",
+      "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$25,000 of $165,316 deployable. Entry slippage est. $25.",
       "suggested_allocation": 25000,
       "is_crypto": true
+    },
+    {
+      "action": "NEW_OPPORTUNITY",
+      "ticker": "AMD",
+      "priority": "high",
+      "reason": "VWAP Deviation \u2014 Oversold \u2014 Score 77.2, Win Rate 66.9%, Avg 5d Return 3.22%, Max Drawdown -23.65%, Sharpe 2.97. No conflicting bearish signals.",
+      "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $165,316 deployable. Entry slippage est. $30.",
+      "suggested_allocation": 30000,
+      "is_crypto": false
     },
     {
       "action": "NEW_OPPORTUNITY",
       "ticker": "IONQ",
       "priority": "high",
       "reason": "PPO \u2014 Bullish Cross \u2014 Score 85.9, Win Rate 82.4%, Avg 5d Return 11.62%, Max Drawdown -4.05%, Sharpe 7.93. 1 minor bearish signal(s), max confidence 62.2.",
-      "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.",
+      "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $165,316 deployable. Entry slippage est. $30.",
       "suggested_allocation": 30000,
       "is_crypto": false
     },
     {
-      "action": "NEW_OPPORTUNITY",
+      "action": "HOLD",
       "ticker": "SPY",
-      "priority": "high",
-      "reason": "PPO \u2014 Bullish Cross \u2014 Score 74.4, Win Rate 70.6%, Avg 5d Return 0.7%, Max Drawdown -3.19%, Sharpe 2.23. No conflicting bearish signals.",
-      "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.",
-      "suggested_allocation": 30000,
-      "is_crypto": false
+      "priority": "low",
+      "reason": "Signal still net bullish (3 bull score 1.17 vs 0 bear score 0.00). Gross P&L: $0. Holding avoids $0 in taxes.",
+      "tax_note": "Held 0 days (short-term). Exiting now costs $0 tax + $30 slippage = $30 total friction."
     }
   ],
-  "recommendations_updated": "2026-12-04T21:06:24.092145",
+  "recommendations_updated": "2026-12-04T21:17:57.669375",
   "trade_log": [
     {
       "action": "SELL",
@@ -1524,6 +1545,17 @@
       "slippage": 29.75,
       "explanation": "Signal environment turned net bearish (1 bear score 0.86 vs 1 bull score 0.28). Strongest bearish: Vortex \u2014 Bearish (score 86.2). Gross P&L: $-249. Held 2 days (short-term rate). $80 tax benefit (loss deduction) + $30 slippage. Net proceeds if sold: $29,801.",
       "timestamp": "2026-09-24T17:39:46.052690"
+    },
+    {
+      "action": "BUY",
+      "ticker": "SPY",
+      "allocation": 30000.0,
+      "entry_price": 728.08,
+      "shares": 41.204262,
+      "entry_fee": 30.0,
+      "is_crypto": false,
+      "explanation": "PPO \u2014 Bullish Cross \u2014 Score 74.4, Win Rate 70.6%, Avg 5d Return 0.7%, Max Drawdown -3.19%, Sharpe 2.23. No conflicting bearish signals. New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.",
+      "timestamp": "2026-12-04T21:17:33.835250"
     }
   ]
 }
