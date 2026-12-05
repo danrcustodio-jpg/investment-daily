@@ -1,5 +1,5 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 211** &nbsp;·&nbsp; Updated: Dec 05 2026 02:58 AM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 211** &nbsp;·&nbsp; Updated: Dec 05 2026 08:49 PM
 
 ## Performance Summary
 
@@ -175,26 +175,26 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 05 2026 02:58 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 05 2026 08:49 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | ATR — Volatility Surge (Up) — Score 76.2, Win Rate 56.2%, Avg 5d Return 14.17%, Max Drawdo… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AMD** | VWAP Deviation — Oversold — Score 77.2, Win Rate 66.9%, Avg 5d Return 3.22%, Max Drawdown … |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **ATOM-USD** | RSI Oversold — Score 72.3, Win Rate 63.6%, Avg 5d Return 3.33%, Max Drawdown -41.15%, Shar… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **IONQ** | PPO — Bullish Cross — Score 85.9, Win Rate 82.4%, Avg 5d Return 11.62%, Max Drawdown -4.05… |
 | 🟢 LOW | ✅ HOLD | **SPY** | Signal still net bullish (3 bull score 1.17 vs 0 bear score 0.00). Gross P&L: $0. Holding … |
+
+### 🔍 NEW OPPORTUNITY — AERO-USD
+
+**Signal Analysis:** ATR — Volatility Surge (Up) — Score 76.2, Win Rate 56.2%, Avg 5d Return 14.17%, Max Drawdown -33.82%, Sharpe 3.34. No conflicting bearish signals.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $165,316 deployable. Entry slippage est. $25.
 
 ### 🔍 NEW OPPORTUNITY — AMD
 
 **Signal Analysis:** VWAP Deviation — Oversold — Score 77.2, Win Rate 66.9%, Avg 5d Return 3.22%, Max Drawdown -23.65%, Sharpe 2.97. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $165,316 deployable. Entry slippage est. $30.
-
-### 🔍 NEW OPPORTUNITY — ATOM-USD
-
-**Signal Analysis:** RSI Oversold — Score 72.3, Win Rate 63.6%, Avg 5d Return 3.33%, Max Drawdown -41.15%, Sharpe 2.57. No conflicting bearish signals.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $165,316 deployable. Entry slippage est. $25.
 
 ### 🔍 NEW OPPORTUNITY — IONQ
 
