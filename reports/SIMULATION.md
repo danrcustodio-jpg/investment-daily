@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 210** &nbsp;·&nbsp; Updated: Dec 04 2026 09:17 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 211** &nbsp;·&nbsp; Updated: Dec 05 2026 02:58 AM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+2.88%** &nbsp; ($+5,596) |
+| Portfolio P&L | **+2.89%** &nbsp; ($+5,616) |
 | SPY Benchmark | +2.87% &nbsp; ($+5,561 if 100% SPY) |
-| Alpha vs SPY | **+0.02%** &nbsp; ✅ Outperforming |
+| Alpha vs SPY | **+0.03%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $199,596 |
+| Current Value | $199,616 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $165,316 | — | $+4,280 | +2.59% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $165,316 | — | $+4,300 | +2.60% |
 | **SPY** | SPY | ✅ OPEN | $30,000 | $728.08 | $-0 | -0.00% |
 
 ## Daily Equity Curve
@@ -171,29 +171,30 @@
 | 2026-12-02 | 📈 +3.28% | +4.42% | ❌ -1.14% |
 | 2026-12-03 | 📈 +3.29% | +3.89% | ❌ -0.60% |
 | 2026-12-04 | 📈 +2.88% | +2.87% | ✅ +0.02% |
+| 2026-12-05 | 📈 +2.90% | +2.87% | ✅ +0.03% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 04 2026 09:17 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 05 2026 02:58 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | RSI Oversold — Score 72.8, Win Rate 61.7%, Avg 5d Return 7.04%, Max Drawdown -56.68%, Shar… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AMD** | VWAP Deviation — Oversold — Score 77.2, Win Rate 66.9%, Avg 5d Return 3.22%, Max Drawdown … |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **ATOM-USD** | RSI Oversold — Score 72.3, Win Rate 63.6%, Avg 5d Return 3.33%, Max Drawdown -41.15%, Shar… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **IONQ** | PPO — Bullish Cross — Score 85.9, Win Rate 82.4%, Avg 5d Return 11.62%, Max Drawdown -4.05… |
 | 🟢 LOW | ✅ HOLD | **SPY** | Signal still net bullish (3 bull score 1.17 vs 0 bear score 0.00). Gross P&L: $0. Holding … |
-
-### 🔍 NEW OPPORTUNITY — AERO-USD
-
-**Signal Analysis:** RSI Oversold — Score 72.8, Win Rate 61.7%, Avg 5d Return 7.04%, Max Drawdown -56.68%, Sharpe 3.06. No conflicting bearish signals.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $165,316 deployable. Entry slippage est. $25.
 
 ### 🔍 NEW OPPORTUNITY — AMD
 
 **Signal Analysis:** VWAP Deviation — Oversold — Score 77.2, Win Rate 66.9%, Avg 5d Return 3.22%, Max Drawdown -23.65%, Sharpe 2.97. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $165,316 deployable. Entry slippage est. $30.
+
+### 🔍 NEW OPPORTUNITY — ATOM-USD
+
+**Signal Analysis:** RSI Oversold — Score 72.3, Win Rate 63.6%, Avg 5d Return 3.33%, Max Drawdown -41.15%, Sharpe 2.57. No conflicting bearish signals.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $165,316 deployable. Entry slippage est. $25.
 
 ### 🔍 NEW OPPORTUNITY — IONQ
 
@@ -205,7 +206,7 @@ _Evaluated Dec 04 2026 09:17 PM · Tax rates: 32% short-term / 15% long-term · 
 
 **Signal Analysis:** Signal still net bullish (3 bull score 1.17 vs 0 bear score 0.00). Gross P&L: $0. Holding avoids $0 in taxes.
 
-**Tax & Cost:** Held 0 days (short-term). Exiting now costs $0 tax + $30 slippage = $30 total friction.
+**Tax & Cost:** Held 1 days (short-term). Exiting now costs $0 tax + $30 slippage = $30 total friction.
 
 ## Position Rationale
 
