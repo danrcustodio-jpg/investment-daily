@@ -1432,10 +1432,10 @@
       "ticker": "SPY",
       "priority": "low",
       "reason": "Signal still net bullish (3 bull score 1.17 vs 0 bear score 0.00). Gross P&L: $0. Holding avoids $0 in taxes.",
-      "tax_note": "Held 1 days (short-term). Exiting now costs $0 tax + $30 slippage = $30 total friction."
+      "tax_note": "Held 2 days (short-term). Exiting now costs $0 tax + $30 slippage = $30 total friction."
     }
   ],
-  "recommendations_updated": "2026-12-05T20:49:11.371915",
+  "recommendations_updated": "2026-12-06T20:50:32.666180",
   "trade_log": [
     {
       "action": "SELL",

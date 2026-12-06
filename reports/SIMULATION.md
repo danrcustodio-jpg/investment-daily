@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 211** &nbsp;·&nbsp; Updated: Dec 05 2026 08:49 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 212** &nbsp;·&nbsp; Updated: Dec 06 2026 08:50 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+2.89%** &nbsp; ($+5,616) |
+| Portfolio P&L | **+2.91%** &nbsp; ($+5,637) |
 | SPY Benchmark | +2.87% &nbsp; ($+5,561 if 100% SPY) |
-| Alpha vs SPY | **+0.03%** &nbsp; ✅ Outperforming |
+| Alpha vs SPY | **+0.04%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $199,616 |
+| Current Value | $199,637 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $165,316 | — | $+4,300 | +2.60% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $165,316 | — | $+4,321 | +2.61% |
 | **SPY** | SPY | ✅ OPEN | $30,000 | $728.08 | $-0 | -0.00% |
 
 ## Daily Equity Curve
@@ -175,7 +175,7 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 05 2026 08:49 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 06 2026 08:50 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
@@ -206,7 +206,7 @@ _Evaluated Dec 05 2026 08:49 PM · Tax rates: 32% short-term / 15% long-term · 
 
 **Signal Analysis:** Signal still net bullish (3 bull score 1.17 vs 0 bear score 0.00). Gross P&L: $0. Holding avoids $0 in taxes.
 
-**Tax & Cost:** Held 1 days (short-term). Exiting now costs $0 tax + $30 slippage = $30 total friction.
+**Tax & Cost:** Held 2 days (short-term). Exiting now costs $0 tax + $30 slippage = $30 total friction.
 
 ## Position Rationale
 
