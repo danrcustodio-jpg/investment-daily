@@ -1,13 +1,13 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 214** &nbsp;·&nbsp; Updated: Dec 08 2026 02:43 AM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 214** &nbsp;·&nbsp; Updated: Dec 08 2026 11:43 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
 | Portfolio P&L | **+3.22%** &nbsp; ($+6,239) |
-| SPY Benchmark | +1.89% &nbsp; ($+3,659 if 100% SPY) |
-| Alpha vs SPY | **+1.33%** &nbsp; ✅ Outperforming |
+| SPY Benchmark | +2.34% &nbsp; ($+4,542 if 100% SPY) |
+| Alpha vs SPY | **+0.87%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
 | Current Value | $200,239 |
 
@@ -175,31 +175,31 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 08 2026 02:43 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 08 2026 11:43 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AAPL** | SMA 30 — Bullish Reclaim — Score 81.8, Win Rate 81.2%, Avg 5d Return 1.55%, Max Drawdown -… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AMD** | VWAP Deviation — Oversold — Score 77.2, Win Rate 67.2%, Avg 5d Return 3.2%, Max Drawdown -… |
-| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **AERO-USD** | Keltner — Lower Channel Touch — Score 60.9, Win Rate 52.0%, Avg 5d Return 3.33%, Max Drawd… |
-
-### 🔍 NEW OPPORTUNITY — AAPL
-
-**Signal Analysis:** SMA 30 — Bullish Reclaim — Score 81.8, Win Rate 81.2%, Avg 5d Return 1.55%, Max Drawdown -10.7%, Sharpe 2.47. No conflicting bearish signals.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
-
-### 🔍 NEW OPPORTUNITY — AMD
-
-**Signal Analysis:** VWAP Deviation — Oversold — Score 77.2, Win Rate 67.2%, Avg 5d Return 3.2%, Max Drawdown -23.65%, Sharpe 2.96. No conflicting bearish signals.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | ATR — Volatility Surge (Up) — Score 76.2, Win Rate 56.2%, Avg 5d Return 14.17%, Max Drawdo… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AMZN** | EMA 9/21 — Bullish Cross — Score 82.0, Win Rate 80.0%, Avg 5d Return 2.57%, Max Drawdown -… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AVGO** | VWAP Deviation — Oversold — Score 74.8, Win Rate 63.7%, Avg 5d Return 2.77%, Max Drawdown … |
 
 ### 🔍 NEW OPPORTUNITY — AERO-USD
 
-**Signal Analysis:** Keltner — Lower Channel Touch — Score 60.9, Win Rate 52.0%, Avg 5d Return 3.33%, Max Drawdown -70.4%, Sharpe 1.84. 1 minor bearish signal(s), max confidence 70.7.
+**Signal Analysis:** ATR — Volatility Surge (Up) — Score 76.2, Win Rate 56.2%, Avg 5d Return 14.17%, Max Drawdown -33.82%, Sharpe 3.34. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,092 deployable. Entry slippage est. $25.
+
+### 🔍 NEW OPPORTUNITY — AMZN
+
+**Signal Analysis:** EMA 9/21 — Bullish Cross — Score 82.0, Win Rate 80.0%, Avg 5d Return 2.57%, Max Drawdown -3.91%, Sharpe 3.26. No conflicting bearish signals.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
+
+### 🔍 NEW OPPORTUNITY — AVGO
+
+**Signal Analysis:** VWAP Deviation — Oversold — Score 74.8, Win Rate 63.7%, Avg 5d Return 2.77%, Max Drawdown -52.28%, Sharpe 2.64. No conflicting bearish signals.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
 
 ## Position Rationale
 

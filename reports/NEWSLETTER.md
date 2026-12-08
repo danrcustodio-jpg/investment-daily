@@ -1,54 +1,54 @@
 # Daily Newsletter — Tuesday, December 08, 2026
-Generated at 02:28 AM
+Generated at 11:43 PM
 
-## Market Sentiment: Bearish
+## Market Sentiment: Bullish
 
-**Strategy Signals:** 57 total &nbsp;·&nbsp; 🟢 27 Bullish &nbsp;·&nbsp; 🔴 30 Bearish
+**Strategy Signals:** 47 total &nbsp;·&nbsp; 🟢 27 Bullish &nbsp;·&nbsp; 🔴 20 Bearish
 
 ## Top Movers
 
 | Ticker | Name | Price | Change |
 |---|---|---|---|
-| **^VIX** | VIX (Fear Index) | $23.26 | 📈 +7.34% |
-| **SOL-USD** | Solana | $59.51 | 📉 -2.84% |
-| **CL=F** | Crude Oil | $81.23 | 📉 -2.31% |
-| **NG=F** | Natural Gas | $3.50 | 📉 -2.29% |
-| **XLK** | Tech (XLK) | $157.23 | 📉 -2.23% |
-| **XLI** | Industrials (XLI) | $166.91 | 📉 -2.19% |
-| **XLY** | Consumer Disc. (XLY) | $117.33 | 📉 -2.18% |
-| **^RUT** | Russell 2000 | $2725.26 | 📉 -1.72% |
-| **BTC-USD** | Bitcoin | $47162.66 | 📈 +1.62% |
-| **^IXIC** | NASDAQ | $23826.04 | 📉 -1.49% |
+| **^VIX** | VIX (Fear Index) | $21.83 | 📉 -6.15% |
+| **NG=F** | Natural Gas | $3.60 | 📈 +3.60% |
+| **XLK** | Tech (XLK) | $159.55 | 📈 +1.48% |
+| **SOL-USD** | Solana | $60.06 | 📈 +1.37% |
+| **^IXIC** | NASDAQ | $24026.11 | 📈 +0.84% |
+| **CL=F** | Crude Oil | $82.15 | 📈 +0.69% |
+| **SI=F** | Silver | $44.94 | 📈 +0.69% |
+| **^DJI** | Dow Jones | $50738.80 | 📈 +0.63% |
+| **ETH-USD** | Ethereum | $1434.91 | 📉 -0.50% |
+| **^GSPC** | S&P 500 | $7257.08 | 📈 +0.48% |
 
 ## Top Strategy Signals
 
 | Direction | Ticker | Strategy | Confidence | Win Rate |
 |---|---|---|---|---|
-| 🟢 BULLISH | **AAPL** | SMA 30 — Bullish Reclaim | 81.8 | 81.2% |
+| 🟢 BULLISH | **AMZN** | EMA 9/21 — Bullish Cross | 82.0 | 80.0% |
 | 🟢 BULLISH | **AMD** | VWAP Deviation — Oversold | 77.2 | 67.2% |
+| 🟢 BULLISH | **AERO-USD** | ATR — Volatility Surge (Up) | 76.2 | 56.2% |
 | 🟢 BULLISH | **AVGO** | VWAP Deviation — Oversold | 74.8 | 63.7% |
+| 🟢 BULLISH | **PLTR** | OBV — Accumulation | 73.2 | 57.1% |
 | 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 70.3 | 60.4% |
-| 🟢 BULLISH | **IWM** | PPO — Bullish Cross | 69.3 | 64.7% |
-| 🟢 BULLISH | **APP** | OBV — Accumulation | 64.6 | 63.2% |
-| 🟢 BULLISH | **AERO-USD** | Keltner — Lower Channel Touch | 60.9 | 52.0% |
-| 🟢 BULLISH | **UPRO** | VWAP Deviation — Oversold | 60.4 | 60.3% |
-| 🟢 BULLISH | **NVDA** | Williams %R — Oversold | 60.0 | 64.5% |
-| 🟢 BULLISH | **AAPL** | Stochastic RSI Oversold | 58.8 | 55.5% |
+| 🟢 BULLISH | **APP** | Volume Spike + Surge | 65.1 | 55.0% |
+| 🟢 BULLISH | **RKLB** | SMA 30 — Bullish Reclaim | 64.5 | 55.0% |
+| 🟢 BULLISH | **AERO-USD** | Keltner — Lower Channel Touch | 60.7 | 52.0% |
+| 🟢 BULLISH | **NVDA** | Williams %R — Oversold | 59.9 | 64.5% |
 | 🟢 BULLISH | **TSLA** | VWAP Deviation — Oversold | 55.9 | 61.5% |
 | 🟢 BULLISH | **AERO-USD** | RSI Oversold | 54.6 | 56.4% |
 
 ## Latest News
 
-- [Why is Collins Foods stock plunging today?](https://www.investing.com/news/stock-market-news/why-is-collins-foods-stock-plunging-today-93CH-5072341) — *Investing.com*
-- [Why is Worley stock rising today?](https://www.investing.com/news/stock-market-news/why-is-worley-stock-rising-today-93CH-5072340) — *Investing.com*
-- [Analysis-India’s silver economy grows, but senior care is out of reach for most people](https://www.investing.com/news/stock-market-news/analysisindias-silver-economy-grows-but-senior-care-is-out-of-reach-for-most-people-5072328) — *Investing.com*
-- [Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro](https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html) — *CNBC Markets*
-- [Five Star Bancorp director buys $198,450 in stock](https://www.investing.com/news/insider-trading-news/five-star-bancorp-director-buys-198450-in-stock-93CH-5072338) — *Investing.com*
-- [Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow](https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html) — *CNBC Markets*
-- [US soldier goes on trial over bets on Maduro ouster](https://www.investing.com/news/stock-market-news/us-soldier-faces-trial-on-charges-of-gambling-on-maduro-ouster-5070427) — *Investing.com*
-- [BKV pulls $475M stock offering citing adverse market conditions](https://www.investing.com/news/company-news/bkv-pulls-475m-stock-offering-citing-adverse-market-conditions-93CH-5072326) — *Investing.com*
-- [Oil extends decline as surplus concern outweighs Hormuz shipping risk](https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314) — *Investing.com*
-- [Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says](https://www.investing.com/news/economy-news/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-in-congress-memo-says-5072313) — *Investing.com*
+- [GameStop exits Bitcoin position with $328.7 mln sale in Q3](https://www.investing.com/news/stock-market-news/gamestop-exits-bitcoin-position-with-3287-mln-sale-in-q3-5075039) — *Investing.com*
+- [U.S. crude stockpiles rose 2.2M barrels last week, API says](https://seekingalpha.com/news/4680578-u-s-crude-stockpiles-rose-2_2m-barrels-last-week-api-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave](https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html) — *CNBC Markets*
+- [Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push](https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html) — *CNBC Markets*
+- [Meta board ends Bosworth’s officer status, CTO role unchanged](https://www.investing.com/news/stock-market-news/meta-board-ends-bosworths-officer-status-retains-as-cto-5074895) — *Investing.com*
+- [Samsung to acquire Modexus Solutions in $14.5 billion cash deal for AI cooling](https://www.investing.com/news/stock-market-news/samsung-to-acquire-modexus-solutions-in-145-billion-cash-deal-for-ai-cooling-5075025) — *Investing.com*
+- [Lululemon says it will exit footwear category, reports declining sales](https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html) — *CNBC Markets*
+- [Elanco upgraded, Zoetis downgraded at Morgan Stanley](https://seekingalpha.com/news/4680569-elanco-upgraded-zoetis-downgraded-morgan-stanley?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Congress scrambles to avoid government shutdown looming days away](https://www.cnbc.com/2026/12/08/government-shutdown-congress.html) — *CNBC Markets*
+- [Park Dental Partners CFO sells $18,469 in common stock](https://www.investing.com/news/insider-trading-news/park-dental-partners-cfo-sells-18469-in-common-stock-93CH-5075021) — *Investing.com*
 
 ---
 *Investment Daily — Not financial advice.*
