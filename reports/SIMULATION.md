@@ -1,22 +1,22 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 212** &nbsp;·&nbsp; Updated: Dec 06 2026 08:50 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 214** &nbsp;·&nbsp; Updated: Dec 08 2026 02:28 AM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+2.91%** &nbsp; ($+5,637) |
-| SPY Benchmark | +2.87% &nbsp; ($+5,561 if 100% SPY) |
-| Alpha vs SPY | **+0.04%** &nbsp; ✅ Outperforming |
+| Portfolio P&L | **+2.78%** &nbsp; ($+5,391) |
+| SPY Benchmark | +1.89% &nbsp; ($+3,659 if 100% SPY) |
+| Alpha vs SPY | **+0.89%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $199,637 |
+| Current Value | $199,391 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $165,316 | — | $+4,321 | +2.61% |
-| **SPY** | SPY | ✅ OPEN | $30,000 | $728.08 | $-0 | -0.00% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $165,316 | — | $+4,362 | +2.64% |
+| **SPY** | SPY | ✅ OPEN | $30,000 | $721.14 | $-286 | -0.95% |
 
 ## Daily Equity Curve
 
@@ -175,38 +175,38 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 06 2026 08:50 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 08 2026 02:28 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | ATR — Volatility Surge (Up) — Score 76.2, Win Rate 56.2%, Avg 5d Return 14.17%, Max Drawdo… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AMD** | VWAP Deviation — Oversold — Score 77.2, Win Rate 66.9%, Avg 5d Return 3.22%, Max Drawdown … |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **IONQ** | PPO — Bullish Cross — Score 85.9, Win Rate 82.4%, Avg 5d Return 11.62%, Max Drawdown -4.05… |
-| 🟢 LOW | ✅ HOLD | **SPY** | Signal still net bullish (3 bull score 1.17 vs 0 bear score 0.00). Gross P&L: $0. Holding … |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AAPL** | SMA 30 — Bullish Reclaim — Score 81.8, Win Rate 81.2%, Avg 5d Return 1.55%, Max Drawdown -… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AMD** | VWAP Deviation — Oversold — Score 77.2, Win Rate 67.2%, Avg 5d Return 3.2%, Max Drawdown -… |
+| 🔴 HIGH | ⚠️ REVIEW EXIT | **SPY** | Signal environment turned net bearish (1 bear score 0.45 vs 1 bull score 0.24). Strongest … |
+| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **AERO-USD** | Keltner — Lower Channel Touch — Score 60.9, Win Rate 52.0%, Avg 5d Return 3.33%, Max Drawd… |
 
-### 🔍 NEW OPPORTUNITY — AERO-USD
+### 🔍 NEW OPPORTUNITY — AAPL
 
-**Signal Analysis:** ATR — Volatility Surge (Up) — Score 76.2, Win Rate 56.2%, Avg 5d Return 14.17%, Max Drawdown -33.82%, Sharpe 3.34. No conflicting bearish signals.
+**Signal Analysis:** SMA 30 — Bullish Reclaim — Score 81.8, Win Rate 81.2%, Avg 5d Return 1.55%, Max Drawdown -10.7%, Sharpe 2.47. No conflicting bearish signals.
 
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $165,316 deployable. Entry slippage est. $25.
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
 
 ### 🔍 NEW OPPORTUNITY — AMD
 
-**Signal Analysis:** VWAP Deviation — Oversold — Score 77.2, Win Rate 66.9%, Avg 5d Return 3.22%, Max Drawdown -23.65%, Sharpe 2.97. No conflicting bearish signals.
+**Signal Analysis:** VWAP Deviation — Oversold — Score 77.2, Win Rate 67.2%, Avg 5d Return 3.2%, Max Drawdown -23.65%, Sharpe 2.96. No conflicting bearish signals.
 
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $165,316 deployable. Entry slippage est. $30.
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
 
-### 🔍 NEW OPPORTUNITY — IONQ
+### ⚠️ REVIEW EXIT — SPY
 
-**Signal Analysis:** PPO — Bullish Cross — Score 85.9, Win Rate 82.4%, Avg 5d Return 11.62%, Max Drawdown -4.05%, Sharpe 7.93. 1 minor bearish signal(s), max confidence 62.2.
+**Signal Analysis:** Signal environment turned net bearish (1 bear score 0.45 vs 1 bull score 0.24). Strongest bearish: ADX Strong Trend — Bearish (score 64.3). Gross P&L: $-286.
 
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $165,316 deployable. Entry slippage est. $30.
+**Tax & Cost:** Held 4 days (short-term rate). $92 tax benefit (loss deduction) + $30 slippage. Net proceeds if sold: $29,776.
 
-### ✅ HOLD — SPY
+### 🔍 NEW OPPORTUNITY — AERO-USD
 
-**Signal Analysis:** Signal still net bullish (3 bull score 1.17 vs 0 bear score 0.00). Gross P&L: $0. Holding avoids $0 in taxes.
+**Signal Analysis:** Keltner — Lower Channel Touch — Score 60.9, Win Rate 52.0%, Avg 5d Return 3.33%, Max Drawdown -70.4%, Sharpe 1.84. 1 minor bearish signal(s), max confidence 70.7.
 
-**Tax & Cost:** Held 2 days (short-term). Exiting now costs $0 tax + $30 slippage = $30 total friction.
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,092 deployable. Entry slippage est. $25.
 
 ## Position Rationale
 

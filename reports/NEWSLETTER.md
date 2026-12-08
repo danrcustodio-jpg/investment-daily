@@ -1,54 +1,54 @@
-# Daily Newsletter — Sunday, December 06, 2026
-Generated at 08:50 PM
+# Daily Newsletter — Tuesday, December 08, 2026
+Generated at 02:28 AM
 
 ## Market Sentiment: Bearish
 
-**Strategy Signals:** 56 total &nbsp;·&nbsp; 🟢 26 Bullish &nbsp;·&nbsp; 🔴 30 Bearish
+**Strategy Signals:** 57 total &nbsp;·&nbsp; 🟢 27 Bullish &nbsp;·&nbsp; 🔴 30 Bearish
 
 ## Top Movers
 
 | Ticker | Name | Price | Change |
 |---|---|---|---|
-| **^VIX** | VIX (Fear Index) | $21.67 | 📈 +17.39% |
-| **SOL-USD** | Solana | $62.10 | 📈 +9.83% |
-| **ETH-USD** | Ethereum | $1451.39 | 📈 +9.30% |
-| **BTC-USD** | Bitcoin | $46681.86 | 📈 +8.52% |
-| **XLK** | Tech (XLK) | $160.81 | 📉 -3.76% |
-| **^IXIC** | NASDAQ | $24186.78 | 📉 -2.37% |
-| **NG=F** | Natural Gas | $3.58 | 📉 -2.05% |
-| **XLV** | Healthcare (XLV) | $185.38 | 📈 +1.57% |
-| **VOO** | S&P 500 (VOO) | $669.37 | 📉 -1.49% |
-| **^GSPC** | S&P 500 | $7297.07 | 📉 -1.47% |
+| **^VIX** | VIX (Fear Index) | $23.26 | 📈 +7.34% |
+| **SOL-USD** | Solana | $59.51 | 📉 -2.84% |
+| **CL=F** | Crude Oil | $81.23 | 📉 -2.31% |
+| **NG=F** | Natural Gas | $3.50 | 📉 -2.29% |
+| **XLK** | Tech (XLK) | $157.23 | 📉 -2.23% |
+| **XLI** | Industrials (XLI) | $166.91 | 📉 -2.19% |
+| **XLY** | Consumer Disc. (XLY) | $117.33 | 📉 -2.18% |
+| **^RUT** | Russell 2000 | $2725.26 | 📉 -1.72% |
+| **BTC-USD** | Bitcoin | $47162.66 | 📈 +1.62% |
+| **^IXIC** | NASDAQ | $23826.04 | 📉 -1.49% |
 
 ## Top Strategy Signals
 
 | Direction | Ticker | Strategy | Confidence | Win Rate |
 |---|---|---|---|---|
-| 🟢 BULLISH | **IONQ** | PPO — Bullish Cross | 85.9 | 82.4% |
-| 🟢 BULLISH | **MSFT** | RSI Oversold | 83.1 | 76.9% |
-| 🟢 BULLISH | **IWM** | Awesome Oscillator — Bullish Zero Line | 80.0 | 66.7% |
-| 🟢 BULLISH | **AMD** | VWAP Deviation — Oversold | 77.2 | 66.9% |
-| 🟢 BULLISH | **AERO-USD** | ATR — Volatility Surge (Up) | 76.2 | 56.2% |
-| 🟢 BULLISH | **VOO** | PPO — Bullish Cross | 74.7 | 70.6% |
-| 🟢 BULLISH | **SPY** | PPO — Bullish Cross | 74.4 | 70.6% |
+| 🟢 BULLISH | **AAPL** | SMA 30 — Bullish Reclaim | 81.8 | 81.2% |
+| 🟢 BULLISH | **AMD** | VWAP Deviation — Oversold | 77.2 | 67.2% |
+| 🟢 BULLISH | **AVGO** | VWAP Deviation — Oversold | 74.8 | 63.7% |
 | 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 70.3 | 60.4% |
-| 🟢 BULLISH | **LINK-USD** | RSI Oversold | 67.6 | 60.7% |
-| 🟢 BULLISH | **AERO-USD** | RSI Oversold | 66.0 | 58.3% |
-| 🟢 BULLISH | **AERO-USD** | Keltner — Lower Channel Touch | 63.8 | 52.6% |
-| 🟢 BULLISH | **VOO** | TRIX — Bullish Cross | 53.5 | 50.0% |
+| 🟢 BULLISH | **IWM** | PPO — Bullish Cross | 69.3 | 64.7% |
+| 🟢 BULLISH | **APP** | OBV — Accumulation | 64.6 | 63.2% |
+| 🟢 BULLISH | **AERO-USD** | Keltner — Lower Channel Touch | 60.9 | 52.0% |
+| 🟢 BULLISH | **UPRO** | VWAP Deviation — Oversold | 60.4 | 60.3% |
+| 🟢 BULLISH | **NVDA** | Williams %R — Oversold | 60.0 | 64.5% |
+| 🟢 BULLISH | **AAPL** | Stochastic RSI Oversold | 58.8 | 55.5% |
+| 🟢 BULLISH | **TSLA** | VWAP Deviation — Oversold | 55.9 | 61.5% |
+| 🟢 BULLISH | **AERO-USD** | RSI Oversold | 54.6 | 56.4% |
 
 ## Latest News
 
-- [Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock](https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html) — *CNBC Markets*
-- [Riyadh’s iconic Faisaliah Tower struck by drone in Houthi attack](https://www.investing.com/news/stock-market-news/riyadhs-faisaliah-tower-struck-by-drone-in-houthi-attack-5069681) — *Investing.com*
-- [SA Asks: What are the best REITs for riding out the tech sell-off?](https://seekingalpha.com/news/4679798-sa-asks-what-are-the-best-reits-for-riding-out-the-tech-sell-off?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [AOC’s Senate-run odds jump on Kalshi after Schumer announces retirement plans](https://seekingalpha.com/news/4679799-aoc-s-senate-run-odds-jump-on-kalshi-after-schumer-announces-retirement-plans?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu](https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6) — *Financial Times*
-- [No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says](https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html) — *CNBC Markets*
-- [Round-the-clock trading looms, bringing headaches and opportunities](https://www.investing.com/news/stock-market-news/roundtheclock-trading-looms-bringing-headaches-and-opportunities-5069738) — *Investing.com*
-- [Exclusive-US NSA weighing restrictions on AI-powered cryptography work](https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735) — *Investing.com*
-- [Meta says Australia social media ban hit 1.5 million teen accounts in first year](https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471) — *Investing.com*
-- [Could Tesla’s robotaxis become a multibillion-dollar cash machine?](https://www.investing.com/news/stock-market-news/could-teslas-robotaxis-become-a-multibilliondollar-cash-machine-5069729) — *Investing.com*
+- [Why is Collins Foods stock plunging today?](https://www.investing.com/news/stock-market-news/why-is-collins-foods-stock-plunging-today-93CH-5072341) — *Investing.com*
+- [Why is Worley stock rising today?](https://www.investing.com/news/stock-market-news/why-is-worley-stock-rising-today-93CH-5072340) — *Investing.com*
+- [Analysis-India’s silver economy grows, but senior care is out of reach for most people](https://www.investing.com/news/stock-market-news/analysisindias-silver-economy-grows-but-senior-care-is-out-of-reach-for-most-people-5072328) — *Investing.com*
+- [Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro](https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html) — *CNBC Markets*
+- [Five Star Bancorp director buys $198,450 in stock](https://www.investing.com/news/insider-trading-news/five-star-bancorp-director-buys-198450-in-stock-93CH-5072338) — *Investing.com*
+- [Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow](https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html) — *CNBC Markets*
+- [US soldier goes on trial over bets on Maduro ouster](https://www.investing.com/news/stock-market-news/us-soldier-faces-trial-on-charges-of-gambling-on-maduro-ouster-5070427) — *Investing.com*
+- [BKV pulls $475M stock offering citing adverse market conditions](https://www.investing.com/news/company-news/bkv-pulls-475m-stock-offering-citing-adverse-market-conditions-93CH-5072326) — *Investing.com*
+- [Oil extends decline as surplus concern outweighs Hormuz shipping risk](https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314) — *Investing.com*
+- [Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says](https://www.investing.com/news/economy-news/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-in-congress-memo-says-5072313) — *Investing.com*
 
 ---
 *Investment Daily — Not financial advice.*
