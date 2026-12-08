@@ -5,26 +5,12 @@
   "positions": {
     "CASH": {
       "name": "Cash / Money Market",
-      "allocation": 165315.74,
+      "allocation": 195091.57,
       "type": "cash",
       "annual_rate": 0.045,
       "rationale": "SPY & QQQ both showing highest-confidence bearish signals. Holding 62% in T-Bills (~4.5% APY) until pullback confirmed.",
       "status": "open",
       "triggered_date": null
-    },
-    "SPY": {
-      "name": "SPY",
-      "allocation": 30000.0,
-      "type": "market",
-      "entry_price": 728.0800170898438,
-      "shares": 41.204262,
-      "signal": "Strategy signal",
-      "confidence": null,
-      "win_rate": null,
-      "sharpe": null,
-      "rationale": "PPO \u2014 Bullish Cross \u2014 Score 74.4, Win Rate 70.6%, Avg 5d Return 0.7%, Max Drawdown -3.19%, Sharpe 2.23. No conflicting bearish signals.",
-      "status": "open",
-      "triggered_date": "2026-12-04"
     }
   },
   "benchmark": {
@@ -1397,6 +1383,15 @@
       "prices": {
         "SPY": 728.0800170898438
       }
+    },
+    {
+      "date": "2026-12-08",
+      "total_value": 200238.78,
+      "portfolio_pnl": 3.216,
+      "benchmark_pnl": 1.886,
+      "prices": {
+        "SPY": 721.1400146484375
+      }
     }
   ],
   "recommendations": [
@@ -1419,13 +1414,6 @@
       "is_crypto": false
     },
     {
-      "action": "REVIEW_EXIT",
-      "ticker": "SPY",
-      "priority": "high",
-      "reason": "Signal environment turned net bearish (1 bear score 0.45 vs 1 bull score 0.24). Strongest bearish: ADX Strong Trend \u2014 Bearish (score 64.3). Gross P&L: $-286.",
-      "tax_note": "Held 4 days (short-term rate). $92 tax benefit (loss deduction) + $30 slippage. Net proceeds if sold: $29,776."
-    },
-    {
       "action": "NEW_OPPORTUNITY",
       "ticker": "AERO-USD",
       "priority": "medium",
@@ -1435,7 +1423,7 @@
       "is_crypto": true
     }
   ],
-  "recommendations_updated": "2026-12-08T02:28:09.931431",
+  "recommendations_updated": "2026-12-08T02:43:51.903610",
   "trade_log": [
     {
       "action": "SELL",
@@ -1565,6 +1553,16 @@
       "is_crypto": false,
       "explanation": "PPO \u2014 Bullish Cross \u2014 Score 74.4, Win Rate 70.6%, Avg 5d Return 0.7%, Max Drawdown -3.19%, Sharpe 2.23. No conflicting bearish signals. New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,346 deployable. Entry slippage est. $30.",
       "timestamp": "2026-12-04T21:17:33.835250"
+    },
+    {
+      "action": "SELL",
+      "ticker": "SPY",
+      "gross_gain": -285.96,
+      "net_proceeds": 29775.83,
+      "tax_cost": 0.0,
+      "slippage": 29.71,
+      "explanation": "Signal environment turned net bearish (1 bear score 0.45 vs 1 bull score 0.24). Strongest bearish: ADX Strong Trend \u2014 Bearish (score 64.3). Gross P&L: $-286. Held 4 days (short-term rate). $92 tax benefit (loss deduction) + $30 slippage. Net proceeds if sold: $29,776.",
+      "timestamp": "2026-12-08T02:43:35.910697"
     }
   ]
 }

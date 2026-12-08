@@ -1,22 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 214** &nbsp;·&nbsp; Updated: Dec 08 2026 02:28 AM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 214** &nbsp;·&nbsp; Updated: Dec 08 2026 02:43 AM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+2.78%** &nbsp; ($+5,391) |
+| Portfolio P&L | **+3.22%** &nbsp; ($+6,239) |
 | SPY Benchmark | +1.89% &nbsp; ($+3,659 if 100% SPY) |
-| Alpha vs SPY | **+0.89%** &nbsp; ✅ Outperforming |
+| Alpha vs SPY | **+1.33%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $199,391 |
+| Current Value | $200,239 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $165,316 | — | $+4,362 | +2.64% |
-| **SPY** | SPY | ✅ OPEN | $30,000 | $721.14 | $-286 | -0.95% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,092 | — | $+5,147 | +2.64% |
 
 ## Daily Equity Curve
 
@@ -172,16 +171,16 @@
 | 2026-12-03 | 📈 +3.29% | +3.89% | ❌ -0.60% |
 | 2026-12-04 | 📈 +2.88% | +2.87% | ✅ +0.02% |
 | 2026-12-05 | 📈 +2.90% | +2.87% | ✅ +0.03% |
+| 2026-12-08 | 📈 +3.22% | +1.89% | ✅ +1.33% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 08 2026 02:28 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 08 2026 02:43 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AAPL** | SMA 30 — Bullish Reclaim — Score 81.8, Win Rate 81.2%, Avg 5d Return 1.55%, Max Drawdown -… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AMD** | VWAP Deviation — Oversold — Score 77.2, Win Rate 67.2%, Avg 5d Return 3.2%, Max Drawdown -… |
-| 🔴 HIGH | ⚠️ REVIEW EXIT | **SPY** | Signal environment turned net bearish (1 bear score 0.45 vs 1 bull score 0.24). Strongest … |
 | 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **AERO-USD** | Keltner — Lower Channel Touch — Score 60.9, Win Rate 52.0%, Avg 5d Return 3.33%, Max Drawd… |
 
 ### 🔍 NEW OPPORTUNITY — AAPL
@@ -196,12 +195,6 @@ _Evaluated Dec 08 2026 02:28 AM · Tax rates: 32% short-term / 15% long-term · 
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
 
-### ⚠️ REVIEW EXIT — SPY
-
-**Signal Analysis:** Signal environment turned net bearish (1 bear score 0.45 vs 1 bull score 0.24). Strongest bearish: ADX Strong Trend — Bearish (score 64.3). Gross P&L: $-286.
-
-**Tax & Cost:** Held 4 days (short-term rate). $92 tax benefit (loss deduction) + $30 slippage. Net proceeds if sold: $29,776.
-
 ### 🔍 NEW OPPORTUNITY — AERO-USD
 
 **Signal Analysis:** Keltner — Lower Channel Touch — Score 60.9, Win Rate 52.0%, Avg 5d Return 3.33%, Max Drawdown -70.4%, Sharpe 1.84. 1 minor bearish signal(s), max confidence 70.7.
@@ -210,12 +203,8 @@ _Evaluated Dec 08 2026 02:28 AM · Tax rates: 32% short-term / 15% long-term · 
 
 ## Position Rationale
 
-### CASH — $165,316 (62%)
+### CASH — $195,092 (62%)
 > SPY & QQQ both showing highest-confidence bearish signals. Holding 62% in T-Bills (~4.5% APY) until pullback confirmed.
-
-### SPY — SPY
-**Signal:** Strategy signal &nbsp; **Confidence:** None &nbsp; **Win Rate:** None% &nbsp; **Entry:** $728.08
-> PPO — Bullish Cross — Score 74.4, Win Rate 70.6%, Avg 5d Return 0.7%, Max Drawdown -3.19%, Sharpe 2.23. No conflicting bearish signals.
 
 ---
 *Simulated portfolio for educational purposes. Not financial advice.*
