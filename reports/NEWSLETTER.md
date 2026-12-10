@@ -1,54 +1,54 @@
-# Daily Newsletter — Tuesday, December 08, 2026
-Generated at 11:43 PM
+# Daily Newsletter — Thursday, December 10, 2026
+Generated at 03:29 AM
 
-## Market Sentiment: Bullish
+## Market Sentiment: Neutral
 
-**Strategy Signals:** 47 total &nbsp;·&nbsp; 🟢 27 Bullish &nbsp;·&nbsp; 🔴 20 Bearish
+**Strategy Signals:** 42 total &nbsp;·&nbsp; 🟢 24 Bullish &nbsp;·&nbsp; 🔴 18 Bearish
 
 ## Top Movers
 
 | Ticker | Name | Price | Change |
 |---|---|---|---|
-| **^VIX** | VIX (Fear Index) | $21.83 | 📉 -6.15% |
-| **NG=F** | Natural Gas | $3.60 | 📈 +3.60% |
-| **XLK** | Tech (XLK) | $159.55 | 📈 +1.48% |
-| **SOL-USD** | Solana | $60.06 | 📈 +1.37% |
-| **^IXIC** | NASDAQ | $24026.11 | 📈 +0.84% |
-| **CL=F** | Crude Oil | $82.15 | 📈 +0.69% |
-| **SI=F** | Silver | $44.94 | 📈 +0.69% |
-| **^DJI** | Dow Jones | $50738.80 | 📈 +0.63% |
-| **ETH-USD** | Ethereum | $1434.91 | 📉 -0.50% |
-| **^GSPC** | S&P 500 | $7257.08 | 📈 +0.48% |
+| **^VIX** | VIX (Fear Index) | $20.73 | 📉 -5.04% |
+| **ETH-USD** | Ethereum | $1486.07 | 📈 +4.01% |
+| **BTC-USD** | Bitcoin | $49121.22 | 📈 +3.86% |
+| **SOL-USD** | Solana | $61.10 | 📈 +2.43% |
+| **NG=F** | Natural Gas | $3.68 | 📈 +2.00% |
+| **SI=F** | Silver | $45.69 | 📈 +1.71% |
+| **^TNX** | 10-Year Treasury Yield | $4.94 | 📉 -1.34% |
+| **XLI** | Industrials (XLI) | $168.58 | 📈 +1.09% |
+| **^TYX** | 30-Year Treasury Yield | $5.31 | 📉 -1.02% |
+| **XLK** | Tech (XLK) | $160.87 | 📈 +0.83% |
 
 ## Top Strategy Signals
 
 | Direction | Ticker | Strategy | Confidence | Win Rate |
 |---|---|---|---|---|
-| 🟢 BULLISH | **AMZN** | EMA 9/21 — Bullish Cross | 82.0 | 80.0% |
-| 🟢 BULLISH | **AMD** | VWAP Deviation — Oversold | 77.2 | 67.2% |
-| 🟢 BULLISH | **AERO-USD** | ATR — Volatility Surge (Up) | 76.2 | 56.2% |
-| 🟢 BULLISH | **AVGO** | VWAP Deviation — Oversold | 74.8 | 63.7% |
-| 🟢 BULLISH | **PLTR** | OBV — Accumulation | 73.2 | 57.1% |
+| 🟢 BULLISH | **GC=F** | Vortex — Bullish | 77.9 | 57.9% |
+| 🟢 BULLISH | **AMD** | VWAP Deviation — Oversold | 77.0 | 66.7% |
+| 🟢 BULLISH | **RKLB** | Vortex — Bullish | 76.7 | 58.3% |
 | 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 70.3 | 60.4% |
-| 🟢 BULLISH | **APP** | Volume Spike + Surge | 65.1 | 55.0% |
-| 🟢 BULLISH | **RKLB** | SMA 30 — Bullish Reclaim | 64.5 | 55.0% |
-| 🟢 BULLISH | **AERO-USD** | Keltner — Lower Channel Touch | 60.7 | 52.0% |
-| 🟢 BULLISH | **NVDA** | Williams %R — Oversold | 59.9 | 64.5% |
-| 🟢 BULLISH | **TSLA** | VWAP Deviation — Oversold | 55.9 | 61.5% |
-| 🟢 BULLISH | **AERO-USD** | RSI Oversold | 54.6 | 56.4% |
+| 🟢 BULLISH | **AERO-USD** | RSI Oversold | 68.2 | 59.0% |
+| 🟢 BULLISH | **RKLB** | PPO — Bullish Cross | 67.1 | 55.6% |
+| 🟢 BULLISH | **AERO-USD** | Keltner — Lower Channel Touch | 61.9 | 52.6% |
+| 🟢 BULLISH | **NVDA** | Williams %R — Oversold | 59.8 | 64.5% |
+| 🟢 BULLISH | **BCH-USD** | MACD Bullish Crossover | 56.3 | 56.2% |
+| 🟢 BULLISH | **TSLA** | VWAP Deviation — Oversold | 55.1 | 61.2% |
+| 🟢 BULLISH | **XBI** | CCI — Extreme Oversold | 54.3 | 58.3% |
+| 🟢 BULLISH | **AMD** | CCI — Extreme Oversold | 53.3 | 56.9% |
 
 ## Latest News
 
-- [GameStop exits Bitcoin position with $328.7 mln sale in Q3](https://www.investing.com/news/stock-market-news/gamestop-exits-bitcoin-position-with-3287-mln-sale-in-q3-5075039) — *Investing.com*
-- [U.S. crude stockpiles rose 2.2M barrels last week, API says](https://seekingalpha.com/news/4680578-u-s-crude-stockpiles-rose-2_2m-barrels-last-week-api-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave](https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html) — *CNBC Markets*
-- [Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push](https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html) — *CNBC Markets*
-- [Meta board ends Bosworth’s officer status, CTO role unchanged](https://www.investing.com/news/stock-market-news/meta-board-ends-bosworths-officer-status-retains-as-cto-5074895) — *Investing.com*
-- [Samsung to acquire Modexus Solutions in $14.5 billion cash deal for AI cooling](https://www.investing.com/news/stock-market-news/samsung-to-acquire-modexus-solutions-in-145-billion-cash-deal-for-ai-cooling-5075025) — *Investing.com*
-- [Lululemon says it will exit footwear category, reports declining sales](https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html) — *CNBC Markets*
-- [Elanco upgraded, Zoetis downgraded at Morgan Stanley](https://seekingalpha.com/news/4680569-elanco-upgraded-zoetis-downgraded-morgan-stanley?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Congress scrambles to avoid government shutdown looming days away](https://www.cnbc.com/2026/12/08/government-shutdown-congress.html) — *CNBC Markets*
-- [Park Dental Partners CFO sells $18,469 in common stock](https://www.investing.com/news/insider-trading-news/park-dental-partners-cfo-sells-18469-in-common-stock-93CH-5075021) — *Investing.com*
+- [U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says](https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html) — *CNBC Markets*
+- [Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary](https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html) — *CNBC Markets*
+- [Thrive Holdings unit prices $3.45B in notes to fund ADT buyout](https://www.investing.com/news/company-news/thrive-holdings-unit-prices-345b-in-notes-to-fund-adt-buyout-93CH-5078062) — *Investing.com*
+- [Air France-KLM sees stronger-than-expected Brazil results in 2026, adds peak-season flights](https://www.investing.com/news/stock-market-news/air-franceklm-sees-strongerthanexpected-brazil-results-in-2026-adds-peakseason-flights-5077326) — *Investing.com*
+- [Why is Nextdc stock surging today?](https://www.investing.com/news/stock-market-news/why-is-nextdc-stock-surging-today-93CH-5078060) — *Investing.com*
+- [Why is Endeavour stock falling today?](https://www.investing.com/news/stock-market-news/why-is-endeavour-stock-falling-today-93CH-5078059) — *Investing.com*
+- [Why is Southern Cross Electrical Engineering stock rallying today?](https://www.investing.com/news/stock-market-news/why-is-southern-cross-electrical-engineering-stock-rallying-today-93CH-5078058) — *Investing.com*
+- [Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution](https://www.investing.com/news/economy-news/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-5078056) — *Investing.com*
+- [Pinnacle West Capital declares $0.925 dividend](https://seekingalpha.com/news/4681033-pinnacle-west-capital-declares-0_925-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Marriott Vacations raises dividend by 4% to $0.83](https://seekingalpha.com/news/4681034-marriott-vacations-raises-dividend-by-4-to-083?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
 
 ---
 *Investment Daily — Not financial advice.*
