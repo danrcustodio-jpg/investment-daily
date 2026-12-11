@@ -1,54 +1,54 @@
-# Daily Newsletter — Thursday, December 10, 2026
-Generated at 03:29 AM
+# Daily Newsletter — Friday, December 11, 2026
+Generated at 06:04 AM
 
-## Market Sentiment: Neutral
+## Market Sentiment: Bearish
 
-**Strategy Signals:** 42 total &nbsp;·&nbsp; 🟢 24 Bullish &nbsp;·&nbsp; 🔴 18 Bearish
+**Strategy Signals:** 61 total &nbsp;·&nbsp; 🟢 25 Bullish &nbsp;·&nbsp; 🔴 36 Bearish
 
 ## Top Movers
 
 | Ticker | Name | Price | Change |
 |---|---|---|---|
-| **^VIX** | VIX (Fear Index) | $20.73 | 📉 -5.04% |
-| **ETH-USD** | Ethereum | $1486.07 | 📈 +4.01% |
-| **BTC-USD** | Bitcoin | $49121.22 | 📈 +3.86% |
-| **SOL-USD** | Solana | $61.10 | 📈 +2.43% |
-| **NG=F** | Natural Gas | $3.68 | 📈 +2.00% |
-| **SI=F** | Silver | $45.69 | 📈 +1.71% |
-| **^TNX** | 10-Year Treasury Yield | $4.94 | 📉 -1.34% |
-| **XLI** | Industrials (XLI) | $168.58 | 📈 +1.09% |
-| **^TYX** | 30-Year Treasury Yield | $5.31 | 📉 -1.02% |
-| **XLK** | Tech (XLK) | $160.87 | 📈 +0.83% |
+| **^VIX** | VIX (Fear Index) | $26.23 | 📈 +26.53% |
+| **SOL-USD** | Solana | $57.43 | 📉 -7.94% |
+| **BTC-USD** | Bitcoin | $46530.86 | 📉 -7.71% |
+| **ETH-USD** | Ethereum | $1441.62 | 📉 -4.50% |
+| **XLK** | Tech (XLK) | $154.20 | 📉 -4.15% |
+| **XLI** | Industrials (XLI) | $162.46 | 📉 -3.63% |
+| **^DJI** | Dow Jones | $49148.59 | 📉 -3.13% |
+| **CL=F** | Crude Oil | $79.35 | 📉 -3.13% |
+| **^IXIC** | NASDAQ | $23334.34 | 📉 -3.03% |
+| **^RUT** | Russell 2000 | $2653.03 | 📉 -2.99% |
 
 ## Top Strategy Signals
 
 | Direction | Ticker | Strategy | Confidence | Win Rate |
 |---|---|---|---|---|
-| 🟢 BULLISH | **GC=F** | Vortex — Bullish | 77.9 | 57.9% |
+| 🟢 BULLISH | **AAPL** | Williams %R — Oversold | 79.8 | 63.0% |
+| 🟢 BULLISH | **XLE** | Vortex — Bullish | 79.5 | 70.0% |
 | 🟢 BULLISH | **AMD** | VWAP Deviation — Oversold | 77.0 | 66.7% |
-| 🟢 BULLISH | **RKLB** | Vortex — Bullish | 76.7 | 58.3% |
-| 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 70.3 | 60.4% |
-| 🟢 BULLISH | **AERO-USD** | RSI Oversold | 68.2 | 59.0% |
-| 🟢 BULLISH | **RKLB** | PPO — Bullish Cross | 67.1 | 55.6% |
-| 🟢 BULLISH | **AERO-USD** | Keltner — Lower Channel Touch | 61.9 | 52.6% |
-| 🟢 BULLISH | **NVDA** | Williams %R — Oversold | 59.8 | 64.5% |
-| 🟢 BULLISH | **BCH-USD** | MACD Bullish Crossover | 56.3 | 56.2% |
-| 🟢 BULLISH | **TSLA** | VWAP Deviation — Oversold | 55.1 | 61.2% |
-| 🟢 BULLISH | **XBI** | CCI — Extreme Oversold | 54.3 | 58.3% |
-| 🟢 BULLISH | **AMD** | CCI — Extreme Oversold | 53.3 | 56.9% |
+| 🟢 BULLISH | **AERO-USD** | RSI Oversold | 73.8 | 62.7% |
+| 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 70.8 | 61.0% |
+| 🟢 BULLISH | **UPRO** | Keltner — Lower Channel Touch | 70.3 | 65.5% |
+| 🟢 BULLISH | **AERO-USD** | Keltner — Lower Channel Touch | 65.2 | 53.8% |
+| 🟢 BULLISH | **XLK** | VWAP Deviation — Oversold | 64.0 | 58.1% |
+| 🟢 BULLISH | **UPRO** | VWAP Deviation — Oversold | 60.2 | 60.3% |
+| 🟢 BULLISH | **NVDA** | Williams %R — Oversold | 59.6 | 64.5% |
+| 🟢 BULLISH | **TSLA** | VWAP Deviation — Oversold | 54.8 | 60.9% |
+| 🟢 BULLISH | **APP** | MACD Bullish Crossover | 54.7 | 61.1% |
 
 ## Latest News
 
-- [U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says](https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html) — *CNBC Markets*
-- [Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary](https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html) — *CNBC Markets*
-- [Thrive Holdings unit prices $3.45B in notes to fund ADT buyout](https://www.investing.com/news/company-news/thrive-holdings-unit-prices-345b-in-notes-to-fund-adt-buyout-93CH-5078062) — *Investing.com*
-- [Air France-KLM sees stronger-than-expected Brazil results in 2026, adds peak-season flights](https://www.investing.com/news/stock-market-news/air-franceklm-sees-strongerthanexpected-brazil-results-in-2026-adds-peakseason-flights-5077326) — *Investing.com*
-- [Why is Nextdc stock surging today?](https://www.investing.com/news/stock-market-news/why-is-nextdc-stock-surging-today-93CH-5078060) — *Investing.com*
-- [Why is Endeavour stock falling today?](https://www.investing.com/news/stock-market-news/why-is-endeavour-stock-falling-today-93CH-5078059) — *Investing.com*
-- [Why is Southern Cross Electrical Engineering stock rallying today?](https://www.investing.com/news/stock-market-news/why-is-southern-cross-electrical-engineering-stock-rallying-today-93CH-5078058) — *Investing.com*
-- [Dollar firms after Fed’s hawkish hike; weak yen spurs trader caution](https://www.investing.com/news/economy-news/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-5078056) — *Investing.com*
-- [Pinnacle West Capital declares $0.925 dividend](https://seekingalpha.com/news/4681033-pinnacle-west-capital-declares-0_925-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Marriott Vacations raises dividend by 4% to $0.83](https://seekingalpha.com/news/4681034-marriott-vacations-raises-dividend-by-4-to-083?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Quantumania: How quantum computers work and why they could threaten digital security](https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html) — *CNBC Markets*
+- [Standard Chartered says Bank of England to raise interest rates next week](https://www.investing.com/news/economy-news/standard-chartered-says-bank-of-england-to-raise-interest-rates-next-week-5081076) — *Investing.com*
+- [Nvidia shares test post-Huang departure lows as AI fears mount](https://www.investing.com/news/stock-market-news/nvidia-shares-test-posthuang-departure-lows-as-ai-fears-mount-5081075) — *Investing.com*
+- [MBX Biosciences prices $400M public offering at $76.00/share](https://seekingalpha.com/news/4681474-mbx-biosciences-prices-400m-public-offering-at-7600share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Why is Carborundum Universal stock surging today?](https://www.investing.com/news/stock-market-news/why-is-carborundum-universal-stock-surging-today-93CH-5081073) — *Investing.com*
+- [Why is Taiwan Weighted index crashing today?](https://www.investing.com/news/stock-market-news/why-is-taiwan-weighted-index-crashing-today-93CH-5081071) — *Investing.com*
+- [Dianthus Therapeutics prices 3.89M-share upsized offering at $90.00/share](https://seekingalpha.com/news/4681469-dianthus-therapeutics-prices-389m-share-upsized-offering-at-9000share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Roblox legal chief sells $263,261 in class A common stock](https://www.investing.com/news/insider-trading-news/roblox-legal-chief-sells-263261-in-class-a-common-stock-93CH-5081069) — *Investing.com*
+- [Riskified director Erez Shachar sells $538,165 in company stock](https://www.investing.com/news/insider-trading-news/riskified-director-erez-shachar-sells-538165-in-company-stock-93CH-5081068) — *Investing.com*
+- [Solus Alternative Asset Management sells $325,297 in Bristow Group](https://www.investing.com/news/insider-trading-news/solus-alternative-asset-management-sells-325297-in-bristow-group-93CH-5081067) — *Investing.com*
 
 ---
 *Investment Daily — Not financial advice.*

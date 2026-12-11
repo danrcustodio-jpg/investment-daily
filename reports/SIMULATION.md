@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 216** &nbsp;·&nbsp; Updated: Dec 10 2026 03:50 AM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 217** &nbsp;·&nbsp; Updated: Dec 11 2026 06:04 AM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.24%** &nbsp; ($+6,287) |
-| SPY Benchmark | +2.40% &nbsp; ($+4,649 if 100% SPY) |
-| Alpha vs SPY | **+0.84%** &nbsp; ✅ Outperforming |
+| Portfolio P&L | **+3.25%** &nbsp; ($+6,311) |
+| SPY Benchmark | -0.61% &nbsp; ($-1,176 if 100% SPY) |
+| Alpha vs SPY | **+3.86%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $200,287 |
+| Current Value | $200,311 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,092 | — | $+5,195 | +2.66% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,092 | — | $+5,219 | +2.68% |
 
 ## Daily Equity Curve
 
@@ -176,31 +176,31 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 10 2026 03:50 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 11 2026 06:04 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AMD** | VWAP Deviation — Oversold — Score 77.0, Win Rate 66.7%, Avg 5d Return 3.14%, Max Drawdown … |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **RKLB** | Vortex — Bullish — Score 76.7, Win Rate 58.3%, Avg 5d Return 5.86%, Max Drawdown -17.34%, … |
-| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **AERO-USD** | RSI Oversold — Score 68.2, Win Rate 59.0%, Avg 5d Return 4.65%, Max Drawdown -56.68%, Shar… |
-
-### 🔍 NEW OPPORTUNITY — AMD
-
-**Signal Analysis:** VWAP Deviation — Oversold — Score 77.0, Win Rate 66.7%, Avg 5d Return 3.14%, Max Drawdown -23.65%, Sharpe 2.9. No conflicting bearish signals.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
-
-### 🔍 NEW OPPORTUNITY — RKLB
-
-**Signal Analysis:** Vortex — Bullish — Score 76.7, Win Rate 58.3%, Avg 5d Return 5.86%, Max Drawdown -17.34%, Sharpe 3.44. No conflicting bearish signals.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | RSI Oversold — Score 73.8, Win Rate 62.7%, Avg 5d Return 6.18%, Max Drawdown -56.68%, Shar… |
+| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **NVDA** | Williams %R — Oversold — Score 59.6, Win Rate 64.5%, Avg 5d Return 1.89%, Max Drawdown -75… |
+| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **XLK** | VWAP Deviation — Oversold — Score 64.0, Win Rate 58.1%, Avg 5d Return 1.69%, Max Drawdown … |
 
 ### 🔍 NEW OPPORTUNITY — AERO-USD
 
-**Signal Analysis:** RSI Oversold — Score 68.2, Win Rate 59.0%, Avg 5d Return 4.65%, Max Drawdown -56.68%, Sharpe 2.39. 1 minor bearish signal(s), max confidence 71.3.
+**Signal Analysis:** RSI Oversold — Score 73.8, Win Rate 62.7%, Avg 5d Return 6.18%, Max Drawdown -56.68%, Sharpe 3.65. 1 minor bearish signal(s), max confidence 71.3.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,092 deployable. Entry slippage est. $25.
+
+### 🔍 NEW OPPORTUNITY — NVDA
+
+**Signal Analysis:** Williams %R — Oversold — Score 59.6, Win Rate 64.5%, Avg 5d Return 1.89%, Max Drawdown -75.9%, Sharpe 1.57. No conflicting bearish signals.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
+
+### 🔍 NEW OPPORTUNITY — XLK
+
+**Signal Analysis:** VWAP Deviation — Oversold — Score 64.0, Win Rate 58.1%, Avg 5d Return 1.69%, Max Drawdown -22.76%, Sharpe 2.28. No conflicting bearish signals.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
 
 ## Position Rationale
 
