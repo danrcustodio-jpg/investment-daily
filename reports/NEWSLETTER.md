@@ -1,54 +1,54 @@
-# Daily Newsletter — Friday, December 11, 2026
-Generated at 06:04 AM
+# Daily Newsletter — Saturday, December 12, 2026
+Generated at 06:02 AM
 
-## Market Sentiment: Bearish
+## Market Sentiment: Neutral
 
-**Strategy Signals:** 61 total &nbsp;·&nbsp; 🟢 25 Bullish &nbsp;·&nbsp; 🔴 36 Bearish
+**Strategy Signals:** 58 total &nbsp;·&nbsp; 🟢 35 Bullish &nbsp;·&nbsp; 🔴 23 Bearish
 
 ## Top Movers
 
 | Ticker | Name | Price | Change |
 |---|---|---|---|
-| **^VIX** | VIX (Fear Index) | $26.23 | 📈 +26.53% |
-| **SOL-USD** | Solana | $57.43 | 📉 -7.94% |
-| **BTC-USD** | Bitcoin | $46530.86 | 📉 -7.71% |
-| **ETH-USD** | Ethereum | $1441.62 | 📉 -4.50% |
-| **XLK** | Tech (XLK) | $154.20 | 📉 -4.15% |
-| **XLI** | Industrials (XLI) | $162.46 | 📉 -3.63% |
-| **^DJI** | Dow Jones | $49148.59 | 📉 -3.13% |
-| **CL=F** | Crude Oil | $79.35 | 📉 -3.13% |
-| **^IXIC** | NASDAQ | $23334.34 | 📉 -3.03% |
-| **^RUT** | Russell 2000 | $2653.03 | 📉 -2.99% |
+| **^VIX** | VIX (Fear Index) | $23.25 | 📉 -11.36% |
+| **CL=F** | Crude Oil | $77.20 | 📉 -5.75% |
+| **XLE** | Energy (XLE) | $58.82 | 📉 -4.81% |
+| **SI=F** | Silver | $43.29 | 📉 -1.39% |
+| **BTC-USD** | Bitcoin | $47461.08 | 📈 +1.25% |
+| **XLK** | Tech (XLK) | $156.07 | 📈 +1.21% |
+| **EURUSD=X** | EUR/USD | $1.08 | 📉 -1.19% |
+| **GBPUSD=X** | GBP/USD | $1.29 | 📉 -1.09% |
+| **^IXIC** | NASDAQ | $23587.96 | 📈 +1.09% |
+| **^TNX** | 10-Year Treasury Yield | $4.88 | 📉 -0.93% |
 
 ## Top Strategy Signals
 
 | Direction | Ticker | Strategy | Confidence | Win Rate |
 |---|---|---|---|---|
+| 🟢 BULLISH | **XLE** | Keltner — Lower Channel Touch | 87.9 | 75.0% |
+| 🟢 BULLISH | **XLE** | VWAP Deviation — Oversold | 87.7 | 73.7% |
+| 🟢 BULLISH | **XLE** | Williams %R — Oversold | 86.6 | 73.2% |
 | 🟢 BULLISH | **AAPL** | Williams %R — Oversold | 79.8 | 63.0% |
-| 🟢 BULLISH | **XLE** | Vortex — Bullish | 79.5 | 70.0% |
-| 🟢 BULLISH | **AMD** | VWAP Deviation — Oversold | 77.0 | 66.7% |
-| 🟢 BULLISH | **AERO-USD** | RSI Oversold | 73.8 | 62.7% |
-| 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 70.8 | 61.0% |
-| 🟢 BULLISH | **UPRO** | Keltner — Lower Channel Touch | 70.3 | 65.5% |
-| 🟢 BULLISH | **AERO-USD** | Keltner — Lower Channel Touch | 65.2 | 53.8% |
-| 🟢 BULLISH | **XLK** | VWAP Deviation — Oversold | 64.0 | 58.1% |
-| 🟢 BULLISH | **UPRO** | VWAP Deviation — Oversold | 60.2 | 60.3% |
+| 🟢 BULLISH | **AMD** | VWAP Deviation — Oversold | 76.8 | 65.9% |
+| 🟢 BULLISH | **AERO-USD** | RSI Oversold | 71.6 | 57.8% |
+| 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 70.2 | 60.4% |
+| 🟢 BULLISH | **UPRO** | Keltner — Lower Channel Touch | 68.5 | 64.3% |
+| 🟢 BULLISH | **TQQQ** | Vortex — Bullish | 66.8 | 63.6% |
+| 🟢 BULLISH | **AERO-USD** | Keltner — Lower Channel Touch | 64.9 | 53.2% |
 | 🟢 BULLISH | **NVDA** | Williams %R — Oversold | 59.6 | 64.5% |
-| 🟢 BULLISH | **TSLA** | VWAP Deviation — Oversold | 54.8 | 60.9% |
-| 🟢 BULLISH | **APP** | MACD Bullish Crossover | 54.7 | 61.1% |
+| 🟢 BULLISH | **VOO** | Vortex — Bullish | 59.5 | 64.0% |
 
 ## Latest News
 
-- [Quantumania: How quantum computers work and why they could threaten digital security](https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html) — *CNBC Markets*
-- [Standard Chartered says Bank of England to raise interest rates next week](https://www.investing.com/news/economy-news/standard-chartered-says-bank-of-england-to-raise-interest-rates-next-week-5081076) — *Investing.com*
-- [Nvidia shares test post-Huang departure lows as AI fears mount](https://www.investing.com/news/stock-market-news/nvidia-shares-test-posthuang-departure-lows-as-ai-fears-mount-5081075) — *Investing.com*
-- [MBX Biosciences prices $400M public offering at $76.00/share](https://seekingalpha.com/news/4681474-mbx-biosciences-prices-400m-public-offering-at-7600share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Why is Carborundum Universal stock surging today?](https://www.investing.com/news/stock-market-news/why-is-carborundum-universal-stock-surging-today-93CH-5081073) — *Investing.com*
-- [Why is Taiwan Weighted index crashing today?](https://www.investing.com/news/stock-market-news/why-is-taiwan-weighted-index-crashing-today-93CH-5081071) — *Investing.com*
-- [Dianthus Therapeutics prices 3.89M-share upsized offering at $90.00/share](https://seekingalpha.com/news/4681469-dianthus-therapeutics-prices-389m-share-upsized-offering-at-9000share?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Roblox legal chief sells $263,261 in class A common stock](https://www.investing.com/news/insider-trading-news/roblox-legal-chief-sells-263261-in-class-a-common-stock-93CH-5081069) — *Investing.com*
-- [Riskified director Erez Shachar sells $538,165 in company stock](https://www.investing.com/news/insider-trading-news/riskified-director-erez-shachar-sells-538165-in-company-stock-93CH-5081068) — *Investing.com*
-- [Solus Alternative Asset Management sells $325,297 in Bristow Group](https://www.investing.com/news/insider-trading-news/solus-alternative-asset-management-sells-325297-in-bristow-group-93CH-5081067) — *Investing.com*
+- [Oportun Financial controller sells $58,136 in common stock](https://www.investing.com/news/insider-trading-news/oportun-financial-controller-sells-58136-in-common-stock-93CH-5083287) — *Investing.com*
+- [Tutor Perini executive chairman sells $4.33 million in stock](https://www.investing.com/news/insider-trading-news/tutor-perini-executive-chairman-sells-433-million-in-stock-93CH-5083286) — *Investing.com*
+- [US Senate passes funding bill that also gives Trump control over Copyright Office](https://www.investing.com/news/economy-news/in-potential-boon-for-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office-5082617) — *Investing.com*
+- [US calls Mexico’s manufacturing practices unreasonable and actionable under trade practices act](https://www.investing.com/news/economy-news/uscalls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act-5083281) — *Investing.com*
+- [Ramaco Resources officer Evan Jenkins buys $50,000 in stock](https://www.investing.com/news/insider-trading-news/ramaco-resources-officer-evan-jenkins-buys-50000-in-stock-93CH-5083279) — *Investing.com*
+- [Axos Financial director sells $172,614 in common stock](https://www.investing.com/news/insider-trading-news/axos-financial-director-sells-172614-in-common-stock-93CH-5083273) — *Investing.com*
+- [Willamette Valley Vineyards president buys $7,800 in stock](https://www.investing.com/news/insider-trading-news/willamette-valley-vineyards-president-buys-7800-in-stock-93CH-5083264) — *Investing.com*
+- [Cryoport director Ramkumar Mandalam sells $248,003 in stock](https://www.investing.com/news/insider-trading-news/cryoport-director-ramkumar-mandalam-sells-248003-in-stock-93CH-5083263) — *Investing.com*
+- [How to tell whether AI is safe](https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52) — *Financial Times*
+- [Britain’s fatal laughter](https://www.ft.com/content/4a06e3c7-79f0-40f9-8673-9f658cc257f6?syn-25a6b1a6=1) — *Financial Times*
 
 ---
 *Investment Daily — Not financial advice.*
