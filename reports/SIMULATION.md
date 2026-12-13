@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 218** &nbsp;·&nbsp; Updated: Dec 12 2026 06:16 AM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 219** &nbsp;·&nbsp; Updated: Dec 13 2026 04:49 AM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.27%** &nbsp; ($+6,335) |
+| Portfolio P&L | **+3.28%** &nbsp; ($+6,359) |
 | SPY Benchmark | -0.35% &nbsp; ($-685 if 100% SPY) |
-| Alpha vs SPY | **+3.62%** &nbsp; ✅ Outperforming |
+| Alpha vs SPY | **+3.63%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $200,335 |
+| Current Value | $200,359 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,092 | — | $+5,243 | +2.69% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,092 | — | $+5,267 | +2.70% |
 
 ## Daily Equity Curve
 
@@ -178,23 +178,23 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 12 2026 06:16 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 13 2026 04:49 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | RSI Oversold — Score 71.6, Win Rate 57.8%, Avg 5d Return 5.55%, Max Drawdown -56.68%, Shar… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AMD** | VWAP Deviation — Oversold — Score 76.8, Win Rate 65.9%, Avg 5d Return 3.05%, Max Drawdown … |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **MRVL** | Chaikin Money Flow — Bullish — Score 70.2, Win Rate 60.4%, Avg 5d Return 2.94%, Max Drawdo… |
 | 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **TQQQ** | Vortex — Bullish — Score 66.8, Win Rate 63.6%, Avg 5d Return 1.75%, Max Drawdown -15.24%, … |
-
-### 🔍 NEW OPPORTUNITY — AERO-USD
-
-**Signal Analysis:** RSI Oversold — Score 71.6, Win Rate 57.8%, Avg 5d Return 5.55%, Max Drawdown -56.68%, Sharpe 3.29. No conflicting bearish signals.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,092 deployable. Entry slippage est. $25.
 
 ### 🔍 NEW OPPORTUNITY — AMD
 
 **Signal Analysis:** VWAP Deviation — Oversold — Score 76.8, Win Rate 65.9%, Avg 5d Return 3.05%, Max Drawdown -23.65%, Sharpe 2.79. No conflicting bearish signals.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
+
+### 🔍 NEW OPPORTUNITY — MRVL
+
+**Signal Analysis:** Chaikin Money Flow — Bullish — Score 70.2, Win Rate 60.4%, Avg 5d Return 2.94%, Max Drawdown -59.54%, Sharpe 1.99. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
 

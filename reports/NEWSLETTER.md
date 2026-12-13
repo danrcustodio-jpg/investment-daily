@@ -1,9 +1,9 @@
-# Daily Newsletter — Saturday, December 12, 2026
-Generated at 06:02 AM
+# Daily Newsletter — Sunday, December 13, 2026
+Generated at 04:49 AM
 
 ## Market Sentiment: Neutral
 
-**Strategy Signals:** 58 total &nbsp;·&nbsp; 🟢 35 Bullish &nbsp;·&nbsp; 🔴 23 Bearish
+**Strategy Signals:** 56 total &nbsp;·&nbsp; 🟢 33 Bullish &nbsp;·&nbsp; 🔴 23 Bearish
 
 ## Top Movers
 
@@ -12,13 +12,13 @@ Generated at 06:02 AM
 | **^VIX** | VIX (Fear Index) | $23.25 | 📉 -11.36% |
 | **CL=F** | Crude Oil | $77.20 | 📉 -5.75% |
 | **XLE** | Energy (XLE) | $58.82 | 📉 -4.81% |
+| **BTC-USD** | Bitcoin | $48040.34 | 📈 +2.36% |
+| **ETH-USD** | Ethereum | $1474.78 | 📈 +1.81% |
 | **SI=F** | Silver | $43.29 | 📉 -1.39% |
-| **BTC-USD** | Bitcoin | $47461.08 | 📈 +1.25% |
 | **XLK** | Tech (XLK) | $156.07 | 📈 +1.21% |
 | **EURUSD=X** | EUR/USD | $1.08 | 📉 -1.19% |
-| **GBPUSD=X** | GBP/USD | $1.29 | 📉 -1.09% |
 | **^IXIC** | NASDAQ | $23587.96 | 📈 +1.09% |
-| **^TNX** | 10-Year Treasury Yield | $4.88 | 📉 -0.93% |
+| **SOL-USD** | Solana | $57.88 | 📈 +1.06% |
 
 ## Top Strategy Signals
 
@@ -29,26 +29,26 @@ Generated at 06:02 AM
 | 🟢 BULLISH | **XLE** | Williams %R — Oversold | 86.6 | 73.2% |
 | 🟢 BULLISH | **AAPL** | Williams %R — Oversold | 79.8 | 63.0% |
 | 🟢 BULLISH | **AMD** | VWAP Deviation — Oversold | 76.8 | 65.9% |
-| 🟢 BULLISH | **AERO-USD** | RSI Oversold | 71.6 | 57.8% |
 | 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 70.2 | 60.4% |
 | 🟢 BULLISH | **UPRO** | Keltner — Lower Channel Touch | 68.5 | 64.3% |
 | 🟢 BULLISH | **TQQQ** | Vortex — Bullish | 66.8 | 63.6% |
-| 🟢 BULLISH | **AERO-USD** | Keltner — Lower Channel Touch | 64.9 | 53.2% |
 | 🟢 BULLISH | **NVDA** | Williams %R — Oversold | 59.6 | 64.5% |
 | 🟢 BULLISH | **VOO** | Vortex — Bullish | 59.5 | 64.0% |
+| 🟢 BULLISH | **IWM** | Williams %R — Oversold | 58.9 | 58.0% |
+| 🟢 BULLISH | **UPRO** | VWAP Deviation — Oversold | 58.7 | 59.7% |
 
 ## Latest News
 
-- [Oportun Financial controller sells $58,136 in common stock](https://www.investing.com/news/insider-trading-news/oportun-financial-controller-sells-58136-in-common-stock-93CH-5083287) — *Investing.com*
-- [Tutor Perini executive chairman sells $4.33 million in stock](https://www.investing.com/news/insider-trading-news/tutor-perini-executive-chairman-sells-433-million-in-stock-93CH-5083286) — *Investing.com*
-- [US Senate passes funding bill that also gives Trump control over Copyright Office](https://www.investing.com/news/economy-news/in-potential-boon-for-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office-5082617) — *Investing.com*
-- [US calls Mexico’s manufacturing practices unreasonable and actionable under trade practices act](https://www.investing.com/news/economy-news/uscalls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act-5083281) — *Investing.com*
-- [Ramaco Resources officer Evan Jenkins buys $50,000 in stock](https://www.investing.com/news/insider-trading-news/ramaco-resources-officer-evan-jenkins-buys-50000-in-stock-93CH-5083279) — *Investing.com*
-- [Axos Financial director sells $172,614 in common stock](https://www.investing.com/news/insider-trading-news/axos-financial-director-sells-172614-in-common-stock-93CH-5083273) — *Investing.com*
-- [Willamette Valley Vineyards president buys $7,800 in stock](https://www.investing.com/news/insider-trading-news/willamette-valley-vineyards-president-buys-7800-in-stock-93CH-5083264) — *Investing.com*
-- [Cryoport director Ramkumar Mandalam sells $248,003 in stock](https://www.investing.com/news/insider-trading-news/cryoport-director-ramkumar-mandalam-sells-248003-in-stock-93CH-5083263) — *Investing.com*
-- [How to tell whether AI is safe](https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52) — *Financial Times*
-- [Britain’s fatal laughter](https://www.ft.com/content/4a06e3c7-79f0-40f9-8673-9f658cc257f6?syn-25a6b1a6=1) — *Financial Times*
+- [Trump says Putin will join G20 summit virtually, excludes Zelenskyy](https://www.investing.com/news/economy-news/trump-says-putin-will-join-g20-summit-virtually-excludes-zelenskyy-5083795) — *Investing.com*
+- [5 urgent governance challenges AI must answer](https://www.investing.com/news/stock-market-news/5-urgent-governance-challenges-ai-must-answer-5083781) — *Investing.com*
+- [Britain’s Burnham to push for global AI safety agreement at G20 summit](https://www.investing.com/news/economy-news/britains-burnham-to-push-for-global-ai-safety-agreement-at-g20-summit-5083778) — *Investing.com*
+- [Citi Trends director buys $36,200 in company stock](https://www.investing.com/news/insider-trading-news/citi-trends-director-buys-36200-in-company-stock-93CH-5083773) — *Investing.com*
+- [Canada clinches India trade deal with farm tariff concessions, investment pledges](https://www.investing.com/news/economy-news/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges-5083762) — *Investing.com*
+- [SK Hynix leveraged ETF crash triggers regulatory crackdown across Asia](https://www.investing.com/news/stock-market-news/sk-hynix-leveraged-etf-crash-triggers-regulatory-crackdown-across-asia-5083753) — *Investing.com*
+- [Japan Post sells $1.37 million in Aflac shares](https://www.investing.com/news/insider-trading-news/japan-post-sells-137-million-in-aflac-shares-93CH-5083740) — *Investing.com*
+- [Retractable Technologies CEO buys $5,656 in company stock](https://www.investing.com/news/insider-trading-news/retractable-technologies-ceo-buys-5656-in-company-stock-93CH-5083739) — *Investing.com*
+- [What can the ‘Dot-com’ dollar teach us about the ‘AI Dollar’?](https://www.investing.com/news/stock-market-news/what-can-the-dotcom-dollar-teach-us-about-the-ai-dollar-5083736) — *Investing.com*
+- [Oil States International director sells $125,136 in stock](https://www.investing.com/news/insider-trading-news/oil-states-international-director-sells-125136-in-stock-93CH-5083733) — *Investing.com*
 
 ---
 *Investment Daily — Not financial advice.*
