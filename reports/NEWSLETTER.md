@@ -1,24 +1,24 @@
-# Daily Newsletter — Sunday, December 13, 2026
-Generated at 04:49 AM
+# Daily Newsletter — Monday, December 14, 2026
+Generated at 03:56 AM
 
 ## Market Sentiment: Neutral
 
-**Strategy Signals:** 56 total &nbsp;·&nbsp; 🟢 33 Bullish &nbsp;·&nbsp; 🔴 23 Bearish
+**Strategy Signals:** 53 total &nbsp;·&nbsp; 🟢 31 Bullish &nbsp;·&nbsp; 🔴 22 Bearish
 
 ## Top Movers
 
 | Ticker | Name | Price | Change |
 |---|---|---|---|
 | **^VIX** | VIX (Fear Index) | $23.25 | 📉 -11.36% |
-| **CL=F** | Crude Oil | $77.20 | 📉 -5.75% |
 | **XLE** | Energy (XLE) | $58.82 | 📉 -4.81% |
-| **BTC-USD** | Bitcoin | $48040.34 | 📈 +2.36% |
-| **ETH-USD** | Ethereum | $1474.78 | 📈 +1.81% |
-| **SI=F** | Silver | $43.29 | 📉 -1.39% |
+| **NG=F** | Natural Gas | $3.91 | 📉 -1.64% |
 | **XLK** | Tech (XLK) | $156.07 | 📈 +1.21% |
-| **EURUSD=X** | EUR/USD | $1.08 | 📉 -1.19% |
+| **SOL-USD** | Solana | $57.74 | 📈 +1.14% |
 | **^IXIC** | NASDAQ | $23587.96 | 📈 +1.09% |
-| **SOL-USD** | Solana | $57.88 | 📈 +1.06% |
+| **ETH-USD** | Ethereum | $1472.94 | 📈 +1.05% |
+| **^TNX** | 10-Year Treasury Yield | $4.88 | 📉 -0.93% |
+| **CL=F** | Crude Oil | $77.88 | 📈 +0.88% |
+| **XLY** | Consumer Disc. (XLY) | $115.27 | 📈 +0.80% |
 
 ## Top Strategy Signals
 
@@ -39,16 +39,16 @@ Generated at 04:49 AM
 
 ## Latest News
 
-- [Trump says Putin will join G20 summit virtually, excludes Zelenskyy](https://www.investing.com/news/economy-news/trump-says-putin-will-join-g20-summit-virtually-excludes-zelenskyy-5083795) — *Investing.com*
-- [5 urgent governance challenges AI must answer](https://www.investing.com/news/stock-market-news/5-urgent-governance-challenges-ai-must-answer-5083781) — *Investing.com*
-- [Britain’s Burnham to push for global AI safety agreement at G20 summit](https://www.investing.com/news/economy-news/britains-burnham-to-push-for-global-ai-safety-agreement-at-g20-summit-5083778) — *Investing.com*
-- [Citi Trends director buys $36,200 in company stock](https://www.investing.com/news/insider-trading-news/citi-trends-director-buys-36200-in-company-stock-93CH-5083773) — *Investing.com*
-- [Canada clinches India trade deal with farm tariff concessions, investment pledges](https://www.investing.com/news/economy-news/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges-5083762) — *Investing.com*
-- [SK Hynix leveraged ETF crash triggers regulatory crackdown across Asia](https://www.investing.com/news/stock-market-news/sk-hynix-leveraged-etf-crash-triggers-regulatory-crackdown-across-asia-5083753) — *Investing.com*
-- [Japan Post sells $1.37 million in Aflac shares](https://www.investing.com/news/insider-trading-news/japan-post-sells-137-million-in-aflac-shares-93CH-5083740) — *Investing.com*
-- [Retractable Technologies CEO buys $5,656 in company stock](https://www.investing.com/news/insider-trading-news/retractable-technologies-ceo-buys-5656-in-company-stock-93CH-5083739) — *Investing.com*
-- [What can the ‘Dot-com’ dollar teach us about the ‘AI Dollar’?](https://www.investing.com/news/stock-market-news/what-can-the-dotcom-dollar-teach-us-about-the-ai-dollar-5083736) — *Investing.com*
-- [Oil States International director sells $125,136 in stock](https://www.investing.com/news/insider-trading-news/oil-states-international-director-sells-125136-in-stock-93CH-5083733) — *Investing.com*
+- [Hershey Trust Co. sells $3.45M in Hershey shares](https://www.investing.com/news/insider-trading-news/hershey-trust-co-sells-345m-in-hershey-shares-93CH-5084256) — *Investing.com*
+- [Chime Financial accounting chief sells $642,529 in stock](https://www.investing.com/news/insider-trading-news/chime-financial-accounting-chief-sells-642529-in-stock-93CH-5084255) — *Investing.com*
+- [Playboy director Tracey Edmonds sells $30,043 in company stock](https://www.investing.com/news/insider-trading-news/playboy-director-tracey-edmonds-sells-30043-in-company-stock-93CH-5084254) — *Investing.com*
+- [Australian prime minister urges human control of AI amid wave of cyberattacks](https://www.investing.com/news/stock-market-news/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks-5084136) — *Investing.com*
+- [GE Aerospace to revise approach to fix engine issue for Boeing 777X](https://www.investing.com/news/stock-market-news/ge-aerospace-to-revise-engine-seal-design-for-boeing-777x-the-air-current-reports-5084214) — *Investing.com*
+- [Microsoft president warns lack of public trust could hold back AI innovation](https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html) — *CNBC Markets*
+- [Anthropic shares fall in extended trade as big lockup expiry looms](https://www.investing.com/news/stock-market-news/anthropic-shares-fall-in-extended-trade-as-big-lockup-expiry-looms-5084250) — *Investing.com*
+- [Asia stocks rise as chipmakers rebound; AI concerns remain](https://www.investing.com/news/stock-market-news/asia-stocks-rise-as-chipmakers-rebound-ai-concerns-remain-5084249) — *Investing.com*
+- [Venture Global general counsel sells $35.7 million in stock](https://www.investing.com/news/insider-trading-news/venture-global-general-counsel-sells-357-million-in-stock-93CH-5084246) — *Investing.com*
+- [Rockwell Automation officer Isaac Woods sells $66,624 in stock](https://www.investing.com/news/insider-trading-news/rockwell-automation-officer-isaac-woods-sells-66624-in-stock-93CH-5084245) — *Investing.com*
 
 ---
 *Investment Daily — Not financial advice.*
