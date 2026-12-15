@@ -1,54 +1,54 @@
-# Daily Newsletter — Monday, December 14, 2026
-Generated at 03:56 AM
+# Daily Newsletter — Tuesday, December 15, 2026
+Generated at 10:15 AM
 
-## Market Sentiment: Neutral
+## Market Sentiment: Bearish
 
-**Strategy Signals:** 53 total &nbsp;·&nbsp; 🟢 31 Bullish &nbsp;·&nbsp; 🔴 22 Bearish
+**Strategy Signals:** 73 total &nbsp;·&nbsp; 🟢 37 Bullish &nbsp;·&nbsp; 🔴 36 Bearish
 
 ## Top Movers
 
 | Ticker | Name | Price | Change |
 |---|---|---|---|
-| **^VIX** | VIX (Fear Index) | $23.25 | 📉 -11.36% |
-| **XLE** | Energy (XLE) | $58.82 | 📉 -4.81% |
-| **NG=F** | Natural Gas | $3.91 | 📉 -1.64% |
-| **XLK** | Tech (XLK) | $156.07 | 📈 +1.21% |
-| **SOL-USD** | Solana | $57.74 | 📈 +1.14% |
-| **^IXIC** | NASDAQ | $23587.96 | 📈 +1.09% |
-| **ETH-USD** | Ethereum | $1472.94 | 📈 +1.05% |
-| **^TNX** | 10-Year Treasury Yield | $4.88 | 📉 -0.93% |
-| **CL=F** | Crude Oil | $77.88 | 📈 +0.88% |
-| **XLY** | Consumer Disc. (XLY) | $115.27 | 📈 +0.80% |
+| **^VIX** | VIX (Fear Index) | $23.62 | 📉 -4.02% |
+| **SI=F** | Silver | $43.02 | 📈 +3.09% |
+| **XLK** | Tech (XLK) | $153.19 | 📉 -1.85% |
+| **BTC-USD** | Bitcoin | $45001.20 | 📉 -1.52% |
+| **NG=F** | Natural Gas | $3.89 | 📉 -1.27% |
+| **XLF** | Financials (XLF) | $53.66 | 📉 -1.20% |
+| **^IXIC** | NASDAQ | $23308.75 | 📉 -1.18% |
+| **^GSPC** | S&P 500 | $6984.58 | 📉 -1.15% |
+| **VOO** | S&P 500 (VOO) | $641.02 | 📉 -1.14% |
+| **GC=F** | Gold | $3729.80 | 📈 +1.09% |
 
 ## Top Strategy Signals
 
 | Direction | Ticker | Strategy | Confidence | Win Rate |
 |---|---|---|---|---|
+| 🟢 BULLISH | **XLE** | RSI Oversold | 96.9 | 92.3% |
 | 🟢 BULLISH | **XLE** | Keltner — Lower Channel Touch | 87.9 | 75.0% |
 | 🟢 BULLISH | **XLE** | VWAP Deviation — Oversold | 87.7 | 73.7% |
 | 🟢 BULLISH | **XLE** | Williams %R — Oversold | 86.6 | 73.2% |
-| 🟢 BULLISH | **AAPL** | Williams %R — Oversold | 79.8 | 63.0% |
-| 🟢 BULLISH | **AMD** | VWAP Deviation — Oversold | 76.8 | 65.9% |
-| 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 70.2 | 60.4% |
+| 🟢 BULLISH | **AAPL** | VWAP Deviation — Oversold | 86.2 | 75.6% |
+| 🟢 BULLISH | **ATOM-USD** | MFI — Oversold | 83.0 | 80.0% |
+| 🟢 BULLISH | **MSFT** | MFI — Oversold | 82.9 | 78.6% |
+| 🟢 BULLISH | **MSFT** | RSI Oversold | 81.0 | 70.4% |
+| 🟢 BULLISH | **AAPL** | Williams %R — Oversold | 80.8 | 64.6% |
+| 🟢 BULLISH | **AAPL** | Keltner — Lower Channel Touch | 78.1 | 56.8% |
+| 🟢 BULLISH | **AMD** | VWAP Deviation — Oversold | 76.5 | 64.8% |
 | 🟢 BULLISH | **UPRO** | Keltner — Lower Channel Touch | 68.5 | 64.3% |
-| 🟢 BULLISH | **TQQQ** | Vortex — Bullish | 66.8 | 63.6% |
-| 🟢 BULLISH | **NVDA** | Williams %R — Oversold | 59.6 | 64.5% |
-| 🟢 BULLISH | **VOO** | Vortex — Bullish | 59.5 | 64.0% |
-| 🟢 BULLISH | **IWM** | Williams %R — Oversold | 58.9 | 58.0% |
-| 🟢 BULLISH | **UPRO** | VWAP Deviation — Oversold | 58.7 | 59.7% |
 
 ## Latest News
 
-- [Hershey Trust Co. sells $3.45M in Hershey shares](https://www.investing.com/news/insider-trading-news/hershey-trust-co-sells-345m-in-hershey-shares-93CH-5084256) — *Investing.com*
-- [Chime Financial accounting chief sells $642,529 in stock](https://www.investing.com/news/insider-trading-news/chime-financial-accounting-chief-sells-642529-in-stock-93CH-5084255) — *Investing.com*
-- [Playboy director Tracey Edmonds sells $30,043 in company stock](https://www.investing.com/news/insider-trading-news/playboy-director-tracey-edmonds-sells-30043-in-company-stock-93CH-5084254) — *Investing.com*
-- [Australian prime minister urges human control of AI amid wave of cyberattacks](https://www.investing.com/news/stock-market-news/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks-5084136) — *Investing.com*
-- [GE Aerospace to revise approach to fix engine issue for Boeing 777X](https://www.investing.com/news/stock-market-news/ge-aerospace-to-revise-engine-seal-design-for-boeing-777x-the-air-current-reports-5084214) — *Investing.com*
-- [Microsoft president warns lack of public trust could hold back AI innovation](https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html) — *CNBC Markets*
-- [Anthropic shares fall in extended trade as big lockup expiry looms](https://www.investing.com/news/stock-market-news/anthropic-shares-fall-in-extended-trade-as-big-lockup-expiry-looms-5084250) — *Investing.com*
-- [Asia stocks rise as chipmakers rebound; AI concerns remain](https://www.investing.com/news/stock-market-news/asia-stocks-rise-as-chipmakers-rebound-ai-concerns-remain-5084249) — *Investing.com*
-- [Venture Global general counsel sells $35.7 million in stock](https://www.investing.com/news/insider-trading-news/venture-global-general-counsel-sells-357-million-in-stock-93CH-5084246) — *Investing.com*
-- [Rockwell Automation officer Isaac Woods sells $66,624 in stock](https://www.investing.com/news/insider-trading-news/rockwell-automation-officer-isaac-woods-sells-66624-in-stock-93CH-5084245) — *Investing.com*
+- [Michael Burry steps up buying in Hong Kong stocks](https://seekingalpha.com/news/4682427-michael-burry-steps-up-buying-in-hong-kong-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Volkswagen set for tense talks with workers over German cuts](https://www.investing.com/news/stock-market-news/volkswagen-workers-set-for-tense-talks-as-german-plants-compete-for-future-5086458) — *Investing.com*
+- [Exxon told senators a proposed oil windfall tax would raise fuel costs](https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html) — *CNBC Markets*
+- [Webuy to take 49% stake in Malaysia’s Hongly Group](https://seekingalpha.com/news/4682464-webuy-to-take-49-stake-in-malaysias-hongly-group?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [U.S. stock futures advance as Oracle earnings beat underpins tech gains](https://www.investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091) — *Investing.com*
+- [European shares retreat as AI doubts linger, dollar firms](https://www.investing.com/news/economy-news/asia-stocks-near-3week-low-as-oracle-offers-little-relief-to-ai-worries-5086102) — *Investing.com*
+- [Factbox-Major deals involving US drugmakers and biotechs over the past decade](https://www.investing.com/news/stock-market-news/factboxmajor-deals-involving-us-drugmakers-and-biotechs-over-the-past-decade-5086839) — *Investing.com*
+- [First Advantage stock rating upgraded by Jefferies on labor demand outlook](https://www.investing.com/news/analyst-ratings/first-advantage-stock-rating-upgraded-by-jefferies-on-labor-demand-outlook-93CH-5086837) — *Investing.com*
+- [Chinese executive accused in Nvidia chip smuggling case resigns](https://seekingalpha.com/news/4682460-chinese-executive-accused-in-nvidia-chip-smuggling-case-resigns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Western leaders confront Putin over Ukraine war at Trump’s G20 summit](https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html) — *CNBC Markets*
 
 ---
 *Investment Daily — Not financial advice.*

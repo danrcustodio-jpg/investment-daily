@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 220** &nbsp;·&nbsp; Updated: Dec 14 2026 03:56 AM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 221** &nbsp;·&nbsp; Updated: Dec 15 2026 10:15 AM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.29%** &nbsp; ($+6,383) |
-| SPY Benchmark | -0.35% &nbsp; ($-685 if 100% SPY) |
-| Alpha vs SPY | **+3.64%** &nbsp; ✅ Outperforming |
+| Portfolio P&L | **+3.30%** &nbsp; ($+6,407) |
+| SPY Benchmark | -1.46% &nbsp; ($-2,840 if 100% SPY) |
+| Alpha vs SPY | **+4.77%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $200,383 |
+| Current Value | $200,407 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,092 | — | $+5,292 | +2.71% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,092 | — | $+5,316 | +2.72% |
 
 ## Daily Equity Curve
 
@@ -178,29 +178,29 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 14 2026 03:56 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 15 2026 10:15 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AMD** | VWAP Deviation — Oversold — Score 76.8, Win Rate 65.9%, Avg 5d Return 3.05%, Max Drawdown … |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **MRVL** | Chaikin Money Flow — Bullish — Score 70.2, Win Rate 60.4%, Avg 5d Return 2.94%, Max Drawdo… |
-| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **TQQQ** | Vortex — Bullish — Score 66.8, Win Rate 63.6%, Avg 5d Return 1.75%, Max Drawdown -15.24%, … |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AMD** | VWAP Deviation — Oversold — Score 76.5, Win Rate 64.8%, Avg 5d Return 2.94%, Max Drawdown … |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **ATOM-USD** | MFI — Oversold — Score 83.0, Win Rate 80.0%, Avg 5d Return 3.73%, Max Drawdown -22.13%, Sh… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **XLE** | RSI Oversold — Score 96.9, Win Rate 92.3%, Avg 5d Return 2.0%, Max Drawdown 0.0%, Sharpe 9… |
 
 ### 🔍 NEW OPPORTUNITY — AMD
 
-**Signal Analysis:** VWAP Deviation — Oversold — Score 76.8, Win Rate 65.9%, Avg 5d Return 3.05%, Max Drawdown -23.65%, Sharpe 2.79. No conflicting bearish signals.
+**Signal Analysis:** VWAP Deviation — Oversold — Score 76.5, Win Rate 64.8%, Avg 5d Return 2.94%, Max Drawdown -23.65%, Sharpe 2.67. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
 
-### 🔍 NEW OPPORTUNITY — MRVL
+### 🔍 NEW OPPORTUNITY — ATOM-USD
 
-**Signal Analysis:** Chaikin Money Flow — Bullish — Score 70.2, Win Rate 60.4%, Avg 5d Return 2.94%, Max Drawdown -59.54%, Sharpe 1.99. No conflicting bearish signals.
+**Signal Analysis:** MFI — Oversold — Score 83.0, Win Rate 80.0%, Avg 5d Return 3.73%, Max Drawdown -22.13%, Sharpe 3.48. No conflicting bearish signals.
 
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,092 deployable. Entry slippage est. $25.
 
-### 🔍 NEW OPPORTUNITY — TQQQ
+### 🔍 NEW OPPORTUNITY — XLE
 
-**Signal Analysis:** Vortex — Bullish — Score 66.8, Win Rate 63.6%, Avg 5d Return 1.75%, Max Drawdown -15.24%, Sharpe 2.05. No conflicting bearish signals.
+**Signal Analysis:** RSI Oversold — Score 96.9, Win Rate 92.3%, Avg 5d Return 2.0%, Max Drawdown 0.0%, Sharpe 9.08. 1 minor bearish signal(s), max confidence 70.9.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
 
