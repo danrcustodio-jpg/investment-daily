@@ -1433,9 +1433,9 @@
       "date": "2026-12-16",
       "total_value": 200431.2,
       "portfolio_pnl": 3.315,
-      "benchmark_pnl": -2.715,
+      "benchmark_pnl": -1.645,
       "prices": {
-        "SPY": 688.5700073242188
+        "SPY": 696.1500244140625
       }
     }
   ],
@@ -1468,7 +1468,7 @@
       "is_crypto": false
     }
   ],
-  "recommendations_updated": "2026-12-16T21:19:55.918288",
+  "recommendations_updated": "2026-12-16T21:28:51.418954",
   "trade_log": [
     {
       "action": "SELL",
