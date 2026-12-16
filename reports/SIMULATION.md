@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 221** &nbsp;·&nbsp; Updated: Dec 15 2026 10:26 AM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 222** &nbsp;·&nbsp; Updated: Dec 16 2026 06:03 AM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.30%** &nbsp; ($+6,407) |
-| SPY Benchmark | -1.46% &nbsp; ($-2,840 if 100% SPY) |
-| Alpha vs SPY | **+4.77%** &nbsp; ✅ Outperforming |
+| Portfolio P&L | **+3.32%** &nbsp; ($+6,431) |
+| SPY Benchmark | -2.71% &nbsp; ($-5,268 if 100% SPY) |
+| Alpha vs SPY | **+6.03%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $200,407 |
+| Current Value | $200,431 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,092 | — | $+5,316 | +2.72% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,092 | — | $+5,340 | +2.74% |
 
 ## Daily Equity Curve
 
@@ -179,29 +179,29 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 15 2026 10:26 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 16 2026 06:03 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AMD** | VWAP Deviation — Oversold — Score 76.5, Win Rate 64.8%, Avg 5d Return 2.94%, Max Drawdown … |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **ATOM-USD** | MFI — Oversold — Score 83.0, Win Rate 80.0%, Avg 5d Return 3.73%, Max Drawdown -22.13%, Sh… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **ATOM-USD** | MFI — Oversold — Score 80.2, Win Rate 78.9%, Avg 5d Return 2.99%, Max Drawdown -22.13%, Sh… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **MSFT** | RSI Oversold — Score 81.0, Win Rate 70.4%, Avg 5d Return 2.41%, Max Drawdown -7.58%, Sharp… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **XLE** | RSI Oversold — Score 96.9, Win Rate 92.3%, Avg 5d Return 2.0%, Max Drawdown 0.0%, Sharpe 9… |
-
-### 🔍 NEW OPPORTUNITY — AMD
-
-**Signal Analysis:** VWAP Deviation — Oversold — Score 76.5, Win Rate 64.8%, Avg 5d Return 2.94%, Max Drawdown -23.65%, Sharpe 2.67. No conflicting bearish signals.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
 
 ### 🔍 NEW OPPORTUNITY — ATOM-USD
 
-**Signal Analysis:** MFI — Oversold — Score 83.0, Win Rate 80.0%, Avg 5d Return 3.73%, Max Drawdown -22.13%, Sharpe 3.48. No conflicting bearish signals.
+**Signal Analysis:** MFI — Oversold — Score 80.2, Win Rate 78.9%, Avg 5d Return 2.99%, Max Drawdown -22.13%, Sharpe 3.01. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,092 deployable. Entry slippage est. $25.
 
+### 🔍 NEW OPPORTUNITY — MSFT
+
+**Signal Analysis:** RSI Oversold — Score 81.0, Win Rate 70.4%, Avg 5d Return 2.41%, Max Drawdown -7.58%, Sharpe 4.03. No conflicting bearish signals.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
+
 ### 🔍 NEW OPPORTUNITY — XLE
 
-**Signal Analysis:** RSI Oversold — Score 96.9, Win Rate 92.3%, Avg 5d Return 2.0%, Max Drawdown 0.0%, Sharpe 9.08. 1 minor bearish signal(s), max confidence 70.9.
+**Signal Analysis:** RSI Oversold — Score 96.9, Win Rate 92.3%, Avg 5d Return 2.0%, Max Drawdown 0.0%, Sharpe 9.08. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.
 
