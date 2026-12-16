@@ -1453,7 +1453,7 @@
       "action": "NEW_OPPORTUNITY",
       "ticker": "MSFT",
       "priority": "high",
-      "reason": "RSI Oversold \u2014 Score 81.0, Win Rate 70.4%, Avg 5d Return 2.41%, Max Drawdown -7.58%, Sharpe 4.03. No conflicting bearish signals.",
+      "reason": "MFI \u2014 Oversold \u2014 Score 82.9, Win Rate 78.6%, Avg 5d Return 2.58%, Max Drawdown -1.69%, Sharpe 5.1. 1 minor bearish signal(s), max confidence 48.3.",
       "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.",
       "suggested_allocation": 30000,
       "is_crypto": false
@@ -1462,13 +1462,13 @@
       "action": "NEW_OPPORTUNITY",
       "ticker": "XLE",
       "priority": "high",
-      "reason": "RSI Oversold \u2014 Score 96.9, Win Rate 92.3%, Avg 5d Return 2.0%, Max Drawdown 0.0%, Sharpe 9.08. No conflicting bearish signals.",
+      "reason": "RSI Oversold \u2014 Score 100.0, Win Rate 100.0%, Avg 5d Return 2.98%, Max Drawdown 0.0%, Sharpe 12.3. 1 minor bearish signal(s), max confidence 57.6.",
       "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,092 deployable. Entry slippage est. $30.",
       "suggested_allocation": 30000,
       "is_crypto": false
     }
   ],
-  "recommendations_updated": "2026-12-16T06:13:11.787443",
+  "recommendations_updated": "2026-12-16T21:19:55.918288",
   "trade_log": [
     {
       "action": "SELL",
