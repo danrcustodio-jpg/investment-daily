@@ -1,22 +1,22 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 223** &nbsp;·&nbsp; Updated: Dec 17 2026 01:52 AM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 223** &nbsp;·&nbsp; Updated: Dec 17 2026 06:00 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+2.89%** &nbsp; ($+5,600) |
-| SPY Benchmark | -1.65% &nbsp; ($-3,190 if 100% SPY) |
-| Alpha vs SPY | **+4.53%** &nbsp; ✅ Outperforming |
+| Portfolio P&L | **+3.35%** &nbsp; ($+6,494) |
+| SPY Benchmark | +1.29% &nbsp; ($+2,500 if 100% SPY) |
+| Alpha vs SPY | **+2.06%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $199,600 |
+| Current Value | $200,494 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
 | **CASH** | Cash / Money Market | ✅ OPEN | $165,062 | — | $+4,538 | +2.75% |
-| **SPY** | SPY | ✅ OPEN | $30,000 | $696.15 | $-0 | -0.00% |
+| **SPY** | SPY | ✅ OPEN | $30,000 | $716.91 | $+895 | +2.98% |
 
 ## Daily Equity Curve
 
@@ -182,38 +182,38 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 17 2026 01:52 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 17 2026 06:00 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **ATOM-USD** | MFI — Oversold — Score 75.5, Win Rate 77.8%, Avg 5d Return 2.32%, Max Drawdown -12.07%, Sh… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **VOO** | RSI Oversold — Score 77.3, Win Rate 65.8%, Avg 5d Return 1.07%, Max Drawdown -9.79%, Sharp… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **XLE** | RSI Oversold — Score 100.0, Win Rate 100.0%, Avg 5d Return 2.98%, Max Drawdown 0.0%, Sharp… |
-| 🟢 LOW | ✅ HOLD | **SPY** | Signal still net bullish (2 bull score 1.20 vs 0 bear score 0.00). Gross P&L: $0. Holding … |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **MSFT** | MFI — Oversold — Score 82.9, Win Rate 78.6%, Avg 5d Return 2.58%, Max Drawdown -1.69%, Sha… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **NEAR-USD** | MFI — Oversold — Score 72.4, Win Rate 71.4%, Avg 5d Return 3.63%, Max Drawdown -7.31%, Sha… |
+| 🔴 HIGH | ⚠️ REVIEW EXIT | **SPY** | Signal environment turned net bearish (2 bear score 1.01 vs 0 bull score 0.00). Strongest … |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **XLE** | Stochastic (Full) — Oversold — Score 89.7, Win Rate 78.7%, Avg 5d Return 1.73%, Max Drawdo… |
 
-### 🔍 NEW OPPORTUNITY — ATOM-USD
+### 🔍 NEW OPPORTUNITY — MSFT
 
-**Signal Analysis:** MFI — Oversold — Score 75.5, Win Rate 77.8%, Avg 5d Return 2.32%, Max Drawdown -12.07%, Sharpe 2.49. No conflicting bearish signals.
+**Signal Analysis:** MFI — Oversold — Score 82.9, Win Rate 78.6%, Avg 5d Return 2.58%, Max Drawdown -1.69%, Sharpe 5.1. 1 minor bearish signal(s), max confidence 47.7.
 
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $165,062 deployable. Entry slippage est. $25.
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,639 deployable. Entry slippage est. $30.
 
-### 🔍 NEW OPPORTUNITY — VOO
+### 🔍 NEW OPPORTUNITY — NEAR-USD
 
-**Signal Analysis:** RSI Oversold — Score 77.3, Win Rate 65.8%, Avg 5d Return 1.07%, Max Drawdown -9.79%, Sharpe 2.36. No conflicting bearish signals.
+**Signal Analysis:** MFI — Oversold — Score 72.4, Win Rate 71.4%, Avg 5d Return 3.63%, Max Drawdown -7.31%, Sharpe 2.05. No conflicting bearish signals.
 
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $165,062 deployable. Entry slippage est. $30.
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,639 deployable. Entry slippage est. $25.
+
+### ⚠️ REVIEW EXIT — SPY
+
+**Signal Analysis:** Signal environment turned net bearish (2 bear score 1.01 vs 0 bull score 0.00). Strongest bearish: PPO — Bearish Cross (score 73.3). Gross P&L: $+895.
+
+**Tax & Cost:** Held 0 days (short-term rate). $286 tax owed (32% short-term) + $31 slippage. Net proceeds if sold: $30,577.
 
 ### 🔍 NEW OPPORTUNITY — XLE
 
-**Signal Analysis:** RSI Oversold — Score 100.0, Win Rate 100.0%, Avg 5d Return 2.98%, Max Drawdown 0.0%, Sharpe 12.3. No conflicting bearish signals.
+**Signal Analysis:** Stochastic (Full) — Oversold — Score 89.7, Win Rate 78.7%, Avg 5d Return 1.73%, Max Drawdown -7.48%, Sharpe 4.98. 1 minor bearish signal(s), max confidence 54.2.
 
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $165,062 deployable. Entry slippage est. $30.
-
-### ✅ HOLD — SPY
-
-**Signal Analysis:** Signal still net bullish (2 bull score 1.20 vs 0 bear score 0.00). Gross P&L: $0. Holding avoids $0 in taxes.
-
-**Tax & Cost:** Held 0 days (short-term). Exiting now costs $0 tax + $30 slippage = $30 total friction.
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,639 deployable. Entry slippage est. $30.
 
 ## Position Rationale
 
