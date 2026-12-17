@@ -1,13 +1,13 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 223** &nbsp;·&nbsp; Updated: Dec 17 2026 06:09 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 223** &nbsp;·&nbsp; Updated: Dec 17 2026 10:20 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
 | Portfolio P&L | **+3.62%** &nbsp; ($+7,020) |
-| SPY Benchmark | +1.30% &nbsp; ($+2,525 if 100% SPY) |
-| Alpha vs SPY | **+2.32%** &nbsp; ✅ Outperforming |
+| SPY Benchmark | +1.60% &nbsp; ($+3,111 if 100% SPY) |
+| Alpha vs SPY | **+2.01%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
 | Current Value | $201,020 |
 
@@ -177,21 +177,21 @@
 | 2026-12-12 | 📈 +3.27% | -0.35% | ✅ +3.62% |
 | 2026-12-15 | 📈 +3.30% | -1.46% | ✅ +4.77% |
 | 2026-12-16 | 📈 +3.31% | -1.65% | ✅ +4.96% |
-| 2026-12-17 | 📈 +3.62% | +1.30% | ✅ +2.32% |
+| 2026-12-17 | 📈 +3.62% | +1.60% | ✅ +2.02% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 17 2026 06:09 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 17 2026 10:20 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **MSFT** | MFI — Oversold — Score 82.9, Win Rate 78.6%, Avg 5d Return 2.58%, Max Drawdown -1.69%, Sha… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AAPL** | VWAP Deviation — Oversold — Score 86.8, Win Rate 77.3%, Avg 5d Return 3.42%, Max Drawdown … |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **NEAR-USD** | MFI — Oversold — Score 72.4, Win Rate 71.4%, Avg 5d Return 3.63%, Max Drawdown -7.31%, Sha… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **XLE** | Stochastic (Full) — Oversold — Score 89.7, Win Rate 78.7%, Avg 5d Return 1.73%, Max Drawdo… |
 
-### 🔍 NEW OPPORTUNITY — MSFT
+### 🔍 NEW OPPORTUNITY — AAPL
 
-**Signal Analysis:** MFI — Oversold — Score 82.9, Win Rate 78.6%, Avg 5d Return 2.58%, Max Drawdown -1.69%, Sharpe 5.1. 1 minor bearish signal(s), max confidence 47.8.
+**Signal Analysis:** VWAP Deviation — Oversold — Score 86.8, Win Rate 77.3%, Avg 5d Return 3.42%, Max Drawdown -10.12%, Sharpe 4.97. 1 minor bearish signal(s), max confidence 76.0.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
@@ -203,7 +203,7 @@ _Evaluated Dec 17 2026 06:09 PM · Tax rates: 32% short-term / 15% long-term · 
 
 ### 🔍 NEW OPPORTUNITY — XLE
 
-**Signal Analysis:** Stochastic (Full) — Oversold — Score 89.7, Win Rate 78.7%, Avg 5d Return 1.73%, Max Drawdown -7.48%, Sharpe 4.98. 1 minor bearish signal(s), max confidence 54.2.
+**Signal Analysis:** Stochastic (Full) — Oversold — Score 89.7, Win Rate 78.7%, Avg 5d Return 1.73%, Max Drawdown -7.48%, Sharpe 4.98. 1 minor bearish signal(s), max confidence 54.3.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 

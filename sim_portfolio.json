@@ -1442,18 +1442,18 @@
       "date": "2026-12-17",
       "total_value": 201020.47,
       "portfolio_pnl": 3.619,
-      "benchmark_pnl": 1.302,
+      "benchmark_pnl": 1.604,
       "prices": {
-        "SPY": 717.0050048828125
+        "SPY": 719.1400146484375
       }
     }
   ],
   "recommendations": [
     {
       "action": "NEW_OPPORTUNITY",
-      "ticker": "MSFT",
+      "ticker": "AAPL",
       "priority": "high",
-      "reason": "MFI \u2014 Oversold \u2014 Score 82.9, Win Rate 78.6%, Avg 5d Return 2.58%, Max Drawdown -1.69%, Sharpe 5.1. 1 minor bearish signal(s), max confidence 47.8.",
+      "reason": "VWAP Deviation \u2014 Oversold \u2014 Score 86.8, Win Rate 77.3%, Avg 5d Return 3.42%, Max Drawdown -10.12%, Sharpe 4.97. 1 minor bearish signal(s), max confidence 76.0.",
       "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.",
       "suggested_allocation": 30000,
       "is_crypto": false
@@ -1471,13 +1471,13 @@
       "action": "NEW_OPPORTUNITY",
       "ticker": "XLE",
       "priority": "high",
-      "reason": "Stochastic (Full) \u2014 Oversold \u2014 Score 89.7, Win Rate 78.7%, Avg 5d Return 1.73%, Max Drawdown -7.48%, Sharpe 4.98. 1 minor bearish signal(s), max confidence 54.2.",
+      "reason": "Stochastic (Full) \u2014 Oversold \u2014 Score 89.7, Win Rate 78.7%, Avg 5d Return 1.73%, Max Drawdown -7.48%, Sharpe 4.98. 1 minor bearish signal(s), max confidence 54.3.",
       "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.",
       "suggested_allocation": 30000,
       "is_crypto": false
     }
   ],
-  "recommendations_updated": "2026-12-17T18:09:57.787224",
+  "recommendations_updated": "2026-12-17T22:20:59.788727",
   "trade_log": [
     {
       "action": "SELL",
