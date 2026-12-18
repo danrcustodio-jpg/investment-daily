@@ -1,13 +1,13 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 224** &nbsp;·&nbsp; Updated: Dec 18 2026 05:57 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 224** &nbsp;·&nbsp; Updated: Dec 18 2026 09:30 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
 | Portfolio P&L | **+3.63%** &nbsp; ($+7,045) |
-| SPY Benchmark | +2.48% &nbsp; ($+4,803 if 100% SPY) |
-| Alpha vs SPY | **+1.16%** &nbsp; ✅ Outperforming |
+| SPY Benchmark | +2.77% &nbsp; ($+5,372 if 100% SPY) |
+| Alpha vs SPY | **+0.86%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
 | Current Value | $201,045 |
 
@@ -178,33 +178,33 @@
 | 2026-12-15 | 📈 +3.30% | -1.46% | ✅ +4.77% |
 | 2026-12-16 | 📈 +3.31% | -1.65% | ✅ +4.96% |
 | 2026-12-17 | 📈 +3.62% | +1.60% | ✅ +2.02% |
-| 2026-12-18 | 📈 +3.63% | +2.48% | ✅ +1.15% |
+| 2026-12-18 | 📈 +3.63% | +2.77% | ✅ +0.86% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 18 2026 05:57 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 18 2026 09:30 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AAPL** | Fisher Transform — Low Extreme — Score 82.8, Win Rate 75.9%, Avg 5d Return 2.05%, Max Draw… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AAPL** | Volume Spike + Surge — Score 91.4, Win Rate 85.7%, Avg 5d Return 6.21%, Max Drawdown -2.3%… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **ARKK** | Supertrend — Bullish Flip — Score 78.4, Win Rate 66.7%, Avg 5d Return 2.19%, Max Drawdown … |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **GOOGL** | MACD Bullish Crossover — Score 79.6, Win Rate 70.0%, Avg 5d Return 2.07%, Max Drawdown -8.… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **IONQ** | Aroon — Strong Uptrend — Score 76.0, Win Rate 60.0%, Avg 5d Return 6.6%, Max Drawdown -9.7… |
 
 ### 🔍 NEW OPPORTUNITY — AAPL
 
-**Signal Analysis:** Fisher Transform — Low Extreme — Score 82.8, Win Rate 75.9%, Avg 5d Return 2.05%, Max Drawdown -8.91%, Sharpe 4.29. 1 minor bearish signal(s), max confidence 75.6.
+**Signal Analysis:** Volume Spike + Surge — Score 91.4, Win Rate 85.7%, Avg 5d Return 6.21%, Max Drawdown -2.3%, Sharpe 7.58. 1 minor bearish signal(s), max confidence 75.6.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
+
+### 🔍 NEW OPPORTUNITY — ARKK
+
+**Signal Analysis:** Supertrend — Bullish Flip — Score 78.4, Win Rate 66.7%, Avg 5d Return 2.19%, Max Drawdown -6.42%, Sharpe 2.6. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
 ### 🔍 NEW OPPORTUNITY — GOOGL
 
 **Signal Analysis:** MACD Bullish Crossover — Score 79.6, Win Rate 70.0%, Avg 5d Return 2.07%, Max Drawdown -8.72%, Sharpe 3.26. No conflicting bearish signals.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
-
-### 🔍 NEW OPPORTUNITY — IONQ
-
-**Signal Analysis:** Aroon — Strong Uptrend — Score 76.0, Win Rate 60.0%, Avg 5d Return 6.6%, Max Drawdown -9.7%, Sharpe 2.92. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 

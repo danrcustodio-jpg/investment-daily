@@ -1451,9 +1451,9 @@
       "date": "2026-12-18",
       "total_value": 201044.59,
       "portfolio_pnl": 3.631,
-      "benchmark_pnl": 2.482,
+      "benchmark_pnl": 2.769,
       "prices": {
-        "SPY": 725.35498046875
+        "SPY": 727.3900146484375
       }
     }
   ],
@@ -1462,7 +1462,16 @@
       "action": "NEW_OPPORTUNITY",
       "ticker": "AAPL",
       "priority": "high",
-      "reason": "Fisher Transform \u2014 Low Extreme \u2014 Score 82.8, Win Rate 75.9%, Avg 5d Return 2.05%, Max Drawdown -8.91%, Sharpe 4.29. 1 minor bearish signal(s), max confidence 75.6.",
+      "reason": "Volume Spike + Surge \u2014 Score 91.4, Win Rate 85.7%, Avg 5d Return 6.21%, Max Drawdown -2.3%, Sharpe 7.58. 1 minor bearish signal(s), max confidence 75.6.",
+      "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.",
+      "suggested_allocation": 30000,
+      "is_crypto": false
+    },
+    {
+      "action": "NEW_OPPORTUNITY",
+      "ticker": "ARKK",
+      "priority": "high",
+      "reason": "Supertrend \u2014 Bullish Flip \u2014 Score 78.4, Win Rate 66.7%, Avg 5d Return 2.19%, Max Drawdown -6.42%, Sharpe 2.6. No conflicting bearish signals.",
       "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.",
       "suggested_allocation": 30000,
       "is_crypto": false
@@ -1475,18 +1484,9 @@
       "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.",
       "suggested_allocation": 30000,
       "is_crypto": false
-    },
-    {
-      "action": "NEW_OPPORTUNITY",
-      "ticker": "IONQ",
-      "priority": "high",
-      "reason": "Aroon \u2014 Strong Uptrend \u2014 Score 76.0, Win Rate 60.0%, Avg 5d Return 6.6%, Max Drawdown -9.7%, Sharpe 2.92. No conflicting bearish signals.",
-      "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.",
-      "suggested_allocation": 30000,
-      "is_crypto": false
     }
   ],
-  "recommendations_updated": "2026-12-18T17:57:34.366944",
+  "recommendations_updated": "2026-12-18T21:30:27.766439",
   "trade_log": [
     {
       "action": "SELL",
