@@ -1,54 +1,54 @@
-# Daily Newsletter — Thursday, December 17, 2026
-Generated at 06:00 PM
+# Daily Newsletter — Friday, December 18, 2026
+Generated at 05:49 PM
 
 ## Market Sentiment: Bullish
 
-**Strategy Signals:** 58 total &nbsp;·&nbsp; 🟢 37 Bullish &nbsp;·&nbsp; 🔴 21 Bearish
+**Strategy Signals:** 51 total &nbsp;·&nbsp; 🟢 23 Bullish &nbsp;·&nbsp; 🔴 28 Bearish
 
 ## Top Movers
 
 | Ticker | Name | Price | Change |
 |---|---|---|---|
-| **^VIX** | VIX (Fear Index) | $20.61 | 📉 -13.29% |
-| **ETH-USD** | Ethereum | $1492.70 | 📈 +9.85% |
-| **SOL-USD** | Solana | $58.44 | 📈 +7.91% |
-| **NG=F** | Natural Gas | $3.62 | 📉 -7.01% |
-| **SI=F** | Silver | $43.72 | 📈 +5.65% |
-| **BTC-USD** | Bitcoin | $46256.09 | 📈 +5.15% |
-| **XLK** | Tech (XLK) | $164.53 | 📈 +5.10% |
-| **^IXIC** | NASDAQ | $24341.96 | 📈 +3.81% |
-| **VOO** | S&P 500 (VOO) | $658.96 | 📈 +2.99% |
-| **^GSPC** | S&P 500 | $7177.27 | 📈 +2.91% |
+| **^VIX** | VIX (Fear Index) | $17.88 | 📉 -12.27% |
+| **ETH-USD** | Ethereum | $1494.56 | 📈 +4.13% |
+| **SOL-USD** | Solana | $57.35 | 📈 +2.43% |
+| **XLY** | Consumer Disc. (XLY) | $117.88 | 📈 +2.18% |
+| **XLE** | Energy (XLE) | $59.97 | 📈 +2.17% |
+| **BTC-USD** | Bitcoin | $45646.89 | 📈 +1.95% |
+| **GC=F** | Gold | $3668.70 | 📉 -1.76% |
+| **XLI** | Industrials (XLI) | $166.36 | 📈 +1.66% |
+| **XLF** | Financials (XLF) | $55.08 | 📈 +1.54% |
+| **^DJI** | Dow Jones | $49672.63 | 📈 +1.43% |
 
 ## Top Strategy Signals
 
 | Direction | Ticker | Strategy | Confidence | Win Rate |
 |---|---|---|---|---|
-| 🟢 BULLISH | **XLE** | Stochastic (Full) — Oversold | 89.7 | 78.7% |
-| 🟢 BULLISH | **XLE** | Keltner — Lower Channel Touch | 87.0 | 75.0% |
-| 🟢 BULLISH | **SMH** | ADX Strong Trend — Bullish | 86.4 | 70.0% |
-| 🟢 BULLISH | **AAPL** | VWAP Deviation — Oversold | 86.2 | 75.6% |
-| 🟢 BULLISH | **AVGO** | Donchian — 20D High Breakout | 85.0 | 75.0% |
-| 🟢 BULLISH | **MSFT** | MFI — Oversold | 82.9 | 78.6% |
-| 🟢 BULLISH | **AAPL** | Fisher Transform — Low Extreme | 82.0 | 73.3% |
-| 🟢 BULLISH | **AAPL** | Stochastic (Full) — Oversold | 81.7 | 65.0% |
-| 🟢 BULLISH | **AAPL** | Williams %R — Oversold | 81.0 | 64.6% |
-| 🟢 BULLISH | **AAPL** | Keltner — Lower Channel Touch | 78.9 | 58.3% |
-| 🟢 BULLISH | **XLE** | Stochastic RSI Oversold | 76.3 | 69.6% |
-| 🟢 BULLISH | **SMH** | SMA 30 — Bullish Reclaim | 73.6 | 66.7% |
+| 🟢 BULLISH | **AAPL** | Fisher Transform — Low Extreme | 82.8 | 75.9% |
+| 🟢 BULLISH | **GOOGL** | MACD Bullish Crossover | 79.6 | 70.0% |
+| 🟢 BULLISH | **IONQ** | Aroon — Strong Uptrend | 76.0 | 60.0% |
+| 🟢 BULLISH | **AMZN** | EMA 9/21 — Bullish Cross | 74.0 | 63.6% |
+| 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 72.6 | 62.2% |
+| 🟢 BULLISH | **GC=F** | CCI — Extreme Oversold | 72.4 | 63.6% |
+| 🟢 BULLISH | **QQQ** | Parabolic SAR — Bullish | 59.5 | 70.8% |
+| 🟢 BULLISH | **TQQQ** | ADX Strong Trend — Bullish | 59.3 | 58.2% |
+| 🟢 BULLISH | **AMD** | EMA 9/21 — Bullish Cross | 55.8 | 44.4% |
+| 🟢 BULLISH | **AMD** | Chaikin Money Flow — Bullish | 53.4 | 54.9% |
+| 🟢 BULLISH | **AMD** | CCI — Extreme Oversold | 52.8 | 56.4% |
+| 🟢 BULLISH | **VOO** | SMA 30 — Bullish Reclaim | 52.7 | 57.1% |
 
 ## Latest News
 
-- [Corning climbs 6% amid broad market rally](https://seekingalpha.com/news/4684006-corning-climbs-6-percent-amid-broad-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Microsoft Copilot growth slowed sharply in September quarter: report](https://seekingalpha.com/news/4684007-microsoft-copilot-growth-slowed-sharply-in-september-quarter-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [NXP Semiconductors climbs 6%; Roth Capital Partners started coverage with Buy](https://seekingalpha.com/news/4684005-nxp-semiconductors-climbs-6-roth-capital-partners-started-coverage-with-buy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Akamai downgraded to Sector Weight over uncertainty in cloud infrastructure business: KeyBanc](https://seekingalpha.com/news/4684002-akamai-downgraded-to-sector-weight-over-uncertainty-in-cloud-infrastructure-business-keybanc?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [NANO Nuclear reports $563M cash position, eyes 2027 NRC construction approval](https://seekingalpha.com/news/4684001-nano-nuclear-reports-563m-cash-position-eyes-2027-nrc-construction-approval?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [General Mills outlines $3b cost-savings plan through fiscal '30 as McNabb targets a return to profitable growth](https://seekingalpha.com/news/4684009-general-mills-outlines-3b-cost-savings-plan-through-fiscal-30-as-mcnabb-targets-a-return-to?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [FactSet outlines path to 36%+ adjusted operating margin by fiscal 2029 as MCP adoption rises above 800 clients](https://seekingalpha.com/news/4684008-factset-outlines-path-to-36-percent-adjusted-operating-margin-by-fiscal-2029-as-mcp-adoption?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing](https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories) — *MarketWatch*
-- [‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?](https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories) — *MarketWatch*
-- [Micron reports after the closing bell. What Jim Cramer sees happening with the stock](https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html) — *CNBC Markets*
+- [Here’s the setup for tech stocks to rally through the end of the year](https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories) — *MarketWatch*
+- [Praxis back in red as FDA posts drug rejection letter](https://seekingalpha.com/news/4684608-praxis-falls-fda-posts-drug-rejection-letter?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Goodvision AI Holding Limited reports FY results](https://seekingalpha.com/news/4684609-goodvision-ai-holding-limited-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [‘The Fed is fighting a boom it mistakes for inflation,’ says Wellington-Altus’s James E. Thorne](https://seekingalpha.com/news/4684605-the-fed-is-fighting-a-boom-it-mistakes-for-inflation-says-wellington-altus-s-james-e-thorne?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [United Energy Corp. reports Q3 preliminary  results](https://seekingalpha.com/news/4684607-united-energy-corp-reports-q3-preliminary-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Midday Need to Know: U.S. consumer sentiment improves, memory stocks retreat & more](https://seekingalpha.com/news/4684549-midday-need-to-know-us-consumer-sentiment-improves-memory-stocks-retreat-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Leifras Co., Ltd. GAAP EPS of $0.07, revenue of $60.7M](https://seekingalpha.com/news/4684606-leifras-co-ltd-gaap-eps-of-0_07-revenue-of-60_7m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Lawmakers question BlackRock over $1.1B stake in GEO Group, CoreCivic](https://seekingalpha.com/news/4684566-lawmakers-question-blackrock-ceo-over-11b-stake-in-geo-group-corecivic?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'](https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html) — *CNBC Markets*
+- [‘Avengers: Doomsday’ is getting rough reviews. Here’s why it's not hurting opening weekend](https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html) — *CNBC Markets*
 
 ---
 *Investment Daily — Not financial advice.*

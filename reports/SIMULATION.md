@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 223** &nbsp;·&nbsp; Updated: Dec 17 2026 10:20 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 224** &nbsp;·&nbsp; Updated: Dec 18 2026 05:49 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.62%** &nbsp; ($+7,020) |
-| SPY Benchmark | +1.60% &nbsp; ($+3,111 if 100% SPY) |
-| Alpha vs SPY | **+2.01%** &nbsp; ✅ Outperforming |
+| Portfolio P&L | **+3.63%** &nbsp; ($+7,045) |
+| SPY Benchmark | +2.60% &nbsp; ($+5,041 if 100% SPY) |
+| Alpha vs SPY | **+1.03%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $201,020 |
+| Current Value | $201,045 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,379 | +2.75% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,403 | +2.76% |
 
 ## Daily Equity Curve
 
@@ -181,29 +181,29 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 17 2026 10:20 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 18 2026 05:49 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AAPL** | VWAP Deviation — Oversold — Score 86.8, Win Rate 77.3%, Avg 5d Return 3.42%, Max Drawdown … |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **NEAR-USD** | MFI — Oversold — Score 72.4, Win Rate 71.4%, Avg 5d Return 3.63%, Max Drawdown -7.31%, Sha… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **XLE** | Stochastic (Full) — Oversold — Score 89.7, Win Rate 78.7%, Avg 5d Return 1.73%, Max Drawdo… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AAPL** | Fisher Transform — Low Extreme — Score 82.8, Win Rate 75.9%, Avg 5d Return 2.05%, Max Draw… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **GOOGL** | MACD Bullish Crossover — Score 79.6, Win Rate 70.0%, Avg 5d Return 2.07%, Max Drawdown -8.… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **IONQ** | Aroon — Strong Uptrend — Score 76.0, Win Rate 60.0%, Avg 5d Return 6.6%, Max Drawdown -9.7… |
 
 ### 🔍 NEW OPPORTUNITY — AAPL
 
-**Signal Analysis:** VWAP Deviation — Oversold — Score 86.8, Win Rate 77.3%, Avg 5d Return 3.42%, Max Drawdown -10.12%, Sharpe 4.97. 1 minor bearish signal(s), max confidence 76.0.
+**Signal Analysis:** Fisher Transform — Low Extreme — Score 82.8, Win Rate 75.9%, Avg 5d Return 2.05%, Max Drawdown -8.91%, Sharpe 4.29. 1 minor bearish signal(s), max confidence 75.6.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
-### 🔍 NEW OPPORTUNITY — NEAR-USD
+### 🔍 NEW OPPORTUNITY — GOOGL
 
-**Signal Analysis:** MFI — Oversold — Score 72.4, Win Rate 71.4%, Avg 5d Return 3.63%, Max Drawdown -7.31%, Sharpe 2.05. No conflicting bearish signals.
+**Signal Analysis:** MACD Bullish Crossover — Score 79.6, Win Rate 70.0%, Avg 5d Return 2.07%, Max Drawdown -8.72%, Sharpe 3.26. No conflicting bearish signals.
 
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
-### 🔍 NEW OPPORTUNITY — XLE
+### 🔍 NEW OPPORTUNITY — IONQ
 
-**Signal Analysis:** Stochastic (Full) — Oversold — Score 89.7, Win Rate 78.7%, Avg 5d Return 1.73%, Max Drawdown -7.48%, Sharpe 4.98. 1 minor bearish signal(s), max confidence 54.3.
+**Signal Analysis:** Aroon — Strong Uptrend — Score 76.0, Win Rate 60.0%, Avg 5d Return 6.6%, Max Drawdown -9.7%, Sharpe 2.92. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
