@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 224** &nbsp;·&nbsp; Updated: Dec 18 2026 09:30 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 225** &nbsp;·&nbsp; Updated: Dec 19 2026 12:50 AM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.63%** &nbsp; ($+7,045) |
+| Portfolio P&L | **+3.64%** &nbsp; ($+7,069) |
 | SPY Benchmark | +2.77% &nbsp; ($+5,372 if 100% SPY) |
-| Alpha vs SPY | **+0.86%** &nbsp; ✅ Outperforming |
+| Alpha vs SPY | **+0.87%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $201,045 |
+| Current Value | $201,069 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,403 | +2.76% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,427 | +2.77% |
 
 ## Daily Equity Curve
 
@@ -179,10 +179,11 @@
 | 2026-12-16 | 📈 +3.31% | -1.65% | ✅ +4.96% |
 | 2026-12-17 | 📈 +3.62% | +1.60% | ✅ +2.02% |
 | 2026-12-18 | 📈 +3.63% | +2.77% | ✅ +0.86% |
+| 2026-12-19 | 📈 +3.64% | +2.77% | ✅ +0.88% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 18 2026 09:30 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 19 2026 12:50 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
