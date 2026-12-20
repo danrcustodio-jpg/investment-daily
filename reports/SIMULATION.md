@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 225** &nbsp;·&nbsp; Updated: Dec 19 2026 05:14 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 226** &nbsp;·&nbsp; Updated: Dec 20 2026 05:28 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.64%** &nbsp; ($+7,069) |
+| Portfolio P&L | **+3.66%** &nbsp; ($+7,093) |
 | SPY Benchmark | +2.77% &nbsp; ($+5,372 if 100% SPY) |
-| Alpha vs SPY | **+0.87%** &nbsp; ✅ Outperforming |
+| Alpha vs SPY | **+0.89%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $201,069 |
+| Current Value | $201,093 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,427 | +2.77% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,451 | +2.79% |
 
 ## Daily Equity Curve
 
@@ -183,23 +183,17 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 19 2026 05:14 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 20 2026 05:28 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AAPL** | Volume Spike + Surge — Score 91.4, Win Rate 85.7%, Avg 5d Return 6.21%, Max Drawdown -2.3%… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **ARKK** | Supertrend — Bullish Flip — Score 78.4, Win Rate 66.7%, Avg 5d Return 2.19%, Max Drawdown … |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **GOOGL** | MACD Bullish Crossover — Score 79.6, Win Rate 70.0%, Avg 5d Return 2.07%, Max Drawdown -8.… |
+| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **BCH-USD** | Parabolic SAR — Bullish — Score 61.1, Win Rate 58.6%, Avg 5d Return 2.5%, Max Drawdown -23… |
 
 ### 🔍 NEW OPPORTUNITY — AAPL
 
 **Signal Analysis:** Volume Spike + Surge — Score 91.4, Win Rate 85.7%, Avg 5d Return 6.21%, Max Drawdown -2.3%, Sharpe 7.58. 1 minor bearish signal(s), max confidence 75.6.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
-
-### 🔍 NEW OPPORTUNITY — ARKK
-
-**Signal Analysis:** Supertrend — Bullish Flip — Score 78.4, Win Rate 66.7%, Avg 5d Return 2.19%, Max Drawdown -6.42%, Sharpe 2.6. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
@@ -208,6 +202,12 @@ _Evaluated Dec 19 2026 05:14 PM · Tax rates: 32% short-term / 15% long-term · 
 **Signal Analysis:** MACD Bullish Crossover — Score 79.6, Win Rate 70.0%, Avg 5d Return 2.07%, Max Drawdown -8.72%, Sharpe 3.26. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
+
+### 🔍 NEW OPPORTUNITY — BCH-USD
+
+**Signal Analysis:** Parabolic SAR — Bullish — Score 61.1, Win Rate 58.6%, Avg 5d Return 2.5%, Max Drawdown -23.35%, Sharpe 1.65. No conflicting bearish signals.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
 
 ## Position Rationale
 
