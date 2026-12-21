@@ -1,5 +1,5 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 227** &nbsp;·&nbsp; Updated: Dec 21 2026 09:15 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 227** &nbsp;·&nbsp; Updated: Dec 21 2026 09:23 PM
 
 ## Performance Summary
 
@@ -180,16 +180,17 @@
 | 2026-12-17 | 📈 +3.62% | +1.60% | ✅ +2.02% |
 | 2026-12-18 | 📈 +3.63% | +2.77% | ✅ +0.86% |
 | 2026-12-19 | 📈 +3.64% | +2.77% | ✅ +0.88% |
+| 2026-12-21 | 📈 +3.67% | +3.35% | ✅ +0.32% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 21 2026 09:15 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 21 2026 09:23 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **ARM** | EMA 9/21 — Bullish Cross — Score 86.7, Win Rate 83.3%, Avg 5d Return 9.33%, Max Drawdown -… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **IWM** | OBV — Accumulation — Score 74.3, Win Rate 65.9%, Avg 5d Return 0.76%, Max Drawdown -6.27%,… |
-| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **ATOM-USD** | RSI Oversold — Score 67.2, Win Rate 60.9%, Avg 5d Return 2.81%, Max Drawdown -41.15%, Shar… |
+| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **ATOM-USD** | RSI Oversold — Score 67.3, Win Rate 60.9%, Avg 5d Return 2.82%, Max Drawdown -41.15%, Shar… |
 
 ### 🔍 NEW OPPORTUNITY — ARM
 
@@ -205,7 +206,7 @@ _Evaluated Dec 21 2026 09:15 PM · Tax rates: 32% short-term / 15% long-term · 
 
 ### 🔍 NEW OPPORTUNITY — ATOM-USD
 
-**Signal Analysis:** RSI Oversold — Score 67.2, Win Rate 60.9%, Avg 5d Return 2.81%, Max Drawdown -41.15%, Sharpe 2.18. No conflicting bearish signals.
+**Signal Analysis:** RSI Oversold — Score 67.3, Win Rate 60.9%, Avg 5d Return 2.82%, Max Drawdown -41.15%, Sharpe 2.18. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
 

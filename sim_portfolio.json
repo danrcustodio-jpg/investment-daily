@@ -1464,6 +1464,15 @@
       "prices": {
         "SPY": 727.3900146484375
       }
+    },
+    {
+      "date": "2026-12-21",
+      "total_value": 201116.95,
+      "portfolio_pnl": 3.669,
+      "benchmark_pnl": 3.347,
+      "prices": {
+        "SPY": 731.47998046875
+      }
     }
   ],
   "recommendations": [
@@ -1489,13 +1498,13 @@
       "action": "NEW_OPPORTUNITY",
       "ticker": "ATOM-USD",
       "priority": "medium",
-      "reason": "RSI Oversold \u2014 Score 67.2, Win Rate 60.9%, Avg 5d Return 2.81%, Max Drawdown -41.15%, Sharpe 2.18. No conflicting bearish signals.",
+      "reason": "RSI Oversold \u2014 Score 67.3, Win Rate 60.9%, Avg 5d Return 2.82%, Max Drawdown -41.15%, Sharpe 2.18. No conflicting bearish signals.",
       "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.",
       "suggested_allocation": 25000,
       "is_crypto": true
     }
   ],
-  "recommendations_updated": "2026-12-21T21:15:25.293385",
+  "recommendations_updated": "2026-12-21T21:23:16.131003",
   "trade_log": [
     {
       "action": "SELL",
