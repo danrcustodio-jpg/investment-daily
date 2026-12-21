@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 226** &nbsp;·&nbsp; Updated: Dec 20 2026 05:28 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 227** &nbsp;·&nbsp; Updated: Dec 21 2026 09:15 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.66%** &nbsp; ($+7,093) |
-| SPY Benchmark | +2.77% &nbsp; ($+5,372 if 100% SPY) |
-| Alpha vs SPY | **+0.89%** &nbsp; ✅ Outperforming |
+| Portfolio P&L | **+3.67%** &nbsp; ($+7,117) |
+| SPY Benchmark | +3.35% &nbsp; ($+6,493 if 100% SPY) |
+| Alpha vs SPY | **+0.32%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $201,093 |
+| Current Value | $201,117 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,451 | +2.79% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,475 | +2.80% |
 
 ## Daily Equity Curve
 
@@ -183,29 +183,29 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 20 2026 05:28 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 21 2026 09:15 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AAPL** | Volume Spike + Surge — Score 91.4, Win Rate 85.7%, Avg 5d Return 6.21%, Max Drawdown -2.3%… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **GOOGL** | MACD Bullish Crossover — Score 79.6, Win Rate 70.0%, Avg 5d Return 2.07%, Max Drawdown -8.… |
-| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **BCH-USD** | Parabolic SAR — Bullish — Score 61.1, Win Rate 58.6%, Avg 5d Return 2.5%, Max Drawdown -23… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **ARM** | EMA 9/21 — Bullish Cross — Score 86.7, Win Rate 83.3%, Avg 5d Return 9.33%, Max Drawdown -… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **IWM** | OBV — Accumulation — Score 74.3, Win Rate 65.9%, Avg 5d Return 0.76%, Max Drawdown -6.27%,… |
+| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **ATOM-USD** | RSI Oversold — Score 67.2, Win Rate 60.9%, Avg 5d Return 2.81%, Max Drawdown -41.15%, Shar… |
 
-### 🔍 NEW OPPORTUNITY — AAPL
+### 🔍 NEW OPPORTUNITY — ARM
 
-**Signal Analysis:** Volume Spike + Surge — Score 91.4, Win Rate 85.7%, Avg 5d Return 6.21%, Max Drawdown -2.3%, Sharpe 7.58. 1 minor bearish signal(s), max confidence 75.6.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
-
-### 🔍 NEW OPPORTUNITY — GOOGL
-
-**Signal Analysis:** MACD Bullish Crossover — Score 79.6, Win Rate 70.0%, Avg 5d Return 2.07%, Max Drawdown -8.72%, Sharpe 3.26. No conflicting bearish signals.
+**Signal Analysis:** EMA 9/21 — Bullish Cross — Score 86.7, Win Rate 83.3%, Avg 5d Return 9.33%, Max Drawdown -0.5%, Sharpe 7.99. 1 minor bearish signal(s), max confidence 46.4.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
-### 🔍 NEW OPPORTUNITY — BCH-USD
+### 🔍 NEW OPPORTUNITY — IWM
 
-**Signal Analysis:** Parabolic SAR — Bullish — Score 61.1, Win Rate 58.6%, Avg 5d Return 2.5%, Max Drawdown -23.35%, Sharpe 1.65. No conflicting bearish signals.
+**Signal Analysis:** OBV — Accumulation — Score 74.3, Win Rate 65.9%, Avg 5d Return 0.76%, Max Drawdown -6.27%, Sharpe 2.23. No conflicting bearish signals.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
+
+### 🔍 NEW OPPORTUNITY — ATOM-USD
+
+**Signal Analysis:** RSI Oversold — Score 67.2, Win Rate 60.9%, Avg 5d Return 2.81%, Max Drawdown -41.15%, Sharpe 2.18. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
 
