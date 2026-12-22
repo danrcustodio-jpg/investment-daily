@@ -1,13 +1,13 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 228** &nbsp;·&nbsp; Updated: Dec 22 2026 02:47 AM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 228** &nbsp;·&nbsp; Updated: Dec 22 2026 07:33 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
 | Portfolio P&L | **+3.68%** &nbsp; ($+7,141) |
-| SPY Benchmark | +3.35% &nbsp; ($+6,493 if 100% SPY) |
-| Alpha vs SPY | **+0.33%** &nbsp; ✅ Outperforming |
+| SPY Benchmark | +2.79% &nbsp; ($+5,408 if 100% SPY) |
+| Alpha vs SPY | **+0.89%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
 | Current Value | $201,141 |
 
@@ -185,29 +185,29 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 22 2026 02:47 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 22 2026 07:33 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **ARM** | EMA 9/21 — Bullish Cross — Score 86.7, Win Rate 83.3%, Avg 5d Return 9.33%, Max Drawdown -… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **IWM** | OBV — Accumulation — Score 74.3, Win Rate 65.9%, Avg 5d Return 0.76%, Max Drawdown -6.27%,… |
-| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **ATOM-USD** | RSI Oversold — Score 68.7, Win Rate 60.9%, Avg 5d Return 2.85%, Max Drawdown -41.15%, Shar… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **SMCI** | Aroon — Strong Uptrend — Score 83.3, Win Rate 75.0%, Avg 5d Return 8.21%, Max Drawdown -14… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **XLK** | EMA 9/21 — Bullish Cross — Score 74.3, Win Rate 71.4%, Avg 5d Return 1.86%, Max Drawdown -… |
+| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **NEAR-USD** | MFI — Oversold — Score 57.6, Win Rate 62.5%, Avg 5d Return 2.27%, Max Drawdown -7.31%, Sha… |
 
-### 🔍 NEW OPPORTUNITY — ARM
+### 🔍 NEW OPPORTUNITY — SMCI
 
-**Signal Analysis:** EMA 9/21 — Bullish Cross — Score 86.7, Win Rate 83.3%, Avg 5d Return 9.33%, Max Drawdown -0.5%, Sharpe 7.99. 1 minor bearish signal(s), max confidence 46.4.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
-
-### 🔍 NEW OPPORTUNITY — IWM
-
-**Signal Analysis:** OBV — Accumulation — Score 74.3, Win Rate 65.9%, Avg 5d Return 0.76%, Max Drawdown -6.27%, Sharpe 2.23. No conflicting bearish signals.
+**Signal Analysis:** Aroon — Strong Uptrend — Score 83.3, Win Rate 75.0%, Avg 5d Return 8.21%, Max Drawdown -14.09%, Sharpe 4.04. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
-### 🔍 NEW OPPORTUNITY — ATOM-USD
+### 🔍 NEW OPPORTUNITY — XLK
 
-**Signal Analysis:** RSI Oversold — Score 68.7, Win Rate 60.9%, Avg 5d Return 2.85%, Max Drawdown -41.15%, Sharpe 2.28. No conflicting bearish signals.
+**Signal Analysis:** EMA 9/21 — Bullish Cross — Score 74.3, Win Rate 71.4%, Avg 5d Return 1.86%, Max Drawdown -1.91%, Sharpe 4.66. 1 minor bearish signal(s), max confidence 56.2.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
+
+### 🔍 NEW OPPORTUNITY — NEAR-USD
+
+**Signal Analysis:** MFI — Oversold — Score 57.6, Win Rate 62.5%, Avg 5d Return 2.27%, Max Drawdown -7.31%, Sharpe 1.29. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
 
