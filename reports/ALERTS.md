@@ -1,91 +1,88 @@
 # Strategy Alerts
-**Last scan:** Tuesday December 22, 2026 at 02:47 AM  _(live re-scan; per-run snapshot unavailable)_
+**Last scan:** Tuesday December 22, 2026 at 07:45 PM
 
 ## Scan Summary
 
 | | Count |
 |---|---|
-| Total signals (confidence ≥ 45) | 69 |
-| 🟢 Bullish | 35 |
-| 🔴 Bearish | 34 |
-| 🔵 In cooldown (fired in last 6h) | 0 |
-| 🟡 Available to fire (not in cooldown) | 69 |
+| Total signals scanned (confidence ≥ 50) | 49 |
+| 🟢 Bullish | 39 |
+| 🔴 Bearish | 33 |
+| ✅ Fired this run (SMS + email) | 49 |
+| ⏭ Skipped — same ticker notified in last 6h | 0 |
+| ⏸ Suppressed — same signal already fired in last 6h | 0 |
+| 🚀 Bypassed cooldown (large price move) | 0 |
+| 😴 Snoozed by strategy/ticker | 0 |
+| ⚠ Tickers with conflicting BULL+BEAR signals | 2 |
 
-_Note: without `last_scan.json` we cannot tell which signals fired on the most recent run vs. earlier in the cooldown window. Run `alert_system.py` to refresh the snapshot._
+## 📲 SMS sent (1)
 
-## All Active Signals
+- One text per ticker: **VOO**
 
-| Direction | Ticker | Strategy | Confidence | Win Rate | Max Drawdown | Status |
+## ⚠ Conflicting tickers (both directions ≥ 65)
+
+Tickers where bullish *and* bearish strategies are firing above the conflict threshold at the same time. Treat the headline as one input only.
+
+| Ticker | 🟢 Bull top | Score | n | 🔴 Bear top | Score | n |
+|---|---|---:|---:|---|---:|---:|
+| **SMH** | Chaikin Money Flow — Bullish | 72.0 | 1 | SMA 30 — Bearish Loss | 79.2 | 1 |
+| **MRVL** | Chaikin Money Flow — Bullish | 76.3 | 1 | Stochastic (Full) — Overbought | 77.9 | 2 |
+
+## ✅ Fired this run (SMS + email)
+
+Signals that **actually triggered** an SMS / email on this run.
+
+| Direction | Ticker | Strategy | Confidence | Win Rate | Avg Return (5d) | Sharpe |
 |---|---|---|---|---|---|---|
-| 🟢 BULLISH | **ARM** | EMA 9/21 — Bullish Cross | 86.7 | 83.3% | -0.5% | 🟡 Available |
-| 🟢 BULLISH | **AAPL** | OBV — Accumulation | 82.1 | 71.4% | -4.9% | 🟡 Available |
-| 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 76.3 | 63.3% | -59.54% | 🟡 Available |
-| 🟢 BULLISH | **IWM** | OBV — Accumulation | 74.3 | 65.9% | -6.27% | 🟡 Available |
-| 🟢 BULLISH | **GC=F** | CCI — Extreme Oversold | 72.3 | 63.5% | -40.32% | 🟡 Available |
-| 🟢 BULLISH | **SMH** | Chaikin Money Flow — Bullish | 72.0 | 63.1% | -34.18% | 🟡 Available |
-| 🟢 BULLISH | **ATOM-USD** | RSI Oversold | 68.7 | 60.9% | -41.15% | 🟡 Available |
-| 🟢 BULLISH | **QQQ** | EMA 9/21 — Bullish Cross | 66.0 | 55.6% | -4.16% | 🟡 Available |
-| 🟢 BULLISH | **AMD** | Awesome Oscillator — Bullish Zero Line | 64.3 | 50.0% | -14.17% | 🟡 Available |
-| 🟢 BULLISH | **ATOM-USD** | Keltner — Lower Channel Touch | 62.9 | 60.6% | -49.63% | 🟡 Available |
-| 🟢 BULLISH | **NVDA** | Chaikin Money Flow — Bullish | 60.7 | 61.9% | -54.4% | 🟡 Available |
-| 🟢 BULLISH | **SOXL** | Chaikin Money Flow — Bullish | 60.3 | 60.5% | -89.28% | 🟡 Available |
-| 🟢 BULLISH | **ARM** | Aroon — Strong Uptrend | 57.4 | 46.2% | -20.5% | 🟡 Available |
-| 🟢 BULLISH | **ARKK** | EMA 9/21 — Bullish Cross | 55.2 | 60.0% | -8.18% | 🟡 Available |
-| 🟢 BULLISH | **XLK** | Chaikin Money Flow — Bullish | 55.2 | 63.3% | -44.74% | 🟡 Available |
-| 🟢 BULLISH | **ARKK** | Chaikin Money Flow — Bullish | 54.9 | 56.5% | -68.68% | 🟡 Available |
-| 🟢 BULLISH | **ARM** | Awesome Oscillator — Bullish Zero Line | 54.5 | 62.5% | -12.25% | 🟡 Available |
-| 🟢 BULLISH | **AMD** | CCI — Extreme Oversold | 54.0 | 56.8% | -88.07% | 🟡 Available |
-| 🟢 BULLISH | **AMD** | Chaikin Money Flow — Bullish | 53.4 | 54.9% | -76.11% | 🟡 Available |
-| 🟢 BULLISH | **XBI** | CCI — Extreme Oversold | 52.1 | 57.6% | -71.03% | 🟡 Available |
-| 🟢 BULLISH | **AVGO** | Chaikin Money Flow — Bullish | 51.5 | 58.5% | -75.88% | 🟡 Available |
-| 🟢 BULLISH | **CRWD** | CCI — Extreme Oversold | 49.6 | 55.5% | -87.02% | 🟡 Available |
-| 🟢 BULLISH | **TSLA** | MACD Bullish Crossover | 49.4 | 54.2% | -16.13% | 🟡 Available |
-| 🟢 BULLISH | **TQQQ** | Chaikin Money Flow — Bullish | 49.1 | 59.5% | -70.42% | 🟡 Available |
-| 🟢 BULLISH | **SMH** | CCI — Extreme Oversold | 49.0 | 58.0% | -88.19% | 🟡 Available |
-| 🟢 BULLISH | **GOOGL** | Chaikin Money Flow — Bullish | 48.5 | 53.4% | -58.0% | 🟡 Available |
-| 🟢 BULLISH | **PLTR** | CCI — Extreme Oversold | 48.4 | 54.4% | -93.94% | 🟡 Available |
-| 🟢 BULLISH | **ARKK** | Awesome Oscillator — Bullish Zero Line | 47.9 | 60.0% | -6.57% | 🟡 Available |
-| 🟢 BULLISH | **ARKK** | Aroon — Strong Uptrend | 47.8 | 57.1% | -8.34% | 🟡 Available |
-| 🟢 BULLISH | **GC=F** | Williams %R — Oversold | 47.4 | 64.2% | -44.93% | 🟡 Available |
-| 🟢 BULLISH | **QQQ** | Chaikin Money Flow — Bullish | 47.3 | 59.4% | -37.61% | 🟡 Available |
-| 🟢 BULLISH | **VOO** | Chaikin Money Flow — Bullish | 47.0 | 59.3% | -24.4% | 🟡 Available |
-| 🟢 BULLISH | **XLE** | CCI — Extreme Oversold | 46.2 | 61.6% | -58.1% | 🟡 Available |
-| 🟢 BULLISH | **AAPL** | CCI — Extreme Oversold | 45.4 | 55.7% | -75.27% | 🟡 Available |
-| 🟢 BULLISH | **SOXL** | CCI — Extreme Oversold | 45.3 | 56.5% | -100.0% | 🟡 Available |
-| 🔴 BEARISH | **QQQ** | VWAP Deviation — Overbought | 81.4 | 65.5% | -20.92% | 🟡 Available |
-| 🔴 BEARISH | **MRVL** | Stochastic (Full) — Overbought | 77.9 | 65.4% | -38.69% | 🟡 Available |
-| 🔴 BEARISH | **AMD** | Stochastic RSI Overbought | 76.4 | 60.0% | -38.98% | 🟡 Available |
-| 🔴 BEARISH | **AAPL** | Ulcer Index — Elevated | 76.2 | 65.1% | -21.53% | 🟡 Available |
-| 🔴 BEARISH | **AMD** | Williams %R — Overbought | 73.1 | 59.5% | -66.77% | 🟡 Available |
-| 🔴 BEARISH | **TSLA** | Ulcer Index — Elevated | 72.3 | 68.0% | -24.28% | 🟡 Available |
-| 🔴 BEARISH | **AVGO** | MFI — Overbought | 71.7 | 41.7% | -5.53% | 🟡 Available |
-| 🔴 BEARISH | **MRVL** | Williams %R — Overbought | 70.8 | 63.8% | -48.62% | 🟡 Available |
-| 🔴 BEARISH | **MRVL** | VWAP Deviation — Overbought | 69.7 | 60.2% | -60.25% | 🟡 Available |
-| 🔴 BEARISH | **XLK** | VWAP Deviation — Overbought | 69.3 | 63.4% | -45.25% | 🟡 Available |
-| 🔴 BEARISH | **AMD** | VWAP Deviation — Overbought | 68.9 | 60.5% | -75.0% | 🟡 Available |
-| 🔴 BEARISH | **RIOT** | Elder Force — Bearish | 65.5 | 58.3% | -32.23% | 🟡 Available |
-| 🔴 BEARISH | **UPRO** | VWAP Deviation — Overbought | 65.0 | 60.5% | -40.16% | 🟡 Available |
-| 🔴 BEARISH | **MRVL** | Stochastic RSI Overbought | 64.1 | 60.3% | -57.83% | 🟡 Available |
-| 🔴 BEARISH | **CL=F** | ADX Strong Trend — Bearish | 63.9 | 52.9% | -34.02% | 🟡 Available |
-| 🔴 BEARISH | **SMH** | VWAP Deviation — Overbought | 63.5 | 62.3% | -54.08% | 🟡 Available |
-| 🔴 BEARISH | **SOXL** | VWAP Deviation — Overbought | 60.9 | 60.9% | -96.84% | 🟡 Available |
-| 🔴 BEARISH | **AVGO** | Fisher Transform — High Extreme | 58.9 | 52.0% | -35.83% | 🟡 Available |
-| 🔴 BEARISH | **XLK** | Williams %R — Overbought | 57.2 | 61.7% | -40.5% | 🟡 Available |
-| 🔴 BEARISH | **XLE** | Chaikin Money Flow — Bearish | 56.9 | 64.4% | -33.91% | 🟡 Available |
-| 🔴 BEARISH | **GC=F** | Vortex — Bearish | 56.8 | 63.2% | -10.5% | 🟡 Available |
-| 🔴 BEARISH | **SPY** | ADX Strong Trend — Bearish | 54.8 | 63.7% | -39.38% | 🟡 Available |
-| 🔴 BEARISH | **SMH** | Williams %R — Overbought | 54.6 | 59.1% | -59.97% | 🟡 Available |
-| 🔴 BEARISH | **BCH-USD** | Vortex — Bearish | 53.1 | 64.1% | -45.8% | 🟡 Available |
-| 🔴 BEARISH | **VOO** | ADX Strong Trend — Bearish | 50.4 | 60.9% | -39.82% | 🟡 Available |
-| 🔴 BEARISH | **RIOT** | OBV — Distribution | 49.0 | 50.0% | -42.72% | 🟡 Available |
-| 🔴 BEARISH | **MSFT** | Chaikin Money Flow — Bearish | 48.9 | 57.1% | -49.65% | 🟡 Available |
-| 🔴 BEARISH | **CRWD** | Vortex — Bearish | 48.2 | 57.1% | -23.26% | 🟡 Available |
-| 🔴 BEARISH | **UPRO** | ADX Strong Trend — Bearish | 47.8 | 59.8% | -81.78% | 🟡 Available |
-| 🔴 BEARISH | **MSFT** | ADX Strong Trend — Bearish | 47.2 | 61.3% | -33.63% | 🟡 Available |
-| 🔴 BEARISH | **TQQQ** | Williams %R — Overbought | 47.2 | 57.9% | -73.04% | 🟡 Available |
-| 🔴 BEARISH | **ARM** | VWAP Deviation — Overbought | 46.4 | 51.6% | -84.25% | 🟡 Available |
-| 🔴 BEARISH | **QQQ** | Williams %R — Overbought | 45.4 | 57.1% | -37.65% | 🟡 Available |
-| 🔴 BEARISH | **TQQQ** | VWAP Deviation — Overbought | 45.0 | 57.9% | -85.38% | 🟡 Available |
+| 🟢 BULLISH | **SMCI** | Aroon — Strong Uptrend | 83.3 | 75.0% | 8.21% | 4.04 |
+| 🟢 BULLISH | **XLE** | Parabolic SAR — Bullish | 76.8 | 68.2% | 1.25% | 2.85 |
+| 🟢 BULLISH | **AMZN** | Awesome Oscillator — Bullish Zero Line | 76.5 | 61.5% | 1.89% | 2.26 |
+| 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 76.3 | 63.3% | 3.56% | 2.47 |
+| 🟢 BULLISH | **XLK** | EMA 9/21 — Bullish Cross | 74.3 | 71.4% | 1.86% | 4.66 |
+| 🟢 BULLISH | **GC=F** | CCI — Extreme Oversold | 72.3 | 63.5% | 0.94% | 2.01 |
+| 🟢 BULLISH | **SMH** | Chaikin Money Flow — Bullish | 72.0 | 63.1% | 1.37% | 1.98 |
+| 🟢 BULLISH | **CEG** | Aroon — Strong Uptrend | 65.9 | 58.3% | 1.65% | 2.15 |
+| 🟢 BULLISH | **NVDA** | Chaikin Money Flow — Bullish | 60.7 | 61.9% | 1.15% | 1.4 |
+| 🟢 BULLISH | **SOXL** | Chaikin Money Flow — Bullish | 60.3 | 60.5% | 3.37% | 1.46 |
+| 🟢 BULLISH | **XLE** | SMA 30 — Bullish Reclaim | 58.1 | 66.7% | 0.63% | 1.3 |
+| 🟢 BULLISH | **NEAR-USD** | MFI — Oversold | 58.1 | 62.5% | 2.32% | 1.32 |
+| 🟢 BULLISH | **CL=F** | Elder Force — Bullish | 57.8 | 54.3% | 1.85% | 1.51 |
+| 🟢 BULLISH | **XLK** | Aroon — Strong Uptrend | 57.5 | 72.7% | 0.71% | 1.22 |
+| 🟢 BULLISH | **XLK** | Chaikin Money Flow — Bullish | 55.2 | 63.3% | 0.66% | 1.13 |
+| 🟢 BULLISH | **ARKK** | Chaikin Money Flow — Bullish | 54.9 | 56.5% | 1.0% | 1.23 |
+| 🟢 BULLISH | **AMD** | CCI — Extreme Oversold | 54.4 | 56.9% | 1.94% | 1.33 |
+| 🟢 BULLISH | **XLE** | MACD Bullish Crossover | 53.9 | 56.5% | 0.69% | 1.48 |
+| 🟢 BULLISH | **NEAR-USD** | RSI Oversold | 53.6 | 58.8% | 2.5% | 1.2 |
+| 🟢 BULLISH | **AMD** | Chaikin Money Flow — Bullish | 53.4 | 54.9% | 2.43% | 1.45 |
+| 🟢 BULLISH | **APP** | TRIX — Bullish Cross | 53.3 | 58.3% | 1.96% | 1.24 |
+| 🟢 BULLISH | **NEAR-USD** | Keltner — Lower Channel Touch | 52.7 | 59.1% | 2.66% | 1.18 |
+| 🟢 BULLISH | **XBI** | CCI — Extreme Oversold | 52.1 | 57.7% | 0.63% | 1.02 |
+| 🟢 BULLISH | **AVGO** | Chaikin Money Flow — Bullish | 51.5 | 58.5% | 1.12% | 0.97 |
+| 🟢 BULLISH | **XLE** | Elder Force — Bullish | 51.3 | 65.6% | 0.43% | 0.81 |
+| 🔴 BEARISH | **SMH** | SMA 30 — Bearish Loss | 79.2 | 73.3% | 1.96% | 2.75 |
+| 🔴 BEARISH | **MRVL** | Stochastic (Full) — Overbought | 77.9 | 65.4% | 3.85% | 2.53 |
+| 🔴 BEARISH | **AAPL** | Ulcer Index — Elevated | 76.9 | 65.5% | 1.6% | 2.33 |
+| 🔴 BEARISH | **SOXL** | Vortex — Bearish | 76.5 | 66.7% | 7.73% | 2.7 |
+| 🔴 BEARISH | **AMD** | Stochastic RSI Overbought | 76.4 | 60.0% | 3.77% | 2.52 |
+| 🔴 BEARISH | **AMD** | Stochastic (Full) — Overbought | 75.2 | 60.6% | 3.98% | 2.57 |
+| 🔴 BEARISH | **TQQQ** | Vortex — Bearish | 74.3 | 65.2% | 3.09% | 2.42 |
+| 🔴 BEARISH | **TSLA** | Ulcer Index — Elevated | 73.1 | 68.4% | 2.13% | 2.35 |
+| 🔴 BEARISH | **AVGO** | MFI — Overbought | 71.7 | 41.7% | 1.67% | 2.88 |
+| 🔴 BEARISH | **MRVL** | VWAP Deviation — Overbought | 69.7 | 60.2% | 3.02% | 1.97 |
+| 🔴 BEARISH | **AMD** | VWAP Deviation — Overbought | 68.9 | 60.5% | 3.15% | 2.11 |
+| 🔴 BEARISH | **GOOGL** | Williams %R — Overbought | 67.5 | 61.3% | 1.28% | 1.85 |
+| 🔴 BEARISH | **XBI** | Elder Force — Bearish | 65.2 | 70.7% | 0.9% | 1.5 |
+| 🔴 BEARISH | **SOXL** | OBV — Distribution | 62.3 | 60.5% | 4.38% | 1.77 |
+| 🔴 BEARISH | **XLE** | Chaikin Money Flow — Bearish | 60.0 | 64.9% | 0.65% | 1.09 |
+| 🔴 BEARISH | **RKLB** | Vortex — Bearish | 59.9 | 48.0% | 5.49% | 1.81 |
+| 🔴 BEARISH | **AVGO** | Fisher Transform — High Extreme | 58.9 | 52.0% | 1.18% | 1.4 |
+| 🔴 BEARISH | **SMH** | Stochastic (Full) — Overbought | 58.6 | 60.4% | 1.0% | 1.3 |
+| 🔴 BEARISH | **SPY** | ADX Strong Trend — Bearish | 56.9 | 64.2% | 0.67% | 1.11 |
+| 🔴 BEARISH | **GC=F** | Vortex — Bearish | 56.8 | 63.2% | 0.7% | 1.13 |
+| 🔴 BEARISH | **XLK** | Stochastic (Full) — Overbought | 56.2 | 62.3% | 0.71% | 1.14 |
+| 🔴 BEARISH | **QQQ** | Vortex — Bearish | 54.5 | 59.3% | 0.61% | 1.21 |
+| 🔴 BEARISH | **VOO** | ADX Strong Trend — Bearish | 52.3 | 61.4% | 0.55% | 0.89 |
+| 🔴 BEARISH | **META** | RSI Overbought | 51.9 | 56.9% | 0.93% | 1.2 |
 
 ---
 *Not financial advice. Backtests use historical data.*

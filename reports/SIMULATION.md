@@ -1,13 +1,13 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 228** &nbsp;·&nbsp; Updated: Dec 22 2026 07:33 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 228** &nbsp;·&nbsp; Updated: Dec 22 2026 07:46 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
 | Portfolio P&L | **+3.68%** &nbsp; ($+7,141) |
-| SPY Benchmark | +2.79% &nbsp; ($+5,408 if 100% SPY) |
-| Alpha vs SPY | **+0.89%** &nbsp; ✅ Outperforming |
+| SPY Benchmark | +2.80% &nbsp; ($+5,433 if 100% SPY) |
+| Alpha vs SPY | **+0.88%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
 | Current Value | $201,141 |
 
@@ -181,17 +181,17 @@
 | 2026-12-18 | 📈 +3.63% | +2.77% | ✅ +0.86% |
 | 2026-12-19 | 📈 +3.64% | +2.77% | ✅ +0.88% |
 | 2026-12-21 | 📈 +3.67% | +3.35% | ✅ +0.32% |
-| 2026-12-22 | 📈 +3.68% | +3.35% | ✅ +0.33% |
+| 2026-12-22 | 📈 +3.68% | +2.80% | ✅ +0.88% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 22 2026 07:33 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 22 2026 07:46 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **SMCI** | Aroon — Strong Uptrend — Score 83.3, Win Rate 75.0%, Avg 5d Return 8.21%, Max Drawdown -14… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **XLK** | EMA 9/21 — Bullish Cross — Score 74.3, Win Rate 71.4%, Avg 5d Return 1.86%, Max Drawdown -… |
-| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **NEAR-USD** | MFI — Oversold — Score 57.6, Win Rate 62.5%, Avg 5d Return 2.27%, Max Drawdown -7.31%, Sha… |
+| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **NEAR-USD** | MFI — Oversold — Score 58.0, Win Rate 62.5%, Avg 5d Return 2.31%, Max Drawdown -7.31%, Sha… |
 
 ### 🔍 NEW OPPORTUNITY — SMCI
 
@@ -207,7 +207,7 @@ _Evaluated Dec 22 2026 07:33 PM · Tax rates: 32% short-term / 15% long-term · 
 
 ### 🔍 NEW OPPORTUNITY — NEAR-USD
 
-**Signal Analysis:** MFI — Oversold — Score 57.6, Win Rate 62.5%, Avg 5d Return 2.27%, Max Drawdown -7.31%, Sharpe 1.29. No conflicting bearish signals.
+**Signal Analysis:** MFI — Oversold — Score 58.0, Win Rate 62.5%, Avg 5d Return 2.31%, Max Drawdown -7.31%, Sharpe 1.32. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
 
