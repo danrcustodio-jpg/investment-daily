@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 227** &nbsp;·&nbsp; Updated: Dec 21 2026 09:23 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 228** &nbsp;·&nbsp; Updated: Dec 22 2026 02:47 AM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.67%** &nbsp; ($+7,117) |
+| Portfolio P&L | **+3.68%** &nbsp; ($+7,141) |
 | SPY Benchmark | +3.35% &nbsp; ($+6,493 if 100% SPY) |
-| Alpha vs SPY | **+0.32%** &nbsp; ✅ Outperforming |
+| Alpha vs SPY | **+0.33%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $201,117 |
+| Current Value | $201,141 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,475 | +2.80% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,499 | +2.81% |
 
 ## Daily Equity Curve
 
@@ -181,16 +181,17 @@
 | 2026-12-18 | 📈 +3.63% | +2.77% | ✅ +0.86% |
 | 2026-12-19 | 📈 +3.64% | +2.77% | ✅ +0.88% |
 | 2026-12-21 | 📈 +3.67% | +3.35% | ✅ +0.32% |
+| 2026-12-22 | 📈 +3.68% | +3.35% | ✅ +0.33% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 21 2026 09:23 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 22 2026 02:47 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **ARM** | EMA 9/21 — Bullish Cross — Score 86.7, Win Rate 83.3%, Avg 5d Return 9.33%, Max Drawdown -… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **IWM** | OBV — Accumulation — Score 74.3, Win Rate 65.9%, Avg 5d Return 0.76%, Max Drawdown -6.27%,… |
-| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **ATOM-USD** | RSI Oversold — Score 67.3, Win Rate 60.9%, Avg 5d Return 2.82%, Max Drawdown -41.15%, Shar… |
+| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **ATOM-USD** | RSI Oversold — Score 68.7, Win Rate 60.9%, Avg 5d Return 2.85%, Max Drawdown -41.15%, Shar… |
 
 ### 🔍 NEW OPPORTUNITY — ARM
 
@@ -206,7 +207,7 @@ _Evaluated Dec 21 2026 09:23 PM · Tax rates: 32% short-term / 15% long-term · 
 
 ### 🔍 NEW OPPORTUNITY — ATOM-USD
 
-**Signal Analysis:** RSI Oversold — Score 67.3, Win Rate 60.9%, Avg 5d Return 2.82%, Max Drawdown -41.15%, Sharpe 2.18. No conflicting bearish signals.
+**Signal Analysis:** RSI Oversold — Score 68.7, Win Rate 60.9%, Avg 5d Return 2.85%, Max Drawdown -41.15%, Sharpe 2.28. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
 
