@@ -1487,13 +1487,22 @@
       "date": "2026-12-23",
       "total_value": 201165.19,
       "portfolio_pnl": 3.693,
-      "benchmark_pnl": 3.477,
+      "benchmark_pnl": 3.765,
       "prices": {
-        "SPY": 732.4000244140625
+        "SPY": 734.4400024414062
       }
     }
   ],
   "recommendations": [
+    {
+      "action": "NEW_OPPORTUNITY",
+      "ticker": "GC=F",
+      "priority": "high",
+      "reason": "CCI \u2014 Extreme Oversold \u2014 Score 72.3, Win Rate 63.5%, Avg 5d Return 0.94%, Max Drawdown -40.32%, Sharpe 2.01. No conflicting bearish signals.",
+      "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.",
+      "suggested_allocation": 30000,
+      "is_crypto": false
+    },
     {
       "action": "NEW_OPPORTUNITY",
       "ticker": "NEAR-USD",
@@ -1511,18 +1520,9 @@
       "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.",
       "suggested_allocation": 30000,
       "is_crypto": false
-    },
-    {
-      "action": "NEW_OPPORTUNITY",
-      "ticker": "XLK",
-      "priority": "high",
-      "reason": "EMA 9/21 \u2014 Bullish Cross \u2014 Score 74.3, Win Rate 71.4%, Avg 5d Return 1.86%, Max Drawdown -1.91%, Sharpe 4.66. 1 minor bearish signal(s), max confidence 56.2.",
-      "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.",
-      "suggested_allocation": 30000,
-      "is_crypto": false
     }
   ],
-  "recommendations_updated": "2026-12-23T19:25:23.788372",
+  "recommendations_updated": "2026-12-23T23:47:56.264715",
   "trade_log": [
     {
       "action": "SELL",

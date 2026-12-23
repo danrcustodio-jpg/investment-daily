@@ -1,13 +1,13 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 229** &nbsp;·&nbsp; Updated: Dec 23 2026 07:25 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 229** &nbsp;·&nbsp; Updated: Dec 23 2026 11:47 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
 | Portfolio P&L | **+3.69%** &nbsp; ($+7,165) |
-| SPY Benchmark | +3.49% &nbsp; ($+6,767 if 100% SPY) |
-| Alpha vs SPY | **+0.21%** &nbsp; ✅ Outperforming |
+| SPY Benchmark | +3.77% &nbsp; ($+7,305 if 100% SPY) |
+| Alpha vs SPY | **-0.07%** &nbsp; ❌ Underperforming |
 | Total Capital | $194,000 |
 | Current Value | $201,165 |
 
@@ -182,17 +182,23 @@
 | 2026-12-19 | 📈 +3.64% | +2.77% | ✅ +0.88% |
 | 2026-12-21 | 📈 +3.67% | +3.35% | ✅ +0.32% |
 | 2026-12-22 | 📈 +3.68% | +2.80% | ✅ +0.88% |
-| 2026-12-23 | 📈 +3.69% | +3.48% | ✅ +0.22% |
+| 2026-12-23 | 📈 +3.69% | +3.77% | ❌ -0.07% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 23 2026 07:25 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 23 2026 11:47 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **GC=F** | CCI — Extreme Oversold — Score 72.3, Win Rate 63.5%, Avg 5d Return 0.94%, Max Drawdown -40… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **NEAR-USD** | MFI — Oversold — Score 73.9, Win Rate 75.0%, Avg 5d Return 3.25%, Max Drawdown -7.31%, Sha… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **SMCI** | Aroon — Strong Uptrend — Score 83.3, Win Rate 75.0%, Avg 5d Return 8.21%, Max Drawdown -14… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **XLK** | EMA 9/21 — Bullish Cross — Score 74.3, Win Rate 71.4%, Avg 5d Return 1.86%, Max Drawdown -… |
+
+### 🔍 NEW OPPORTUNITY — GC=F
+
+**Signal Analysis:** CCI — Extreme Oversold — Score 72.3, Win Rate 63.5%, Avg 5d Return 0.94%, Max Drawdown -40.32%, Sharpe 2.01. No conflicting bearish signals.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
 ### 🔍 NEW OPPORTUNITY — NEAR-USD
 
@@ -203,12 +209,6 @@ _Evaluated Dec 23 2026 07:25 PM · Tax rates: 32% short-term / 15% long-term · 
 ### 🔍 NEW OPPORTUNITY — SMCI
 
 **Signal Analysis:** Aroon — Strong Uptrend — Score 83.3, Win Rate 75.0%, Avg 5d Return 8.21%, Max Drawdown -14.09%, Sharpe 4.04. No conflicting bearish signals.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
-
-### 🔍 NEW OPPORTUNITY — XLK
-
-**Signal Analysis:** EMA 9/21 — Bullish Cross — Score 74.3, Win Rate 71.4%, Avg 5d Return 1.86%, Max Drawdown -1.91%, Sharpe 4.66. 1 minor bearish signal(s), max confidence 56.2.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
