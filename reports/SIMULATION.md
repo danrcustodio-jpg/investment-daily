@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 228** &nbsp;·&nbsp; Updated: Dec 22 2026 07:46 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 229** &nbsp;·&nbsp; Updated: Dec 23 2026 12:04 AM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.68%** &nbsp; ($+7,141) |
-| SPY Benchmark | +2.80% &nbsp; ($+5,433 if 100% SPY) |
-| Alpha vs SPY | **+0.88%** &nbsp; ✅ Outperforming |
+| Portfolio P&L | **+3.69%** &nbsp; ($+7,165) |
+| SPY Benchmark | +2.95% &nbsp; ($+5,731 if 100% SPY) |
+| Alpha vs SPY | **+0.74%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $201,141 |
+| Current Value | $201,165 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,499 | +2.81% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,524 | +2.82% |
 
 ## Daily Equity Curve
 
@@ -182,16 +182,23 @@
 | 2026-12-19 | 📈 +3.64% | +2.77% | ✅ +0.88% |
 | 2026-12-21 | 📈 +3.67% | +3.35% | ✅ +0.32% |
 | 2026-12-22 | 📈 +3.68% | +2.80% | ✅ +0.88% |
+| 2026-12-23 | 📈 +3.69% | +2.95% | ✅ +0.74% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 22 2026 07:46 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 23 2026 12:04 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **NEAR-USD** | MFI — Oversold — Score 73.7, Win Rate 75.0%, Avg 5d Return 3.24%, Max Drawdown -7.31%, Sha… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **SMCI** | Aroon — Strong Uptrend — Score 83.3, Win Rate 75.0%, Avg 5d Return 8.21%, Max Drawdown -14… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **XLK** | EMA 9/21 — Bullish Cross — Score 74.3, Win Rate 71.4%, Avg 5d Return 1.86%, Max Drawdown -… |
-| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **NEAR-USD** | MFI — Oversold — Score 58.0, Win Rate 62.5%, Avg 5d Return 2.31%, Max Drawdown -7.31%, Sha… |
+
+### 🔍 NEW OPPORTUNITY — NEAR-USD
+
+**Signal Analysis:** MFI — Oversold — Score 73.7, Win Rate 75.0%, Avg 5d Return 3.24%, Max Drawdown -7.31%, Sharpe 1.96. No conflicting bearish signals.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
 
 ### 🔍 NEW OPPORTUNITY — SMCI
 
@@ -204,12 +211,6 @@ _Evaluated Dec 22 2026 07:46 PM · Tax rates: 32% short-term / 15% long-term · 
 **Signal Analysis:** EMA 9/21 — Bullish Cross — Score 74.3, Win Rate 71.4%, Avg 5d Return 1.86%, Max Drawdown -1.91%, Sharpe 4.66. 1 minor bearish signal(s), max confidence 56.2.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
-
-### 🔍 NEW OPPORTUNITY — NEAR-USD
-
-**Signal Analysis:** MFI — Oversold — Score 58.0, Win Rate 62.5%, Avg 5d Return 2.31%, Max Drawdown -7.31%, Sharpe 1.32. No conflicting bearish signals.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
 
 ## Position Rationale
 
