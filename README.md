@@ -3,7 +3,7 @@
 Automated investment newsletter, intraday strategy alerts, and portfolio simulation.
 Powered by GitHub Actions — runs 24/7 with no PC required.
 
-**Last updated:** December 23, 2026 at 12:04 AM
+**Last updated:** December 23, 2026 at 07:14 PM
 
 ---
 
@@ -17,7 +17,7 @@ Powered by GitHub Actions — runs 24/7 with no PC required.
 
 ## Portfolio Simulation
 
-Day 229 &nbsp;·&nbsp; Portfolio **+3.69%** vs SPY +2.95% &nbsp;·&nbsp; Alpha ✅ **+0.74%**
+Day 229 &nbsp;·&nbsp; Portfolio **+3.69%** vs SPY +3.53% &nbsp;·&nbsp; Alpha ✅ **+0.17%**
 
 [Full details with equity curve →](reports/SIMULATION.md)
 

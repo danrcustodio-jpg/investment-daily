@@ -1,13 +1,13 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 229** &nbsp;·&nbsp; Updated: Dec 23 2026 12:04 AM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 229** &nbsp;·&nbsp; Updated: Dec 23 2026 07:14 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
 | Portfolio P&L | **+3.69%** &nbsp; ($+7,165) |
-| SPY Benchmark | +2.95% &nbsp; ($+5,731 if 100% SPY) |
-| Alpha vs SPY | **+0.74%** &nbsp; ✅ Outperforming |
+| SPY Benchmark | +3.52% &nbsp; ($+6,828 if 100% SPY) |
+| Alpha vs SPY | **+0.17%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
 | Current Value | $201,165 |
 
@@ -186,17 +186,17 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 23 2026 12:04 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 23 2026 07:14 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **NEAR-USD** | MFI — Oversold — Score 73.7, Win Rate 75.0%, Avg 5d Return 3.24%, Max Drawdown -7.31%, Sha… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **NEAR-USD** | MFI — Oversold — Score 73.9, Win Rate 75.0%, Avg 5d Return 3.25%, Max Drawdown -7.31%, Sha… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **SMCI** | Aroon — Strong Uptrend — Score 83.3, Win Rate 75.0%, Avg 5d Return 8.21%, Max Drawdown -14… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **XLK** | EMA 9/21 — Bullish Cross — Score 74.3, Win Rate 71.4%, Avg 5d Return 1.86%, Max Drawdown -… |
 
 ### 🔍 NEW OPPORTUNITY — NEAR-USD
 
-**Signal Analysis:** MFI — Oversold — Score 73.7, Win Rate 75.0%, Avg 5d Return 3.24%, Max Drawdown -7.31%, Sharpe 1.96. No conflicting bearish signals.
+**Signal Analysis:** MFI — Oversold — Score 73.9, Win Rate 75.0%, Avg 5d Return 3.25%, Max Drawdown -7.31%, Sharpe 1.97. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
 

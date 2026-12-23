@@ -1,24 +1,24 @@
-# Daily Newsletter — Tuesday, December 22, 2026
-Generated at 07:33 PM
+# Daily Newsletter — Wednesday, December 23, 2026
+Generated at 07:14 PM
 
-## Market Sentiment: Bearish
+## Market Sentiment: Neutral
 
-**Strategy Signals:** 71 total &nbsp;·&nbsp; 🟢 39 Bullish &nbsp;·&nbsp; 🔴 32 Bearish
+**Strategy Signals:** 68 total &nbsp;·&nbsp; 🟢 34 Bullish &nbsp;·&nbsp; 🔴 34 Bearish
 
 ## Top Movers
 
 | Ticker | Name | Price | Change |
 |---|---|---|---|
-| **CL=F** | Crude Oil | $84.15 | 📈 +2.70% |
-| **NG=F** | Natural Gas | $3.59 | 📈 +2.51% |
-| **XLK** | Tech (XLK) | $164.51 | 📉 -2.42% |
-| **^VIX** | VIX (Fear Index) | $17.41 | 📈 +2.41% |
-| **XLE** | Energy (XLE) | $61.52 | 📈 +1.60% |
-| **^IXIC** | NASDAQ | $24710.01 | 📉 -1.23% |
-| **SI=F** | Silver | $41.49 | 📉 -1.03% |
-| **SOL-USD** | Solana | $57.47 | 📉 -0.93% |
-| **ETH-USD** | Ethereum | $1474.53 | 📉 -0.75% |
-| **GC=F** | Gold | $3610.30 | 📉 -0.70% |
+| **NG=F** | Natural Gas | $3.16 | 📉 -11.62% |
+| **^VIX** | VIX (Fear Index) | $15.83 | 📉 -6.88% |
+| **CL=F** | Crude Oil | $80.75 | 📉 -4.26% |
+| **SI=F** | Silver | $41.88 | 📈 +2.22% |
+| **BTC-USD** | Bitcoin | $46961.31 | 📉 -2.13% |
+| **ETH-USD** | Ethereum | $1513.17 | 📉 -2.06% |
+| **XLE** | Energy (XLE) | $61.67 | 📈 +1.85% |
+| **SOL-USD** | Solana | $59.42 | 📉 -1.63% |
+| **XLK** | Tech (XLK) | $165.90 | 📉 -1.60% |
+| **XLF** | Financials (XLF) | $55.49 | 📈 +0.97% |
 
 ## Top Strategy Signals
 
@@ -29,26 +29,26 @@ Generated at 07:33 PM
 | 🟢 BULLISH | **AMZN** | Awesome Oscillator — Bullish Zero Line | 76.5 | 61.5% |
 | 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 76.3 | 63.3% |
 | 🟢 BULLISH | **XLK** | EMA 9/21 — Bullish Cross | 74.3 | 71.4% |
+| 🟢 BULLISH | **NEAR-USD** | MFI — Oversold | 73.9 | 75.0% |
 | 🟢 BULLISH | **GC=F** | CCI — Extreme Oversold | 72.3 | 63.5% |
 | 🟢 BULLISH | **SMH** | Chaikin Money Flow — Bullish | 72.0 | 63.1% |
 | 🟢 BULLISH | **CEG** | Aroon — Strong Uptrend | 65.9 | 58.3% |
 | 🟢 BULLISH | **NVDA** | Chaikin Money Flow — Bullish | 60.7 | 61.9% |
 | 🟢 BULLISH | **SOXL** | Chaikin Money Flow — Bullish | 60.3 | 60.5% |
 | 🟢 BULLISH | **XLE** | SMA 30 — Bullish Reclaim | 58.1 | 66.7% |
-| 🟢 BULLISH | **CL=F** | Elder Force — Bullish | 57.8 | 54.3% |
 
 ## Latest News
 
-- [Broadcom, AT&T face UVA lawsuit over semiconductor patents](https://seekingalpha.com/news/4685920-broadcom-att-face-uva-lawsuit-over-semiconductor-patents?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Nasdaq sheds over 1% as new U.S. chip export curbs dent year-end rally hopes](https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206) — *Investing.com*
-- [Unum Group stock hits 52-week low at $18.30](https://www.investing.com/news/company-news/unum-group-stock-hits-52week-low-at-1830-93CH-5100864) — *Investing.com*
-- [SharkNinja shares drop after FDA flags LED mask safety concerns](https://www.investing.com/news/stock-market-news/sharkninja-shares-drop-after-fda-flags-led-mask-safety-concerns-5100863) — *Investing.com*
-- [Bv Financial director sells $21,696 in company stock](https://www.investing.com/news/insider-trading-news/bv-financial-director-sells-21696-in-company-stock-93CH-5100860) — *Investing.com*
-- [Nvg stock hits 52-week low at 9.99 USD](https://www.investing.com/news/company-news/nvg-stock-hits-52week-low-at-999-usd-93CH-5100859) — *Investing.com*
-- [Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation](https://www.cnbc.com/2026/12/22/chip-export-controls-china.html) — *CNBC Markets*
-- [Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut.](https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories) — *MarketWatch*
-- [BlackBerry rallies 15% in six sessions, yet Wall Street sticks to hold](https://seekingalpha.com/news/4685882-blackberry-rallies-15-in-six-sessions-yet-wall-street-sticks-to-hold?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [AMD, Lam Research among market cap stock movers on Tuesday](https://www.investing.com/news/stock-market-news/amd-lam-research-among-market-cap-stock-movers-on-tuesday-93CH-5100850) — *Investing.com*
+- [ProShares Ultra Nasdaq Cloud Computing declares quarterly distribution of $0.0219](https://seekingalpha.com/news/4686460-proshares-ultra-nasdaq-cloud-computing-declares-quarterly-distribution-of-00219?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [ProShares Ultra Nasdaq Biotechnology declares quarterly distribution of $0.4231](https://seekingalpha.com/news/4686459-proshares-ultra-nasdaq-biotechnology-declares-quarterly-distribution-of-04231?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [ProShares Ultra MSCI Japan declares quarterly distribution of $0.4710](https://seekingalpha.com/news/4686458-proshares-ultra-msci-japan-declares-quarterly-distribution-of-04710?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [SA Asks: Is SpaceX a buy, sell, or hold?](https://seekingalpha.com/news/4686429-sa-asks-is-spacex-a-buy-sell-or-hold?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [ProShares Ultra MSCI Emerging Markets declares quarterly distribution of $0.3239](https://seekingalpha.com/news/4686457-proshares-ultra-msci-emerging-markets-declares-quarterly-distribution-of-03239?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [ProShares Ultra MSCI EAFE declares quarterly distribution of $0.5335](https://seekingalpha.com/news/4686456-proshares-ultra-msci-eafe-declares-quarterly-distribution-of-05335?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [ProShares Ultra MSCI Brazil Capped declares quarterly distribution of $0.1733](https://seekingalpha.com/news/4686455-proshares-ultra-msci-brazil-capped-declares-quarterly-distribution-of-01733?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Wall Street jumps as strong consumer spending offsets hotter inflation fears](https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634) — *Investing.com*
+- [US durable goods manufacturing grew in 49 states in past year](https://www.investing.com/news/economy-news/us-durable-goods-manufacturing-grew-in-49-states-in-past-year-5102760) — *Investing.com*
+- [Byron Donalds reports DexCom stock purchases in IRA](https://www.investing.com/news/company-news/byron-donalds-reports-dexcom-stock-purchases-in-ira-93CH-5102759) — *Investing.com*
 
 ---
 *Investment Daily — Not financial advice.*
