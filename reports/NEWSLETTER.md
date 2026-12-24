@@ -1,54 +1,54 @@
-# Daily Newsletter — Wednesday, December 23, 2026
-Generated at 07:14 PM
+# Daily Newsletter — Thursday, December 24, 2026
+Generated at 07:07 PM
 
-## Market Sentiment: Neutral
+## Market Sentiment: Bullish
 
-**Strategy Signals:** 68 total &nbsp;·&nbsp; 🟢 34 Bullish &nbsp;·&nbsp; 🔴 34 Bearish
+**Strategy Signals:** 66 total &nbsp;·&nbsp; 🟢 41 Bullish &nbsp;·&nbsp; 🔴 25 Bearish
 
 ## Top Movers
 
 | Ticker | Name | Price | Change |
 |---|---|---|---|
-| **NG=F** | Natural Gas | $3.16 | 📉 -11.62% |
-| **^VIX** | VIX (Fear Index) | $15.83 | 📉 -6.88% |
-| **CL=F** | Crude Oil | $80.75 | 📉 -4.26% |
-| **SI=F** | Silver | $41.88 | 📈 +2.22% |
-| **BTC-USD** | Bitcoin | $46961.31 | 📉 -2.13% |
-| **ETH-USD** | Ethereum | $1513.17 | 📉 -2.06% |
-| **XLE** | Energy (XLE) | $61.67 | 📈 +1.85% |
-| **SOL-USD** | Solana | $59.42 | 📉 -1.63% |
-| **XLK** | Tech (XLK) | $165.90 | 📉 -1.60% |
-| **XLF** | Financials (XLF) | $55.49 | 📈 +0.97% |
+| **NG=F** | Natural Gas | $3.12 | 📉 -11.80% |
+| **^VIX** | VIX (Fear Index) | $14.82 | 📉 -5.48% |
+| **SI=F** | Silver | $42.75 | 📈 +3.12% |
+| **BTC-USD** | Bitcoin | $48445.93 | 📈 +3.08% |
+| **SOL-USD** | Solana | $59.94 | 📈 +1.34% |
+| **XLF** | Financials (XLF) | $56.10 | 📈 +1.04% |
+| **ETH-USD** | Ethereum | $1539.51 | 📈 +1.01% |
+| **XLV** | Healthcare (XLV) | $181.48 | 📈 +0.96% |
+| **XLE** | Energy (XLE) | $62.08 | 📈 +0.88% |
+| **^DJI** | Dow Jones | $50539.15 | 📈 +0.86% |
 
 ## Top Strategy Signals
 
 | Direction | Ticker | Strategy | Confidence | Win Rate |
 |---|---|---|---|---|
-| 🟢 BULLISH | **SMCI** | Aroon — Strong Uptrend | 83.3 | 75.0% |
-| 🟢 BULLISH | **XLE** | Parabolic SAR — Bullish | 76.8 | 68.2% |
-| 🟢 BULLISH | **AMZN** | Awesome Oscillator — Bullish Zero Line | 76.5 | 61.5% |
-| 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 76.3 | 63.3% |
-| 🟢 BULLISH | **XLK** | EMA 9/21 — Bullish Cross | 74.3 | 71.4% |
-| 🟢 BULLISH | **NEAR-USD** | MFI — Oversold | 73.9 | 75.0% |
-| 🟢 BULLISH | **GC=F** | CCI — Extreme Oversold | 72.3 | 63.5% |
-| 🟢 BULLISH | **SMH** | Chaikin Money Flow — Bullish | 72.0 | 63.1% |
-| 🟢 BULLISH | **CEG** | Aroon — Strong Uptrend | 65.9 | 58.3% |
-| 🟢 BULLISH | **NVDA** | Chaikin Money Flow — Bullish | 60.7 | 61.9% |
-| 🟢 BULLISH | **SOXL** | Chaikin Money Flow — Bullish | 60.3 | 60.5% |
-| 🟢 BULLISH | **XLE** | SMA 30 — Bullish Reclaim | 58.1 | 66.7% |
+| 🟢 BULLISH | **GOOGL** | PPO — Bullish Cross | 80.0 | 76.5% |
+| 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 76.8 | 63.3% |
+| 🟢 BULLISH | **TQQQ** | Vortex — Bullish | 75.8 | 66.7% |
+| 🟢 BULLISH | **SMH** | Chaikin Money Flow — Bullish | 73.2 | 63.5% |
+| 🟢 BULLISH | **GC=F** | CCI — Extreme Oversold | 72.1 | 63.7% |
+| 🟢 BULLISH | **XBI** | Stochastic RSI Oversold | 69.6 | 62.4% |
+| 🟢 BULLISH | **VOO** | Vortex — Bullish | 67.1 | 65.4% |
+| 🟢 BULLISH | **SPY** | Vortex — Bullish | 65.9 | 63.0% |
+| 🟢 BULLISH | **SPY** | Aroon — Strong Uptrend | 64.3 | 58.3% |
+| 🟢 BULLISH | **VOO** | Aroon — Strong Uptrend | 64.2 | 58.3% |
+| 🟢 BULLISH | **NVDA** | Chaikin Money Flow — Bullish | 63.8 | 62.3% |
+| 🟢 BULLISH | **AAPL** | MACD Bullish Crossover | 63.3 | 57.9% |
 
 ## Latest News
 
-- [ProShares Ultra Nasdaq Cloud Computing declares quarterly distribution of $0.0219](https://seekingalpha.com/news/4686460-proshares-ultra-nasdaq-cloud-computing-declares-quarterly-distribution-of-00219?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [ProShares Ultra Nasdaq Biotechnology declares quarterly distribution of $0.4231](https://seekingalpha.com/news/4686459-proshares-ultra-nasdaq-biotechnology-declares-quarterly-distribution-of-04231?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [ProShares Ultra MSCI Japan declares quarterly distribution of $0.4710](https://seekingalpha.com/news/4686458-proshares-ultra-msci-japan-declares-quarterly-distribution-of-04710?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [SA Asks: Is SpaceX a buy, sell, or hold?](https://seekingalpha.com/news/4686429-sa-asks-is-spacex-a-buy-sell-or-hold?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [ProShares Ultra MSCI Emerging Markets declares quarterly distribution of $0.3239](https://seekingalpha.com/news/4686457-proshares-ultra-msci-emerging-markets-declares-quarterly-distribution-of-03239?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [ProShares Ultra MSCI EAFE declares quarterly distribution of $0.5335](https://seekingalpha.com/news/4686456-proshares-ultra-msci-eafe-declares-quarterly-distribution-of-05335?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [ProShares Ultra MSCI Brazil Capped declares quarterly distribution of $0.1733](https://seekingalpha.com/news/4686455-proshares-ultra-msci-brazil-capped-declares-quarterly-distribution-of-01733?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Wall Street jumps as strong consumer spending offsets hotter inflation fears](https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634) — *Investing.com*
-- [US durable goods manufacturing grew in 49 states in past year](https://www.investing.com/news/economy-news/us-durable-goods-manufacturing-grew-in-49-states-in-past-year-5102760) — *Investing.com*
-- [Byron Donalds reports DexCom stock purchases in IRA](https://www.investing.com/news/company-news/byron-donalds-reports-dexcom-stock-purchases-in-ira-93CH-5102759) — *Investing.com*
+- [Anthropic stock soars past $2 trillion as its AI agents put each other to work](https://www.investing.com/news/stock-market-news/anthropic-stock-soars-past-2-trillion-as-its-ai-agents-put-each-other-to-work-5103968) — *Investing.com*
+- [Xanadu Quantum Technologies advances 13%, bouncing back from recent slide](https://seekingalpha.com/news/4686682-xanadu-quantum-technologies-advances-13-bouncing-back-from-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [CFTC speculative positions data due Friday as markets observe Christmas](https://www.investing.com/news/stock-market-news/cftc-speculative-positions-data-due-friday-as-markets-observe-christmas-93CH-5104020) — *Investing.com*
+- [Sable Offshore raises $101.9M in private placement at premium](https://www.investing.com/news/company-news/sable-offshore-raises-1019m-in-private-placement-at-premium-93CH-5104019) — *Investing.com*
+- [Dollar heads for best year since 2022 on Fed rate outlook, yuan gains](https://www.investing.com/news/economy-news/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce-5103904) — *Investing.com*
+- [I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?](https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories) — *MarketWatch*
+- [Libya’s Khalifa Haftar formally hands command to son, consolidating family’s grip on power](https://www.investing.com/news/stock-market-news/libyas-khalifa-haftar-hands-command-over-divided-countrys-east-to-his-son-5104012) — *Investing.com*
+- [Trump signs memo seeking ways to prevent offshoring of white-collar jobs](https://www.investing.com/news/stock-market-news/trump-signs-memo-seeking-ways-to-prevent-offshoring-of-whitecollar-jobs-5104011) — *Investing.com*
+- [STARTRADER Reviews Its 2026 Sponsorships and the Values Behind Them](https://www.investing.com/news/company-news/startrader-reviews-its-2026-sponsorships-and-the-values-behind-them-5104017) — *Investing.com*
+- [Bitdeer Technologies Group climbs 11% as volatile trading continues](https://seekingalpha.com/news/4686679-bitdeer-technologies-group-climbs-11-as-volatile-trading-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
 
 ---
 *Investment Daily — Not financial advice.*
