@@ -1,24 +1,24 @@
-# Daily Newsletter — Thursday, December 24, 2026
-Generated at 07:07 PM
+# Daily Newsletter — Friday, December 25, 2026
+Generated at 06:56 PM
 
 ## Market Sentiment: Bullish
 
-**Strategy Signals:** 66 total &nbsp;·&nbsp; 🟢 41 Bullish &nbsp;·&nbsp; 🔴 25 Bearish
+**Strategy Signals:** 67 total &nbsp;·&nbsp; 🟢 41 Bullish &nbsp;·&nbsp; 🔴 26 Bearish
 
 ## Top Movers
 
 | Ticker | Name | Price | Change |
 |---|---|---|---|
-| **NG=F** | Natural Gas | $3.12 | 📉 -11.80% |
 | **^VIX** | VIX (Fear Index) | $14.82 | 📉 -5.48% |
-| **SI=F** | Silver | $42.75 | 📈 +3.12% |
-| **BTC-USD** | Bitcoin | $48445.93 | 📈 +3.08% |
-| **SOL-USD** | Solana | $59.94 | 📈 +1.34% |
+| **NG=F** | Natural Gas | $3.44 | 📉 -2.79% |
+| **SI=F** | Silver | $42.42 | 📈 +2.32% |
 | **XLF** | Financials (XLF) | $56.10 | 📈 +1.04% |
-| **ETH-USD** | Ethereum | $1539.51 | 📈 +1.01% |
+| **ETH-USD** | Ethereum | $1575.19 | 📈 +0.97% |
 | **XLV** | Healthcare (XLV) | $181.48 | 📈 +0.96% |
 | **XLE** | Energy (XLE) | $62.08 | 📈 +0.88% |
 | **^DJI** | Dow Jones | $50539.15 | 📈 +0.86% |
+| **VOO** | S&P 500 (VOO) | $680.68 | 📈 +0.78% |
+| **GC=F** | Gold | $3646.70 | 📈 +0.78% |
 
 ## Top Strategy Signals
 
@@ -39,16 +39,16 @@ Generated at 07:07 PM
 
 ## Latest News
 
-- [Anthropic stock soars past $2 trillion as its AI agents put each other to work](https://www.investing.com/news/stock-market-news/anthropic-stock-soars-past-2-trillion-as-its-ai-agents-put-each-other-to-work-5103968) — *Investing.com*
-- [Xanadu Quantum Technologies advances 13%, bouncing back from recent slide](https://seekingalpha.com/news/4686682-xanadu-quantum-technologies-advances-13-bouncing-back-from-recent-slide?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [CFTC speculative positions data due Friday as markets observe Christmas](https://www.investing.com/news/stock-market-news/cftc-speculative-positions-data-due-friday-as-markets-observe-christmas-93CH-5104020) — *Investing.com*
-- [Sable Offshore raises $101.9M in private placement at premium](https://www.investing.com/news/company-news/sable-offshore-raises-1019m-in-private-placement-at-premium-93CH-5104019) — *Investing.com*
-- [Dollar heads for best year since 2022 on Fed rate outlook, yuan gains](https://www.investing.com/news/economy-news/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce-5103904) — *Investing.com*
-- [I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?](https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories) — *MarketWatch*
-- [Libya’s Khalifa Haftar formally hands command to son, consolidating family’s grip on power](https://www.investing.com/news/stock-market-news/libyas-khalifa-haftar-hands-command-over-divided-countrys-east-to-his-son-5104012) — *Investing.com*
-- [Trump signs memo seeking ways to prevent offshoring of white-collar jobs](https://www.investing.com/news/stock-market-news/trump-signs-memo-seeking-ways-to-prevent-offshoring-of-whitecollar-jobs-5104011) — *Investing.com*
-- [STARTRADER Reviews Its 2026 Sponsorships and the Values Behind Them](https://www.investing.com/news/company-news/startrader-reviews-its-2026-sponsorships-and-the-values-behind-them-5104017) — *Investing.com*
-- [Bitdeer Technologies Group climbs 11% as volatile trading continues](https://seekingalpha.com/news/4686679-bitdeer-technologies-group-climbs-11-as-volatile-trading-continues?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Is it fair to ask a family member for a loan right before Christmas?](https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories) — *MarketWatch*
+- [US chip controls would cause ‘massive shocks’ to supply chains, warns China](https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1) — *Financial Times*
+- [Corgi 0-3 Month T-Bill ETF declares $0.1072 dividend](https://seekingalpha.com/news/4686740-corgi-0minus-3-month-t-bill-etf-declares-0_1072-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Corgi 1-5 Year Investment Grade Corporate Bond ETF declares $0.1303 dividend](https://seekingalpha.com/news/4686739-corgi-1minus-5-year-investment-grade-corporate-bond-etf-declares-0_1303-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Corgi 0-5 Year High Yield Corporate Bond ETF declares $0.1857 dividend](https://seekingalpha.com/news/4686738-corgi-0minus-5-year-high-yield-corporate-bond-etf-declares-0_1857-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Corgi US Equities 15% Structured Bffr ETF - July S declares $0.0711 dividend](https://seekingalpha.com/news/4686736-corgi-us-equities-15-percent-structured-bffr-etf-july-s-declares-0_0711-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Corgi U.S. Equities 15% Structured Bffr ETF-June S declares $0.0709 dividend](https://seekingalpha.com/news/4686735-corgi-u-s-equities-15-percent-structured-bffr-etf-june-s-declares-0_0709-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Corgi Mag 7 ETF declares $1.015 dividend](https://seekingalpha.com/news/4686734-corgi-mag-7-etf-declares-1_015-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [US military says no major long-range attacks reported during Ukraine ceasefire](https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074) — *Investing.com*
+- [Bo International Strengthens Essential Oil Production Portfolio For International Businesses](https://www.investing.com/news/press-releases/bo-international-strengthens-essential-oil-production-portfolio-for-international-businesses-5104108) — *Investing.com*
 
 ---
 *Investment Daily — Not financial advice.*
