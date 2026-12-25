@@ -3,120 +3,113 @@
     "SMCI::Aroon \u2014 Strong Uptrend": "2026-12-23T19:25:01.155994+00:00",
     "XLE::Parabolic SAR \u2014 Bullish": "2026-12-23T19:25:01.237348+00:00",
     "AMZN::Awesome Oscillator \u2014 Bullish Zero Line": "2026-12-23T19:25:01.288779+00:00",
-    "MRVL::Chaikin Money Flow \u2014 Bullish": "2026-12-24T19:19:55.295243+00:00",
+    "MRVL::Chaikin Money Flow \u2014 Bullish": "2026-12-25T19:08:21.919282+00:00",
     "XLK::EMA 9/21 \u2014 Bullish Cross": "2026-12-23T19:25:01.386757+00:00",
-    "GC=F::CCI \u2014 Extreme Oversold": "2026-12-24T19:19:55.393269+00:00",
-    "SMH::Chaikin Money Flow \u2014 Bullish": "2026-12-24T19:19:55.360923+00:00",
+    "GC=F::CCI \u2014 Extreme Oversold": "2026-12-25T19:08:21.995099+00:00",
+    "SMH::Chaikin Money Flow \u2014 Bullish": "2026-12-25T19:08:21.970694+00:00",
     "CEG::Aroon \u2014 Strong Uptrend": "2026-12-23T19:25:01.631885+00:00",
-    "NVDA::Chaikin Money Flow \u2014 Bullish": "2026-12-24T19:19:55.536141+00:00",
-    "SOXL::Chaikin Money Flow \u2014 Bullish": "2026-12-24T19:19:55.635559+00:00",
+    "NVDA::Chaikin Money Flow \u2014 Bullish": "2026-12-25T19:08:22.278235+00:00",
+    "SOXL::Chaikin Money Flow \u2014 Bullish": "2026-12-25T19:08:22.565692+00:00",
     "XLE::SMA 30 \u2014 Bullish Reclaim": "2026-12-23T19:25:02.106256+00:00",
     "NEAR-USD::MFI \u2014 Oversold": "2026-12-23T19:25:01.436418+00:00",
-    "CL=F::Elder Force \u2014 Bullish": "2026-12-22T19:45:55.568388+00:00",
     "XLK::Aroon \u2014 Strong Uptrend": "2026-12-23T19:25:02.106278+00:00",
-    "XLK::Chaikin Money Flow \u2014 Bullish": "2026-12-24T19:19:55.700624+00:00",
-    "ARKK::Chaikin Money Flow \u2014 Bullish": "2026-12-24T19:19:55.763900+00:00",
-    "AMD::CCI \u2014 Extreme Oversold": "2026-12-24T19:19:55.733499+00:00",
+    "XLK::Chaikin Money Flow \u2014 Bullish": "2026-12-25T19:08:22.626948+00:00",
+    "ARKK::Chaikin Money Flow \u2014 Bullish": "2026-12-25T19:08:22.685139+00:00",
+    "AMD::CCI \u2014 Extreme Oversold": "2026-12-25T19:08:22.660133+00:00",
     "XLE::MACD Bullish Crossover": "2026-12-23T19:25:02.324647+00:00",
-    "NEAR-USD::RSI Oversold": "2026-12-22T19:45:55.775901+00:00",
-    "AMD::Chaikin Money Flow \u2014 Bullish": "2026-12-24T19:19:55.928165+00:00",
+    "AMD::Chaikin Money Flow \u2014 Bullish": "2026-12-25T19:08:22.737703+00:00",
     "APP::TRIX \u2014 Bullish Cross": "2026-12-23T19:25:02.324673+00:00",
-    "NEAR-USD::Keltner \u2014 Lower Channel Touch": "2026-12-22T19:45:55.817605+00:00",
-    "XBI::CCI \u2014 Extreme Oversold": "2026-12-24T19:19:55.928172+00:00",
-    "AVGO::Chaikin Money Flow \u2014 Bullish": "2026-12-24T19:19:55.928177+00:00",
+    "XBI::CCI \u2014 Extreme Oversold": "2026-12-25T19:08:22.737711+00:00",
+    "AVGO::Chaikin Money Flow \u2014 Bullish": "2026-12-25T19:08:22.737717+00:00",
     "XLE::Elder Force \u2014 Bullish": "2026-12-23T19:25:02.696997+00:00",
     "SMH::SMA 30 \u2014 Bearish Loss": "2026-12-23T19:25:02.697017+00:00",
     "MRVL::Stochastic (Full) \u2014 Overbought": "2026-12-23T19:25:02.697023+00:00",
-    "AAPL::Ulcer Index \u2014 Elevated": "2026-12-24T19:19:56.133916+00:00",
+    "AAPL::Ulcer Index \u2014 Elevated": "2026-12-25T19:08:22.811885+00:00",
     "SOXL::Vortex \u2014 Bearish": "2026-12-23T19:25:02.756993+00:00",
     "AMD::Stochastic RSI Overbought": "2026-12-23T19:25:02.757013+00:00",
     "AMD::Stochastic (Full) \u2014 Overbought": "2026-12-23T19:25:02.757019+00:00",
     "TQQQ::Vortex \u2014 Bearish": "2026-12-23T19:25:02.757024+00:00",
     "TSLA::Ulcer Index \u2014 Elevated": "2026-12-23T19:25:02.805048+00:00",
-    "AVGO::MFI \u2014 Overbought": "2026-12-24T19:19:56.133923+00:00",
+    "AVGO::MFI \u2014 Overbought": "2026-12-25T19:08:22.811892+00:00",
     "MRVL::VWAP Deviation \u2014 Overbought": "2026-12-23T19:25:02.900622+00:00",
-    "AMD::VWAP Deviation \u2014 Overbought": "2026-12-24T19:19:56.164478+00:00",
-    "GOOGL::Williams %R \u2014 Overbought": "2026-12-24T19:19:56.164501+00:00",
+    "AMD::VWAP Deviation \u2014 Overbought": "2026-12-25T19:08:22.833634+00:00",
+    "GOOGL::Williams %R \u2014 Overbought": "2026-12-25T19:08:22.833665+00:00",
     "XBI::Elder Force \u2014 Bearish": "2026-12-23T19:25:02.900633+00:00",
-    "SOXL::OBV \u2014 Distribution": "2026-12-24T19:19:56.303592+00:00",
-    "XLE::Chaikin Money Flow \u2014 Bearish": "2026-12-24T19:19:56.303574+00:00",
-    "RKLB::Vortex \u2014 Bearish": "2026-12-22T19:45:56.079874+00:00",
-    "AVGO::Fisher Transform \u2014 High Extreme": "2026-12-24T19:19:56.303598+00:00",
+    "SOXL::OBV \u2014 Distribution": "2026-12-25T19:08:22.861353+00:00",
+    "XLE::Chaikin Money Flow \u2014 Bearish": "2026-12-25T19:08:22.861330+00:00",
+    "AVGO::Fisher Transform \u2014 High Extreme": "2026-12-25T19:08:22.861360+00:00",
     "SMH::Stochastic (Full) \u2014 Overbought": "2026-12-23T19:25:02.950000+00:00",
     "SPY::ADX Strong Trend \u2014 Bearish": "2026-12-23T19:25:02.950004+00:00",
-    "GC=F::Vortex \u2014 Bearish": "2026-12-22T19:45:56.166057+00:00",
-    "XLK::Stochastic (Full) \u2014 Overbought": "2026-12-24T19:19:56.303608+00:00",
-    "QQQ::Vortex \u2014 Bearish": "2026-12-22T19:45:56.166081+00:00",
+    "XLK::Stochastic (Full) \u2014 Overbought": "2026-12-25T19:08:23.002141+00:00",
     "VOO::ADX Strong Trend \u2014 Bearish": "2026-12-23T19:25:03.004908+00:00",
-    "META::RSI Overbought": "2026-12-22T19:45:56.253919+00:00",
     "IONQ::Parabolic SAR \u2014 Bearish": "2026-12-23T19:25:02.852620+00:00",
-    "UPRO::VWAP Deviation \u2014 Overbought": "2026-12-24T19:19:56.164505+00:00",
+    "UPRO::VWAP Deviation \u2014 Overbought": "2026-12-25T19:08:22.833672+00:00",
     "SOXL::VWAP Deviation \u2014 Overbought": "2026-12-23T19:25:02.949986+00:00",
     "CL=F::SMA 30 \u2014 Bearish Loss": "2026-12-23T19:25:03.063204+00:00",
-    "GOOGL::PPO \u2014 Bullish Cross": "2026-12-24T19:19:55.243492+00:00",
-    "TQQQ::Vortex \u2014 Bullish": "2026-12-24T19:19:55.327647+00:00",
-    "XBI::Stochastic RSI Oversold": "2026-12-24T19:19:55.439415+00:00",
-    "VOO::Vortex \u2014 Bullish": "2026-12-24T19:19:55.470387+00:00",
-    "SPY::Vortex \u2014 Bullish": "2026-12-24T19:19:55.503457+00:00",
-    "SPY::Aroon \u2014 Strong Uptrend": "2026-12-24T19:19:55.536121+00:00",
-    "VOO::Aroon \u2014 Strong Uptrend": "2026-12-24T19:19:55.536135+00:00",
-    "AAPL::MACD Bullish Crossover": "2026-12-24T19:19:55.570587+00:00",
-    "SPY::Awesome Oscillator \u2014 Bullish Zero Line": "2026-12-24T19:19:55.603027+00:00",
-    "VOO::Awesome Oscillator \u2014 Bullish Zero Line": "2026-12-24T19:19:55.603043+00:00",
-    "IWM::Parabolic SAR \u2014 Bullish": "2026-12-24T19:19:55.603049+00:00",
-    "VOO::ADX Strong Trend \u2014 Bullish": "2026-12-24T19:19:55.666327+00:00",
-    "XLE::Vortex \u2014 Bullish": "2026-12-24T19:19:55.666343+00:00",
-    "AMZN::Aroon \u2014 Strong Uptrend": "2026-12-24T19:19:55.897598+00:00",
-    "SOXL::Vortex \u2014 Bullish": "2026-12-24T19:19:55.928150+00:00",
-    "SMH::CCI \u2014 Extreme Oversold": "2026-12-24T19:19:55.960472+00:00",
-    "CRWD::CCI \u2014 Extreme Oversold": "2026-12-24T19:19:55.960488+00:00",
-    "QQQ::VWAP Deviation \u2014 Overbought": "2026-12-24T19:19:56.097404+00:00",
-    "XBI::Chaikin Money Flow \u2014 Bearish": "2026-12-24T19:19:56.133901+00:00",
-    "GOOGL::Stochastic (Full) \u2014 Overbought": "2026-12-24T19:19:56.133928+00:00",
-    "XLK::VWAP Deviation \u2014 Overbought": "2026-12-24T19:19:56.133932+00:00",
-    "IONQ::OBV \u2014 Distribution": "2026-12-24T19:19:56.133937+00:00",
-    "SMH::OBV \u2014 Distribution": "2026-12-24T19:19:56.164494+00:00",
-    "XLK::Williams %R \u2014 Overbought": "2026-12-24T19:19:56.303603+00:00"
+    "GOOGL::PPO \u2014 Bullish Cross": "2026-12-25T19:08:21.892708+00:00",
+    "TQQQ::Vortex \u2014 Bullish": "2026-12-25T19:08:21.945339+00:00",
+    "XBI::Stochastic RSI Oversold": "2026-12-25T19:08:22.025647+00:00",
+    "VOO::Vortex \u2014 Bullish": "2026-12-25T19:08:22.048304+00:00",
+    "SPY::Vortex \u2014 Bullish": "2026-12-25T19:08:22.160303+00:00",
+    "SPY::Aroon \u2014 Strong Uptrend": "2026-12-25T19:08:22.278205+00:00",
+    "VOO::Aroon \u2014 Strong Uptrend": "2026-12-25T19:08:22.278228+00:00",
+    "AAPL::MACD Bullish Crossover": "2026-12-25T19:08:22.433820+00:00",
+    "SPY::Awesome Oscillator \u2014 Bullish Zero Line": "2026-12-25T19:08:22.458705+00:00",
+    "VOO::Awesome Oscillator \u2014 Bullish Zero Line": "2026-12-25T19:08:22.458725+00:00",
+    "IWM::Parabolic SAR \u2014 Bullish": "2026-12-25T19:08:22.458733+00:00",
+    "VOO::ADX Strong Trend \u2014 Bullish": "2026-12-25T19:08:22.588967+00:00",
+    "XLE::Vortex \u2014 Bullish": "2026-12-25T19:08:22.588989+00:00",
+    "AMZN::Aroon \u2014 Strong Uptrend": "2026-12-25T19:08:22.713169+00:00",
+    "SOXL::Vortex \u2014 Bullish": "2026-12-25T19:08:22.737680+00:00",
+    "SMH::CCI \u2014 Extreme Oversold": "2026-12-25T19:08:22.763627+00:00",
+    "CRWD::CCI \u2014 Extreme Oversold": "2026-12-25T19:08:22.763649+00:00",
+    "QQQ::VWAP Deviation \u2014 Overbought": "2026-12-25T19:08:22.786676+00:00",
+    "XBI::Chaikin Money Flow \u2014 Bearish": "2026-12-25T19:08:22.811863+00:00",
+    "GOOGL::Stochastic (Full) \u2014 Overbought": "2026-12-25T19:08:22.811898+00:00",
+    "XLK::VWAP Deviation \u2014 Overbought": "2026-12-25T19:08:22.811904+00:00",
+    "IONQ::OBV \u2014 Distribution": "2026-12-25T19:08:22.811909+00:00",
+    "SMH::OBV \u2014 Distribution": "2026-12-25T19:08:22.833657+00:00",
+    "XLK::Williams %R \u2014 Overbought": "2026-12-25T19:08:23.002118+00:00",
+    "DOGE-USD::Fisher Transform \u2014 High Extreme": "2026-12-25T19:08:22.861367+00:00"
   },
-  "send_count": 234,
-  "last_sms_at": "2026-12-24T19:19:55.243443+00:00",
+  "send_count": 235,
+  "last_sms_at": "2026-12-25T19:08:21.892638+00:00",
   "snoozed_strategies": {},
   "snoozed_tickers": {},
   "ticker_cooldowns": {},
   "email_ticker_last_sent": {
     "SMCI": "2026-12-23T19:25:01.155981+00:00",
-    "XLE": "2026-12-24T19:19:55.243480+00:00",
-    "AMZN": "2026-12-24T19:19:55.243480+00:00",
-    "MRVL": "2026-12-24T19:19:55.243480+00:00",
-    "XLK": "2026-12-24T19:19:55.243480+00:00",
-    "GC=F": "2026-12-24T19:19:55.243480+00:00",
-    "SMH": "2026-12-24T19:19:55.243480+00:00",
+    "XLE": "2026-12-25T19:08:21.892687+00:00",
+    "AMZN": "2026-12-25T19:08:21.892687+00:00",
+    "MRVL": "2026-12-25T19:08:21.892687+00:00",
+    "XLK": "2026-12-25T19:08:21.892687+00:00",
+    "GC=F": "2026-12-25T19:08:21.892687+00:00",
+    "SMH": "2026-12-25T19:08:21.892687+00:00",
     "CEG": "2026-12-23T19:25:01.155981+00:00",
-    "NVDA": "2026-12-24T19:19:55.243480+00:00",
-    "SOXL": "2026-12-24T19:19:55.243480+00:00",
+    "NVDA": "2026-12-25T19:08:21.892687+00:00",
+    "SOXL": "2026-12-25T19:08:21.892687+00:00",
     "NEAR-USD": "2026-12-23T19:25:01.155981+00:00",
     "CL=F": "2026-12-23T19:25:01.155981+00:00",
-    "ARKK": "2026-12-24T19:19:55.243480+00:00",
-    "AMD": "2026-12-24T19:19:55.243480+00:00",
+    "ARKK": "2026-12-25T19:08:21.892687+00:00",
+    "AMD": "2026-12-25T19:08:21.892687+00:00",
     "APP": "2026-12-23T19:25:01.155981+00:00",
-    "XBI": "2026-12-24T19:19:55.243480+00:00",
-    "AVGO": "2026-12-24T19:19:55.243480+00:00",
-    "AAPL": "2026-12-24T19:19:55.243480+00:00",
-    "TQQQ": "2026-12-24T19:19:55.243480+00:00",
+    "XBI": "2026-12-25T19:08:21.892687+00:00",
+    "AVGO": "2026-12-25T19:08:21.892687+00:00",
+    "AAPL": "2026-12-25T19:08:21.892687+00:00",
+    "TQQQ": "2026-12-25T19:08:21.892687+00:00",
     "TSLA": "2026-12-23T19:25:01.155981+00:00",
-    "GOOGL": "2026-12-24T19:19:55.243480+00:00",
-    "RKLB": "2026-12-22T19:45:55.051236+00:00",
-    "SPY": "2026-12-24T19:19:55.243480+00:00",
-    "QQQ": "2026-12-24T19:19:55.243480+00:00",
-    "VOO": "2026-12-24T19:19:55.243480+00:00",
-    "META": "2026-12-22T19:45:55.051236+00:00",
-    "IONQ": "2026-12-24T19:19:55.243480+00:00",
-    "UPRO": "2026-12-24T19:19:55.243480+00:00",
-    "IWM": "2026-12-24T19:19:55.243480+00:00",
-    "CRWD": "2026-12-24T19:19:55.243480+00:00"
+    "GOOGL": "2026-12-25T19:08:21.892687+00:00",
+    "SPY": "2026-12-25T19:08:21.892687+00:00",
+    "QQQ": "2026-12-25T19:08:21.892687+00:00",
+    "VOO": "2026-12-25T19:08:21.892687+00:00",
+    "IONQ": "2026-12-25T19:08:21.892687+00:00",
+    "UPRO": "2026-12-25T19:08:21.892687+00:00",
+    "IWM": "2026-12-25T19:08:21.892687+00:00",
+    "CRWD": "2026-12-25T19:08:21.892687+00:00",
+    "DOGE-USD": "2026-12-25T19:08:21.892687+00:00"
   },
   "sms_ticker_last_sent": {
-    "VOO": "2026-12-24T19:19:55.243443+00:00"
+    "VOO": "2026-12-25T19:08:21.892638+00:00"
   },
   "intraday_tracking": {
     "ADA-USD": {
@@ -131,13 +124,13 @@
     },
     "AMD": {
       "cadence_min": 15,
-      "last_fetch_at": "2026-12-24T19:19:46.732152+00:00",
+      "last_fetch_at": "2026-12-25T19:08:17.279516+00:00",
       "last_change_at": "2026-12-17T18:09:21.906726+00:00"
     },
     "AMZN": {
-      "cadence_min": 30,
-      "last_fetch_at": "2026-12-24T19:19:46.844673+00:00",
-      "last_change_at": "2026-12-24T19:19:45.914011+00:00"
+      "cadence_min": 60,
+      "last_fetch_at": "2026-12-25T19:08:17.373986+00:00",
+      "last_change_at": "2026-12-25T19:08:17.068237+00:00"
     },
     "APP": {
       "cadence_min": 1440,
@@ -151,17 +144,17 @@
     },
     "GC=F": {
       "cadence_min": 15,
-      "last_fetch_at": "2026-12-24T19:19:48.862254+00:00",
+      "last_fetch_at": "2026-12-25T19:08:18.285809+00:00",
       "last_change_at": "2026-10-14T17:41:58.343075+00:00"
     },
     "GOOGL": {
       "cadence_min": 15,
-      "last_fetch_at": "2026-12-24T19:19:48.977157+00:00",
+      "last_fetch_at": "2026-12-25T19:08:18.412062+00:00",
       "last_change_at": "2026-12-24T19:19:45.914325+00:00"
     },
     "IONQ": {
       "cadence_min": 15,
-      "last_fetch_at": "2026-12-24T19:19:49.117435+00:00",
+      "last_fetch_at": "2026-12-25T19:08:18.558509+00:00",
       "last_change_at": "2026-12-23T19:24:52.697233+00:00"
     },
     "META": {
@@ -171,7 +164,7 @@
     },
     "MRVL": {
       "cadence_min": 15,
-      "last_fetch_at": "2026-12-24T19:19:50.080130+00:00",
+      "last_fetch_at": "2026-12-25T19:08:18.655382+00:00",
       "last_change_at": "2026-12-03T15:24:53.631254+00:00"
     },
     "NVDA": {
@@ -186,47 +179,47 @@
     },
     "QQQ": {
       "cadence_min": 15,
-      "last_fetch_at": "2026-12-24T19:19:50.753496+00:00",
+      "last_fetch_at": "2026-12-25T19:08:18.906253+00:00",
       "last_change_at": "2026-12-24T19:19:45.914451+00:00"
     },
     "RIOT": {
       "cadence_min": 1440,
-      "last_fetch_at": "2026-12-23T19:24:55.946990+00:00",
+      "last_fetch_at": "2026-12-25T19:08:19.016592+00:00",
       "last_change_at": "2026-12-24T19:19:45.914490+00:00"
     },
     "RKLB": {
-      "cadence_min": 240,
+      "cadence_min": 1440,
       "last_fetch_at": "2026-12-24T19:19:50.860543+00:00",
-      "last_change_at": "2026-12-24T19:19:45.914555+00:00"
+      "last_change_at": "2026-12-25T19:08:17.068648+00:00"
     },
     "SMH": {
       "cadence_min": 15,
-      "last_fetch_at": "2026-12-24T19:19:51.225635+00:00",
+      "last_fetch_at": "2026-12-25T19:08:19.229322+00:00",
       "last_change_at": "2026-12-22T19:45:45.510044+00:00"
     },
     "SOXL": {
-      "cadence_min": 30,
-      "last_fetch_at": "2026-12-24T19:19:51.568100+00:00",
-      "last_change_at": "2026-12-24T19:19:45.914636+00:00"
+      "cadence_min": 60,
+      "last_fetch_at": "2026-12-25T19:08:19.343672+00:00",
+      "last_change_at": "2026-12-25T19:08:17.068788+00:00"
     },
     "TQQQ": {
       "cadence_min": 15,
-      "last_fetch_at": "2026-12-24T19:19:51.792667+00:00",
+      "last_fetch_at": "2026-12-25T19:08:19.468634+00:00",
       "last_change_at": "2026-12-22T19:45:45.510186+00:00"
     },
     "TSLA": {
-      "cadence_min": 30,
-      "last_fetch_at": "2026-12-24T19:19:51.902593+00:00",
-      "last_change_at": "2026-12-24T19:19:45.914704+00:00"
+      "cadence_min": 60,
+      "last_fetch_at": "2026-12-25T19:08:19.560816+00:00",
+      "last_change_at": "2026-12-25T19:08:17.068924+00:00"
     },
     "XBI": {
       "cadence_min": 15,
-      "last_fetch_at": "2026-12-24T19:19:52.132901+00:00",
+      "last_fetch_at": "2026-12-25T19:08:19.781853+00:00",
       "last_change_at": "2026-12-24T19:19:45.914805+00:00"
     },
     "XLK": {
       "cadence_min": 15,
-      "last_fetch_at": "2026-12-24T19:19:52.454584+00:00",
+      "last_fetch_at": "2026-12-25T19:08:20.009698+00:00",
       "last_change_at": "2026-12-18T17:57:00.561933+00:00"
     },
     "XRP-USD": {
@@ -236,7 +229,7 @@
     },
     "ARKK": {
       "cadence_min": 1440,
-      "last_fetch_at": "2026-12-23T19:24:53.368262+00:00",
+      "last_fetch_at": "2026-12-25T19:08:17.469956+00:00",
       "last_change_at": "2026-12-24T19:19:45.914093+00:00"
     },
     "SOL-USD": {
@@ -246,13 +239,13 @@
     },
     "AVGO": {
       "cadence_min": 15,
-      "last_fetch_at": "2026-12-24T19:19:47.415754+00:00",
+      "last_fetch_at": "2026-12-25T19:08:17.792055+00:00",
       "last_change_at": "2026-12-17T18:09:21.907079+00:00"
     },
     "ARM": {
-      "cadence_min": 240,
+      "cadence_min": 1440,
       "last_fetch_at": "2026-12-24T19:19:47.081488+00:00",
-      "last_change_at": "2026-12-24T19:19:45.914152+00:00"
+      "last_change_at": "2026-12-25T19:08:17.068345+00:00"
     },
     "BCH-USD": {
       "cadence_min": 1440,
@@ -276,7 +269,7 @@
     },
     "AAPL": {
       "cadence_min": 15,
-      "last_fetch_at": "2026-12-24T19:19:46.058055+00:00",
+      "last_fetch_at": "2026-12-25T19:08:17.181977+00:00",
       "last_change_at": "2026-11-20T20:51:43.585134+00:00"
     },
     "CEG": {
@@ -290,13 +283,13 @@
       "last_change_at": "2026-10-13T19:40:10.039618+00:00"
     },
     "XLE": {
-      "cadence_min": 30,
-      "last_fetch_at": "2026-12-24T19:19:52.247043+00:00",
-      "last_change_at": "2026-12-24T19:19:45.914839+00:00"
+      "cadence_min": 60,
+      "last_fetch_at": "2026-12-25T19:08:19.909901+00:00",
+      "last_change_at": "2026-12-25T19:08:17.069061+00:00"
     },
     "AVAX-USD": {
       "cadence_min": 1440,
-      "last_fetch_at": "2026-12-23T19:24:53.814416+00:00",
+      "last_fetch_at": "2026-12-25T19:08:17.595408+00:00",
       "last_change_at": "2026-12-24T19:19:45.914199+00:00"
     },
     "DOGE-USD": {
@@ -310,28 +303,28 @@
       "last_change_at": "2026-05-21T16:12:11.373630+00:00"
     },
     "SPY": {
-      "cadence_min": 240,
+      "cadence_min": 1440,
       "last_fetch_at": "2026-12-24T19:19:51.679484+00:00",
-      "last_change_at": "2026-12-24T19:19:45.914670+00:00"
+      "last_change_at": "2026-12-25T19:08:17.068853+00:00"
     },
     "UPRO": {
       "cadence_min": 1440,
-      "last_fetch_at": "2026-12-23T19:24:57.171080+00:00",
+      "last_fetch_at": "2026-12-25T19:08:19.667762+00:00",
       "last_change_at": "2026-12-24T19:19:45.914739+00:00"
     },
     "CRWD": {
       "cadence_min": 1440,
-      "last_fetch_at": "2026-12-23T19:24:54.306008+00:00",
+      "last_fetch_at": "2026-12-25T19:08:18.166965+00:00",
       "last_change_at": "2026-12-24T19:19:45.914285+00:00"
     },
     "MSFT": {
-      "cadence_min": 240,
+      "cadence_min": 1440,
       "last_fetch_at": "2026-12-24T19:19:50.232091+00:00",
-      "last_change_at": "2026-12-24T19:19:45.914376+00:00"
+      "last_change_at": "2026-12-25T19:08:17.068477+00:00"
     },
     "BTC-USD": {
       "cadence_min": 1440,
-      "last_fetch_at": "2026-12-23T19:24:54.146027+00:00",
+      "last_fetch_at": "2026-12-25T19:08:18.006299+00:00",
       "last_change_at": "2026-12-24T19:19:45.914243+00:00"
     },
     "COIN": {
@@ -340,19 +333,19 @@
       "last_change_at": "2026-11-10T20:06:29.102212+00:00"
     },
     "NEAR-USD": {
-      "cadence_min": 30,
-      "last_fetch_at": "2026-12-24T19:19:50.386863+00:00",
-      "last_change_at": "2026-12-24T19:19:45.914412+00:00"
+      "cadence_min": 60,
+      "last_fetch_at": "2026-12-25T19:08:18.792741+00:00",
+      "last_change_at": "2026-12-25T19:08:17.068564+00:00"
     },
     "SMCI": {
-      "cadence_min": 30,
-      "last_fetch_at": "2026-12-24T19:19:51.084996+00:00",
-      "last_change_at": "2026-12-24T19:19:45.914599+00:00"
+      "cadence_min": 60,
+      "last_fetch_at": "2026-12-25T19:08:19.127347+00:00",
+      "last_change_at": "2026-12-25T19:08:17.068716+00:00"
     },
     "VOO": {
-      "cadence_min": 240,
+      "cadence_min": 1440,
       "last_fetch_at": "2026-12-24T19:19:52.013358+00:00",
-      "last_change_at": "2026-12-24T19:19:45.914772+00:00"
+      "last_change_at": "2026-12-25T19:08:17.068996+00:00"
     },
     "LINK-USD": {
       "cadence_min": 1440,
@@ -378,16 +371,13 @@
     "SOXL::Chaikin Money Flow \u2014 Bullish": 39.095001220703125,
     "XLE::SMA 30 \u2014 Bullish Reclaim": 61.63999938964844,
     "NEAR-USD::MFI \u2014 Oversold": 2.201900005340576,
-    "CL=F::Elder Force \u2014 Bullish": 84.54000091552734,
     "XLK::Aroon \u2014 Strong Uptrend": 165.77999877929688,
     "XLK::Chaikin Money Flow \u2014 Bullish": 167.33999633789062,
     "ARKK::Chaikin Money Flow \u2014 Bullish": 77.25,
     "AMD::CCI \u2014 Extreme Oversold": 481.1199951171875,
     "XLE::MACD Bullish Crossover": 61.63999938964844,
-    "NEAR-USD::RSI Oversold": 2.073499917984009,
     "AMD::Chaikin Money Flow \u2014 Bullish": 481.1199951171875,
     "APP::TRIX \u2014 Bullish Cross": 495.19500732421875,
-    "NEAR-USD::Keltner \u2014 Lower Channel Touch": 2.073499917984009,
     "XBI::CCI \u2014 Extreme Oversold": 157.39999389648438,
     "AVGO::Chaikin Money Flow \u2014 Bullish": 398.3500061035156,
     "XLE::Elder Force \u2014 Bullish": 61.63999938964844,
@@ -406,15 +396,11 @@
     "XBI::Elder Force \u2014 Bearish": 157.07000732421875,
     "SOXL::OBV \u2014 Distribution": 39.095001220703125,
     "XLE::Chaikin Money Flow \u2014 Bearish": 62.1150016784668,
-    "RKLB::Vortex \u2014 Bearish": 57.07500076293945,
     "AVGO::Fisher Transform \u2014 High Extreme": 398.3500061035156,
     "SMH::Stochastic (Full) \u2014 Overbought": 446.1000061035156,
     "SPY::ADX Strong Trend \u2014 Bearish": 732.4099731445312,
-    "GC=F::Vortex \u2014 Bearish": 3611.5,
     "XLK::Stochastic (Full) \u2014 Overbought": 167.33999633789062,
-    "QQQ::Vortex \u2014 Bearish": 668.3599853515625,
     "VOO::ADX Strong Trend \u2014 Bearish": 673.4199829101562,
-    "META::RSI Overbought": 733.52001953125,
     "IONQ::Parabolic SAR \u2014 Bearish": 30.920000076293945,
     "UPRO::VWAP Deviation \u2014 Overbought": 126.4000015258789,
     "SOXL::VWAP Deviation \u2014 Overbought": 38.56999969482422,
@@ -442,6 +428,7 @@
     "XLK::VWAP Deviation \u2014 Overbought": 167.33999633789062,
     "IONQ::OBV \u2014 Distribution": 31.093599319458008,
     "SMH::OBV \u2014 Distribution": 448.6600036621094,
-    "XLK::Williams %R \u2014 Overbought": 167.33999633789062
+    "XLK::Williams %R \u2014 Overbought": 167.33999633789062,
+    "DOGE-USD::Fisher Transform \u2014 High Extreme": 0.04992000013589859
   }
 }
