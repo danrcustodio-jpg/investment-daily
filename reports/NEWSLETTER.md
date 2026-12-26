@@ -1,9 +1,9 @@
-# Daily Newsletter — Friday, December 25, 2026
-Generated at 06:56 PM
+# Daily Newsletter — Saturday, December 26, 2026
+Generated at 05:48 PM
 
 ## Market Sentiment: Bullish
 
-**Strategy Signals:** 67 total &nbsp;·&nbsp; 🟢 41 Bullish &nbsp;·&nbsp; 🔴 26 Bearish
+**Strategy Signals:** 70 total &nbsp;·&nbsp; 🟢 42 Bullish &nbsp;·&nbsp; 🔴 28 Bearish
 
 ## Top Movers
 
@@ -12,13 +12,13 @@ Generated at 06:56 PM
 | **^VIX** | VIX (Fear Index) | $14.82 | 📉 -5.48% |
 | **NG=F** | Natural Gas | $3.44 | 📉 -2.79% |
 | **SI=F** | Silver | $42.42 | 📈 +2.32% |
+| **SOL-USD** | Solana | $60.01 | 📉 -2.20% |
 | **XLF** | Financials (XLF) | $56.10 | 📈 +1.04% |
-| **ETH-USD** | Ethereum | $1575.19 | 📈 +0.97% |
+| **BTC-USD** | Bitcoin | $49364.41 | 📉 -0.99% |
 | **XLV** | Healthcare (XLV) | $181.48 | 📈 +0.96% |
 | **XLE** | Energy (XLE) | $62.08 | 📈 +0.88% |
 | **^DJI** | Dow Jones | $50539.15 | 📈 +0.86% |
 | **VOO** | S&P 500 (VOO) | $680.68 | 📈 +0.78% |
-| **GC=F** | Gold | $3646.70 | 📈 +0.78% |
 
 ## Top Strategy Signals
 
@@ -39,16 +39,16 @@ Generated at 06:56 PM
 
 ## Latest News
 
-- [Is it fair to ask a family member for a loan right before Christmas?](https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories) — *MarketWatch*
-- [US chip controls would cause ‘massive shocks’ to supply chains, warns China](https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1) — *Financial Times*
-- [Corgi 0-3 Month T-Bill ETF declares $0.1072 dividend](https://seekingalpha.com/news/4686740-corgi-0minus-3-month-t-bill-etf-declares-0_1072-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Corgi 1-5 Year Investment Grade Corporate Bond ETF declares $0.1303 dividend](https://seekingalpha.com/news/4686739-corgi-1minus-5-year-investment-grade-corporate-bond-etf-declares-0_1303-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Corgi 0-5 Year High Yield Corporate Bond ETF declares $0.1857 dividend](https://seekingalpha.com/news/4686738-corgi-0minus-5-year-high-yield-corporate-bond-etf-declares-0_1857-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Corgi US Equities 15% Structured Bffr ETF - July S declares $0.0711 dividend](https://seekingalpha.com/news/4686736-corgi-us-equities-15-percent-structured-bffr-etf-july-s-declares-0_0711-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Corgi U.S. Equities 15% Structured Bffr ETF-June S declares $0.0709 dividend](https://seekingalpha.com/news/4686735-corgi-u-s-equities-15-percent-structured-bffr-etf-june-s-declares-0_0709-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Corgi Mag 7 ETF declares $1.015 dividend](https://seekingalpha.com/news/4686734-corgi-mag-7-etf-declares-1_015-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [US military says no major long-range attacks reported during Ukraine ceasefire](https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074) — *Investing.com*
-- [Bo International Strengthens Essential Oil Production Portfolio For International Businesses](https://www.investing.com/news/press-releases/bo-international-strengthens-essential-oil-production-portfolio-for-international-businesses-5104108) — *Investing.com*
+- [Brazil’s Lula to return to Davos after 20 years, push for multilateralism](https://www.investing.com/news/economy-news/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism-5104162) — *Investing.com*
+- [U.S. Navy warship spotted off Cuba as fears of a strike grow](https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html) — *CNBC Markets*
+- [Iraq puts security forces on highest alert after militia threat](https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146) — *Investing.com*
+- [3 reasons this is a great time to buy stocks — and 3 stocks that insiders love](https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories) — *MarketWatch*
+- [Bayer faces appeals challenging $7.25B Roundup settlement](https://seekingalpha.com/news/4686747-bayer-faces-appeals-challenging-7_25b-roundup-settlement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports](https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159) — *Investing.com*
+- [Is Wall Street too bullish for 2027?](https://www.investing.com/news/economy-news/is-wall-street-too-bullish-for-2027-5104157) — *Investing.com*
+- [Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter](https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155) — *Investing.com*
+- [Rogers says customer data exposed in cyberattack: Canadian Press](https://seekingalpha.com/news/4686746-rogers-says-customer-data-exposed-cyberattack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31](https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories) — *MarketWatch*
 
 ---
 *Investment Daily — Not financial advice.*
