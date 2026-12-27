@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 232** &nbsp;·&nbsp; Updated: Dec 26 2026 05:48 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 233** &nbsp;·&nbsp; Updated: Dec 27 2026 06:12 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.73%** &nbsp; ($+7,238) |
+| Portfolio P&L | **+3.74%** &nbsp; ($+7,262) |
 | SPY Benchmark | +4.58% &nbsp; ($+8,892 if 100% SPY) |
-| Alpha vs SPY | **-0.85%** &nbsp; ❌ Underperforming |
+| Alpha vs SPY | **-0.84%** &nbsp; ❌ Underperforming |
 | Total Capital | $194,000 |
-| Current Value | $201,238 |
+| Current Value | $201,262 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,596 | +2.86% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,620 | +2.87% |
 
 ## Daily Equity Curve
 
@@ -188,25 +188,25 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 26 2026 05:48 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 27 2026 06:12 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **GC=F** | CCI — Extreme Oversold — Score 72.1, Win Rate 63.7%, Avg 5d Return 0.94%, Max Drawdown -40… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **MRVL** | Chaikin Money Flow — Bullish — Score 76.8, Win Rate 63.3%, Avg 5d Return 3.59%, Max Drawdo… |
+| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **SOL-USD** | SMA 30 — Bullish Reclaim — Score 65.7, Win Rate 60.0%, Avg 5d Return 2.34%, Max Drawdown -… |
 | 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **VOO** | Vortex — Bullish — Score 67.1, Win Rate 65.4%, Avg 5d Return 0.55%, Max Drawdown -3.82%, S… |
-
-### 🔍 NEW OPPORTUNITY — GC=F
-
-**Signal Analysis:** CCI — Extreme Oversold — Score 72.1, Win Rate 63.7%, Avg 5d Return 0.94%, Max Drawdown -40.32%, Sharpe 1.99. No conflicting bearish signals.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
 ### 🔍 NEW OPPORTUNITY — MRVL
 
 **Signal Analysis:** Chaikin Money Flow — Bullish — Score 76.8, Win Rate 63.3%, Avg 5d Return 3.59%, Max Drawdown -59.54%, Sharpe 2.5. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
+
+### 🔍 NEW OPPORTUNITY — SOL-USD
+
+**Signal Analysis:** SMA 30 — Bullish Reclaim — Score 65.7, Win Rate 60.0%, Avg 5d Return 2.34%, Max Drawdown -25.88%, Sharpe 1.87. No conflicting bearish signals.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
 
 ### 🔍 NEW OPPORTUNITY — VOO
 

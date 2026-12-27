@@ -1,24 +1,24 @@
-# Daily Newsletter — Saturday, December 26, 2026
-Generated at 05:48 PM
+# Daily Newsletter — Sunday, December 27, 2026
+Generated at 06:12 PM
 
 ## Market Sentiment: Bullish
 
-**Strategy Signals:** 70 total &nbsp;·&nbsp; 🟢 42 Bullish &nbsp;·&nbsp; 🔴 28 Bearish
+**Strategy Signals:** 71 total &nbsp;·&nbsp; 🟢 42 Bullish &nbsp;·&nbsp; 🔴 29 Bearish
 
 ## Top Movers
 
 | Ticker | Name | Price | Change |
 |---|---|---|---|
+| **NG=F** | Natural Gas | $3.13 | 📉 -11.77% |
 | **^VIX** | VIX (Fear Index) | $14.82 | 📉 -5.48% |
-| **NG=F** | Natural Gas | $3.44 | 📉 -2.79% |
-| **SI=F** | Silver | $42.42 | 📈 +2.32% |
-| **SOL-USD** | Solana | $60.01 | 📉 -2.20% |
+| **SI=F** | Silver | $42.81 | 📈 +3.25% |
+| **SOL-USD** | Solana | $61.11 | 📈 +1.97% |
+| **ETH-USD** | Ethereum | $1607.68 | 📈 +1.88% |
+| **BTC-USD** | Bitcoin | $50167.02 | 📈 +1.76% |
 | **XLF** | Financials (XLF) | $56.10 | 📈 +1.04% |
-| **BTC-USD** | Bitcoin | $49364.41 | 📉 -0.99% |
 | **XLV** | Healthcare (XLV) | $181.48 | 📈 +0.96% |
+| **GC=F** | Gold | $3651.50 | 📈 +0.91% |
 | **XLE** | Energy (XLE) | $62.08 | 📈 +0.88% |
-| **^DJI** | Dow Jones | $50539.15 | 📈 +0.86% |
-| **VOO** | S&P 500 (VOO) | $680.68 | 📈 +0.78% |
 
 ## Top Strategy Signals
 
@@ -28,27 +28,27 @@ Generated at 05:48 PM
 | 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 76.8 | 63.3% |
 | 🟢 BULLISH | **TQQQ** | Vortex — Bullish | 75.8 | 66.7% |
 | 🟢 BULLISH | **SMH** | Chaikin Money Flow — Bullish | 73.2 | 63.5% |
-| 🟢 BULLISH | **GC=F** | CCI — Extreme Oversold | 72.1 | 63.7% |
+| 🟢 BULLISH | **GC=F** | CCI — Extreme Oversold | 71.9 | 63.5% |
 | 🟢 BULLISH | **XBI** | Stochastic RSI Oversold | 69.6 | 62.4% |
 | 🟢 BULLISH | **VOO** | Vortex — Bullish | 67.1 | 65.4% |
 | 🟢 BULLISH | **SPY** | Vortex — Bullish | 65.9 | 63.0% |
+| 🟢 BULLISH | **SOL-USD** | SMA 30 — Bullish Reclaim | 65.7 | 60.0% |
 | 🟢 BULLISH | **SPY** | Aroon — Strong Uptrend | 64.3 | 58.3% |
 | 🟢 BULLISH | **VOO** | Aroon — Strong Uptrend | 64.2 | 58.3% |
 | 🟢 BULLISH | **NVDA** | Chaikin Money Flow — Bullish | 63.8 | 62.3% |
-| 🟢 BULLISH | **AAPL** | MACD Bullish Crossover | 63.3 | 57.9% |
 
 ## Latest News
 
-- [Brazil’s Lula to return to Davos after 20 years, push for multilateralism](https://www.investing.com/news/economy-news/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism-5104162) — *Investing.com*
-- [U.S. Navy warship spotted off Cuba as fears of a strike grow](https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html) — *CNBC Markets*
-- [Iraq puts security forces on highest alert after militia threat](https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146) — *Investing.com*
-- [3 reasons this is a great time to buy stocks — and 3 stocks that insiders love](https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories) — *MarketWatch*
-- [Bayer faces appeals challenging $7.25B Roundup settlement](https://seekingalpha.com/news/4686747-bayer-faces-appeals-challenging-7_25b-roundup-settlement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports](https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159) — *Investing.com*
-- [Is Wall Street too bullish for 2027?](https://www.investing.com/news/economy-news/is-wall-street-too-bullish-for-2027-5104157) — *Investing.com*
-- [Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter](https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155) — *Investing.com*
-- [Rogers says customer data exposed in cyberattack: Canadian Press](https://seekingalpha.com/news/4686746-rogers-says-customer-data-exposed-cyberattack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
-- [This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31](https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories) — *MarketWatch*
+- [Microsoft's Nadella calls for multinational cooperation on AI risks](https://seekingalpha.com/news/4686752-microsofts-nadella-calls-multi-national-cooperation-ai-risks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [BofA lists 5 market opportunities as U.S. demographic shifts accelerate](https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206) — *Investing.com*
+- [Kremlin’s war against Ukraine spills across borders](https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1) — *Financial Times*
+- [The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart](https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories) — *MarketWatch*
+- [AI debt insurance surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1) — *Financial Times*
+- [Israel’s central bank governor to step down early in March after eight years](https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196) — *Investing.com*
+- [‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?](https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories) — *MarketWatch*
+- [Why Piper Sandler thinks a surprise housing rebound could play out in 2027](https://www.investing.com/news/stock-market-news/why-piper-sandler-thinks-a-surprise-housing-rebound-could-play-out-in-2027-5104204) — *Investing.com*
+- [Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander](https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191) — *Investing.com*
+- [Bank of America Picks Top U.S. Consumer Staples Stocks for 2027](https://www.investing.com/news/stock-market-news/bank-of-america-picks-top-us-consumer-staples-stocks-for-2027-5104203) — *Investing.com*
 
 ---
 *Investment Daily — Not financial advice.*
