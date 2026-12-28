@@ -1514,33 +1514,33 @@
   "recommendations": [
     {
       "action": "NEW_OPPORTUNITY",
-      "ticker": "MRVL",
+      "ticker": "GC=F",
       "priority": "high",
-      "reason": "Chaikin Money Flow \u2014 Bullish \u2014 Score 76.8, Win Rate 63.3%, Avg 5d Return 3.59%, Max Drawdown -59.54%, Sharpe 2.5. No conflicting bearish signals.",
+      "reason": "CCI \u2014 Extreme Oversold \u2014 Score 70.3, Win Rate 63.0%, Avg 5d Return 0.9%, Max Drawdown -41.47%, Sharpe 1.91. No conflicting bearish signals.",
       "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.",
       "suggested_allocation": 30000,
       "is_crypto": false
     },
     {
       "action": "NEW_OPPORTUNITY",
-      "ticker": "SOL-USD",
-      "priority": "medium",
-      "reason": "SMA 30 \u2014 Bullish Reclaim \u2014 Score 65.7, Win Rate 60.0%, Avg 5d Return 2.34%, Max Drawdown -25.88%, Sharpe 1.87. No conflicting bearish signals.",
-      "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.",
-      "suggested_allocation": 25000,
-      "is_crypto": true
+      "ticker": "MRVL",
+      "priority": "high",
+      "reason": "Chaikin Money Flow \u2014 Bullish \u2014 Score 75.8, Win Rate 62.7%, Avg 5d Return 3.48%, Max Drawdown -59.54%, Sharpe 2.43. No conflicting bearish signals.",
+      "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.",
+      "suggested_allocation": 30000,
+      "is_crypto": false
     },
     {
       "action": "NEW_OPPORTUNITY",
-      "ticker": "VOO",
-      "priority": "medium",
-      "reason": "Vortex \u2014 Bullish \u2014 Score 67.1, Win Rate 65.4%, Avg 5d Return 0.55%, Max Drawdown -3.82%, Sharpe 1.74. No conflicting bearish signals.",
+      "ticker": "SMH",
+      "priority": "high",
+      "reason": "Chaikin Money Flow \u2014 Bullish \u2014 Score 73.2, Win Rate 63.5%, Avg 5d Return 1.42%, Max Drawdown -34.18%, Sharpe 2.07. No conflicting bearish signals.",
       "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.",
       "suggested_allocation": 30000,
       "is_crypto": false
     }
   ],
-  "recommendations_updated": "2026-12-27T18:12:07.190299",
+  "recommendations_updated": "2026-12-28T22:52:39.066886",
   "trade_log": [
     {
       "action": "SELL",
