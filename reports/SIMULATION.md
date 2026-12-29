@@ -1,13 +1,13 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 235** &nbsp;·&nbsp; Updated: Dec 29 2026 08:18 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 235** &nbsp;·&nbsp; Updated: Dec 29 2026 08:34 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
 | Portfolio P&L | **+3.77%** &nbsp; ($+7,310) |
-| SPY Benchmark | +4.01% &nbsp; ($+7,773 if 100% SPY) |
-| Alpha vs SPY | **-0.24%** &nbsp; ❌ Underperforming |
+| SPY Benchmark | +4.05% &nbsp; ($+7,850 if 100% SPY) |
+| Alpha vs SPY | **-0.28%** &nbsp; ❌ Underperforming |
 | Total Capital | $194,000 |
 | Current Value | $201,310 |
 
@@ -186,16 +186,17 @@
 | 2026-12-24 | 📈 +3.71% | +4.58% | ❌ -0.88% |
 | 2026-12-25 | 📈 +3.72% | +4.58% | ❌ -0.87% |
 | 2026-12-28 | 📈 +3.76% | +4.35% | ❌ -0.59% |
+| 2026-12-29 | 📈 +3.77% | +4.05% | ❌ -0.28% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 29 2026 08:18 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 29 2026 08:34 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | RSI Oversold — Score 74.4, Win Rate 62.5%, Avg 5d Return 6.95%, Max Drawdown -56.68%, Shar… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **IONQ** | OBV — Accumulation — Score 71.6, Win Rate 67.7%, Avg 5d Return 4.0%, Max Drawdown -30.04%,… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **RIOT** | Parabolic SAR — Bullish — Score 76.9, Win Rate 70.8%, Avg 5d Return 4.16%, Max Drawdown -1… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **RIOT** | MACD Bullish Crossover — Score 77.6, Win Rate 72.2%, Avg 5d Return 4.68%, Max Drawdown -22… |
 
 ### 🔍 NEW OPPORTUNITY — AERO-USD
 
@@ -211,7 +212,7 @@ _Evaluated Dec 29 2026 08:18 PM · Tax rates: 32% short-term / 15% long-term · 
 
 ### 🔍 NEW OPPORTUNITY — RIOT
 
-**Signal Analysis:** Parabolic SAR — Bullish — Score 76.9, Win Rate 70.8%, Avg 5d Return 4.16%, Max Drawdown -19.44%, Sharpe 2.6. No conflicting bearish signals.
+**Signal Analysis:** MACD Bullish Crossover — Score 77.6, Win Rate 72.2%, Avg 5d Return 4.68%, Max Drawdown -22.91%, Sharpe 2.38. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
