@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 234** &nbsp;·&nbsp; Updated: Dec 28 2026 11:07 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 235** &nbsp;·&nbsp; Updated: Dec 29 2026 08:18 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.76%** &nbsp; ($+7,286) |
-| SPY Benchmark | +4.35% &nbsp; ($+8,439 if 100% SPY) |
-| Alpha vs SPY | **-0.59%** &nbsp; ❌ Underperforming |
+| Portfolio P&L | **+3.77%** &nbsp; ($+7,310) |
+| SPY Benchmark | +4.01% &nbsp; ($+7,773 if 100% SPY) |
+| Alpha vs SPY | **-0.24%** &nbsp; ❌ Underperforming |
 | Total Capital | $194,000 |
-| Current Value | $201,286 |
+| Current Value | $201,310 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,644 | +2.88% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,668 | +2.90% |
 
 ## Daily Equity Curve
 
@@ -189,29 +189,29 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 28 2026 11:07 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 29 2026 08:18 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **GC=F** | CCI — Extreme Oversold — Score 70.3, Win Rate 63.0%, Avg 5d Return 0.9%, Max Drawdown -41.… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **MRVL** | Chaikin Money Flow — Bullish — Score 75.8, Win Rate 62.7%, Avg 5d Return 3.48%, Max Drawdo… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **SMH** | Chaikin Money Flow — Bullish — Score 73.2, Win Rate 63.5%, Avg 5d Return 1.42%, Max Drawdo… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | RSI Oversold — Score 74.4, Win Rate 62.5%, Avg 5d Return 6.95%, Max Drawdown -56.68%, Shar… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **IONQ** | OBV — Accumulation — Score 71.6, Win Rate 67.7%, Avg 5d Return 4.0%, Max Drawdown -30.04%,… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **RIOT** | Parabolic SAR — Bullish — Score 76.9, Win Rate 70.8%, Avg 5d Return 4.16%, Max Drawdown -1… |
 
-### 🔍 NEW OPPORTUNITY — GC=F
+### 🔍 NEW OPPORTUNITY — AERO-USD
 
-**Signal Analysis:** CCI — Extreme Oversold — Score 70.3, Win Rate 63.0%, Avg 5d Return 0.9%, Max Drawdown -41.47%, Sharpe 1.91. No conflicting bearish signals.
+**Signal Analysis:** RSI Oversold — Score 74.4, Win Rate 62.5%, Avg 5d Return 6.95%, Max Drawdown -56.68%, Sharpe 4.07. 2 minor bearish signal(s), max confidence 72.7.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
+
+### 🔍 NEW OPPORTUNITY — IONQ
+
+**Signal Analysis:** OBV — Accumulation — Score 71.6, Win Rate 67.7%, Avg 5d Return 4.0%, Max Drawdown -30.04%, Sharpe 2.22. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
-### 🔍 NEW OPPORTUNITY — MRVL
+### 🔍 NEW OPPORTUNITY — RIOT
 
-**Signal Analysis:** Chaikin Money Flow — Bullish — Score 75.8, Win Rate 62.7%, Avg 5d Return 3.48%, Max Drawdown -59.54%, Sharpe 2.43. No conflicting bearish signals.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
-
-### 🔍 NEW OPPORTUNITY — SMH
-
-**Signal Analysis:** Chaikin Money Flow — Bullish — Score 73.2, Win Rate 63.5%, Avg 5d Return 1.42%, Max Drawdown -34.18%, Sharpe 2.07. No conflicting bearish signals.
+**Signal Analysis:** Parabolic SAR — Bullish — Score 76.9, Win Rate 70.8%, Avg 5d Return 4.16%, Max Drawdown -19.44%, Sharpe 2.6. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
