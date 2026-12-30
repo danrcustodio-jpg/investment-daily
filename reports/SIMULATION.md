@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 235** &nbsp;·&nbsp; Updated: Dec 29 2026 08:34 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 236** &nbsp;·&nbsp; Updated: Dec 30 2026 01:44 AM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.77%** &nbsp; ($+7,310) |
-| SPY Benchmark | +4.05% &nbsp; ($+7,850 if 100% SPY) |
-| Alpha vs SPY | **-0.28%** &nbsp; ❌ Underperforming |
+| Portfolio P&L | **+3.78%** &nbsp; ($+7,334) |
+| SPY Benchmark | +4.02% &nbsp; ($+7,806 if 100% SPY) |
+| Alpha vs SPY | **-0.24%** &nbsp; ❌ Underperforming |
 | Total Capital | $194,000 |
-| Current Value | $201,310 |
+| Current Value | $201,334 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,668 | +2.90% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,692 | +2.91% |
 
 ## Daily Equity Curve
 
@@ -187,32 +187,26 @@
 | 2026-12-25 | 📈 +3.72% | +4.58% | ❌ -0.87% |
 | 2026-12-28 | 📈 +3.76% | +4.35% | ❌ -0.59% |
 | 2026-12-29 | 📈 +3.77% | +4.05% | ❌ -0.28% |
+| 2026-12-30 | 📈 +3.78% | +4.02% | ❌ -0.24% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 29 2026 08:34 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 30 2026 01:44 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | RSI Oversold — Score 74.4, Win Rate 62.5%, Avg 5d Return 6.95%, Max Drawdown -56.68%, Shar… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **IONQ** | OBV — Accumulation — Score 71.6, Win Rate 67.7%, Avg 5d Return 4.0%, Max Drawdown -30.04%,… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **RIOT** | MACD Bullish Crossover — Score 77.6, Win Rate 72.2%, Avg 5d Return 4.68%, Max Drawdown -22… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | Keltner — Lower Channel Touch — Score 73.0, Win Rate 56.5%, Avg 5d Return 4.97%, Max Drawd… |
+| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **GC=F** | CCI — Extreme Oversold — Score 69.4, Win Rate 62.6%, Avg 5d Return 0.89%, Max Drawdown -42… |
 
 ### 🔍 NEW OPPORTUNITY — AERO-USD
 
-**Signal Analysis:** RSI Oversold — Score 74.4, Win Rate 62.5%, Avg 5d Return 6.95%, Max Drawdown -56.68%, Sharpe 4.07. 2 minor bearish signal(s), max confidence 72.7.
+**Signal Analysis:** Keltner — Lower Channel Touch — Score 73.0, Win Rate 56.5%, Avg 5d Return 4.97%, Max Drawdown -70.4%, Sharpe 2.71. 2 minor bearish signal(s), max confidence 72.7.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
 
-### 🔍 NEW OPPORTUNITY — IONQ
+### 🔍 NEW OPPORTUNITY — GC=F
 
-**Signal Analysis:** OBV — Accumulation — Score 71.6, Win Rate 67.7%, Avg 5d Return 4.0%, Max Drawdown -30.04%, Sharpe 2.22. No conflicting bearish signals.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
-
-### 🔍 NEW OPPORTUNITY — RIOT
-
-**Signal Analysis:** MACD Bullish Crossover — Score 77.6, Win Rate 72.2%, Avg 5d Return 4.68%, Max Drawdown -22.91%, Sharpe 2.38. No conflicting bearish signals.
+**Signal Analysis:** CCI — Extreme Oversold — Score 69.4, Win Rate 62.6%, Avg 5d Return 0.89%, Max Drawdown -42.77%, Sharpe 1.87. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
