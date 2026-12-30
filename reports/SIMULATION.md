@@ -1,13 +1,13 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 236** &nbsp;·&nbsp; Updated: Dec 30 2026 01:44 AM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 236** &nbsp;·&nbsp; Updated: Dec 30 2026 07:50 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
 | Portfolio P&L | **+3.78%** &nbsp; ($+7,334) |
-| SPY Benchmark | +4.02% &nbsp; ($+7,806 if 100% SPY) |
-| Alpha vs SPY | **-0.24%** &nbsp; ❌ Underperforming |
+| SPY Benchmark | +2.87% &nbsp; ($+5,575 if 100% SPY) |
+| Alpha vs SPY | **+0.91%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
 | Current Value | $201,334 |
 
@@ -191,22 +191,29 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 30 2026 01:44 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 30 2026 07:50 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | Keltner — Lower Channel Touch — Score 73.0, Win Rate 56.5%, Avg 5d Return 4.97%, Max Drawd… |
-| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **GC=F** | CCI — Extreme Oversold — Score 69.4, Win Rate 62.6%, Avg 5d Return 0.89%, Max Drawdown -42… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | ATR — Volatility Surge (Up) — Score 75.3, Win Rate 52.9%, Avg 5d Return 13.34%, Max Drawdo… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **MRVL** | Chaikin Money Flow — Bullish — Score 74.2, Win Rate 61.6%, Avg 5d Return 3.32%, Max Drawdo… |
+| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **NVDA** | Chaikin Money Flow — Bullish — Score 63.6, Win Rate 62.1%, Avg 5d Return 1.23%, Max Drawdo… |
 
 ### 🔍 NEW OPPORTUNITY — AERO-USD
 
-**Signal Analysis:** Keltner — Lower Channel Touch — Score 73.0, Win Rate 56.5%, Avg 5d Return 4.97%, Max Drawdown -70.4%, Sharpe 2.71. 2 minor bearish signal(s), max confidence 72.7.
+**Signal Analysis:** ATR — Volatility Surge (Up) — Score 75.3, Win Rate 52.9%, Avg 5d Return 13.34%, Max Drawdown -33.82%, Sharpe 3.22. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
 
-### 🔍 NEW OPPORTUNITY — GC=F
+### 🔍 NEW OPPORTUNITY — MRVL
 
-**Signal Analysis:** CCI — Extreme Oversold — Score 69.4, Win Rate 62.6%, Avg 5d Return 0.89%, Max Drawdown -42.77%, Sharpe 1.87. No conflicting bearish signals.
+**Signal Analysis:** Chaikin Money Flow — Bullish — Score 74.2, Win Rate 61.6%, Avg 5d Return 3.32%, Max Drawdown -59.54%, Sharpe 2.31. No conflicting bearish signals.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
+
+### 🔍 NEW OPPORTUNITY — NVDA
+
+**Signal Analysis:** Chaikin Money Flow — Bullish — Score 63.6, Win Rate 62.1%, Avg 5d Return 1.23%, Max Drawdown -54.4%, Sharpe 1.56. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
