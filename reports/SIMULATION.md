@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 236** &nbsp;·&nbsp; Updated: Dec 30 2026 08:00 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 237** &nbsp;·&nbsp; Updated: Dec 31 2026 12:55 AM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.78%** &nbsp; ($+7,334) |
-| SPY Benchmark | +2.91% &nbsp; ($+5,638 if 100% SPY) |
-| Alpha vs SPY | **+0.87%** &nbsp; ✅ Outperforming |
+| Portfolio P&L | **+3.79%** &nbsp; ($+7,358) |
+| SPY Benchmark | +3.08% &nbsp; ($+5,981 if 100% SPY) |
+| Alpha vs SPY | **+0.71%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $201,334 |
+| Current Value | $201,358 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,692 | +2.91% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,716 | +2.92% |
 
 ## Daily Equity Curve
 
@@ -188,16 +188,17 @@
 | 2026-12-28 | 📈 +3.76% | +4.35% | ❌ -0.59% |
 | 2026-12-29 | 📈 +3.77% | +4.05% | ❌ -0.28% |
 | 2026-12-30 | 📈 +3.78% | +2.91% | ✅ +0.87% |
+| 2026-12-31 | 📈 +3.79% | +3.08% | ✅ +0.71% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 30 2026 08:00 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 31 2026 12:55 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | ATR — Volatility Surge (Up) — Score 75.3, Win Rate 52.9%, Avg 5d Return 13.34%, Max Drawdo… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **MRVL** | Chaikin Money Flow — Bullish — Score 74.2, Win Rate 61.6%, Avg 5d Return 3.32%, Max Drawdo… |
-| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **NVDA** | Chaikin Money Flow — Bullish — Score 63.6, Win Rate 62.1%, Avg 5d Return 1.23%, Max Drawdo… |
+| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **SOL-USD** | SMA 30 — Bullish Reclaim — Score 65.7, Win Rate 60.0%, Avg 5d Return 2.34%, Max Drawdown -… |
 
 ### 🔍 NEW OPPORTUNITY — AERO-USD
 
@@ -211,11 +212,11 @@ _Evaluated Dec 30 2026 08:00 PM · Tax rates: 32% short-term / 15% long-term · 
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
-### 🔍 NEW OPPORTUNITY — NVDA
+### 🔍 NEW OPPORTUNITY — SOL-USD
 
-**Signal Analysis:** Chaikin Money Flow — Bullish — Score 63.6, Win Rate 62.1%, Avg 5d Return 1.23%, Max Drawdown -54.4%, Sharpe 1.56. No conflicting bearish signals.
+**Signal Analysis:** SMA 30 — Bullish Reclaim — Score 65.7, Win Rate 60.0%, Avg 5d Return 2.34%, Max Drawdown -25.88%, Sharpe 1.87. No conflicting bearish signals.
 
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
 
 ## Position Rationale
 
