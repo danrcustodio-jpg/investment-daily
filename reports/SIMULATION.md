@@ -1,13 +1,13 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 237** &nbsp;·&nbsp; Updated: Dec 31 2026 08:05 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 237** &nbsp;·&nbsp; Updated: Dec 31 2026 08:20 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
 | Portfolio P&L | **+3.79%** &nbsp; ($+7,358) |
-| SPY Benchmark | +2.04% &nbsp; ($+3,947 if 100% SPY) |
-| Alpha vs SPY | **+1.76%** &nbsp; ✅ Outperforming |
+| SPY Benchmark | +2.19% &nbsp; ($+4,240 if 100% SPY) |
+| Alpha vs SPY | **+1.61%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
 | Current Value | $201,358 |
 
@@ -188,17 +188,17 @@
 | 2026-12-28 | 📈 +3.76% | +4.35% | ❌ -0.59% |
 | 2026-12-29 | 📈 +3.77% | +4.05% | ❌ -0.28% |
 | 2026-12-30 | 📈 +3.78% | +2.91% | ✅ +0.87% |
-| 2026-12-31 | 📈 +3.79% | +3.08% | ✅ +0.71% |
+| 2026-12-31 | 📈 +3.79% | +2.19% | ✅ +1.60% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 31 2026 08:05 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 31 2026 08:20 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | RSI Oversold — Score 73.2, Win Rate 60.3%, Avg 5d Return 6.23%, Max Drawdown -56.68%, Shar… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **CL=F** | ATR — Volatility Surge (Up) — Score 80.0, Win Rate 66.7%, Avg 5d Return 1.36%, Max Drawdow… |
-| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **SOXL** | Chaikin Money Flow — Bullish — Score 58.1, Win Rate 59.6%, Avg 5d Return 3.13%, Max Drawdo… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **MRVL** | Chaikin Money Flow — Bullish — Score 73.5, Win Rate 61.1%, Avg 5d Return 3.25%, Max Drawdo… |
 
 ### 🔍 NEW OPPORTUNITY — AERO-USD
 
@@ -212,9 +212,9 @@ _Evaluated Dec 31 2026 08:05 PM · Tax rates: 32% short-term / 15% long-term · 
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
-### 🔍 NEW OPPORTUNITY — SOXL
+### 🔍 NEW OPPORTUNITY — MRVL
 
-**Signal Analysis:** Chaikin Money Flow — Bullish — Score 58.1, Win Rate 59.6%, Avg 5d Return 3.13%, Max Drawdown -92.97%, Sharpe 1.35. No conflicting bearish signals.
+**Signal Analysis:** Chaikin Money Flow — Bullish — Score 73.5, Win Rate 61.1%, Avg 5d Return 3.25%, Max Drawdown -59.54%, Sharpe 2.26. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 

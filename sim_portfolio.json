@@ -1541,9 +1541,9 @@
       "date": "2026-12-31",
       "total_value": 201358.15,
       "portfolio_pnl": 3.793,
-      "benchmark_pnl": 3.083,
+      "benchmark_pnl": 2.188,
       "prices": {
-        "SPY": 729.6099853515625
+        "SPY": 723.2750244140625
       }
     }
   ],
@@ -1568,15 +1568,15 @@
     },
     {
       "action": "NEW_OPPORTUNITY",
-      "ticker": "SOXL",
-      "priority": "medium",
-      "reason": "Chaikin Money Flow \u2014 Bullish \u2014 Score 58.1, Win Rate 59.6%, Avg 5d Return 3.13%, Max Drawdown -92.97%, Sharpe 1.35. No conflicting bearish signals.",
+      "ticker": "MRVL",
+      "priority": "high",
+      "reason": "Chaikin Money Flow \u2014 Bullish \u2014 Score 73.5, Win Rate 61.1%, Avg 5d Return 3.25%, Max Drawdown -59.54%, Sharpe 2.26. No conflicting bearish signals.",
       "tax_note": "New position \u2014 no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.",
       "suggested_allocation": 30000,
       "is_crypto": false
     }
   ],
-  "recommendations_updated": "2026-12-31T20:05:13.152195",
+  "recommendations_updated": "2026-12-31T20:20:43.011556",
   "trade_log": [
     {
       "action": "SELL",
