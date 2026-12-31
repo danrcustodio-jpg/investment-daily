@@ -1,54 +1,54 @@
-# Daily Newsletter — Wednesday, December 30, 2026
-Generated at 07:50 PM
+# Daily Newsletter — Thursday, December 31, 2026
+Generated at 08:05 PM
 
 ## Market Sentiment: Bearish
 
-**Strategy Signals:** 53 total &nbsp;·&nbsp; 🟢 28 Bullish &nbsp;·&nbsp; 🔴 25 Bearish
+**Strategy Signals:** 54 total &nbsp;·&nbsp; 🟢 29 Bullish &nbsp;·&nbsp; 🔴 25 Bearish
 
 ## Top Movers
 
 | Ticker | Name | Price | Change |
 |---|---|---|---|
-| **^VIX** | VIX (Fear Index) | $17.34 | 📈 +11.51% |
-| **^RUT** | Russell 2000 | $2638.82 | 📉 -1.77% |
-| **ETH-USD** | Ethereum | $1557.09 | 📈 +1.36% |
-| **^IXIC** | NASDAQ | $24624.05 | 📉 -1.25% |
-| **^GSPC** | S&P 500 | $7312.22 | 📉 -1.10% |
-| **VOO** | S&P 500 (VOO) | $669.47 | 📉 -1.09% |
-| **^DJI** | Dow Jones | $49911.57 | 📉 -1.08% |
-| **XLK** | Tech (XLK) | $164.52 | 📉 -1.07% |
-| **XLI** | Industrials (XLI) | $167.41 | 📉 -1.02% |
-| **SOL-USD** | Solana | $58.69 | 📉 -0.99% |
+| **^VIX** | VIX (Fear Index) | $18.41 | 📈 +9.45% |
+| **^TNX** | 10-Year Treasury Yield | $5.20 | 📈 +2.85% |
+| **^TYX** | 30-Year Treasury Yield | $5.58 | 📈 +2.01% |
+| **SOL-USD** | Solana | $59.33 | 📉 -1.72% |
+| **XLI** | Industrials (XLI) | $165.13 | 📉 -1.64% |
+| **XLK** | Tech (XLK) | $162.77 | 📉 -1.50% |
+| **BTC-USD** | Bitcoin | $49205.93 | 📉 -1.47% |
+| **^RUT** | Russell 2000 | $2609.83 | 📉 -1.34% |
+| **^IXIC** | NASDAQ | $24439.70 | 📉 -1.17% |
+| **^GSPC** | S&P 500 | $7252.79 | 📉 -1.07% |
 
 ## Top Strategy Signals
 
 | Direction | Ticker | Strategy | Confidence | Win Rate |
 |---|---|---|---|---|
-| 🟢 BULLISH | **AERO-USD** | ATR — Volatility Surge (Up) | 75.3 | 52.9% |
-| 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 74.2 | 61.6% |
-| 🟢 BULLISH | **AERO-USD** | Keltner — Lower Channel Touch | 72.8 | 56.5% |
-| 🟢 BULLISH | **SMH** | Chaikin Money Flow — Bullish | 72.4 | 62.8% |
-| 🟢 BULLISH | **AERO-USD** | RSI Oversold | 71.9 | 60.0% |
-| 🟢 BULLISH | **XBI** | Williams %R — Oversold | 70.9 | 62.3% |
-| 🟢 BULLISH | **NVDA** | Chaikin Money Flow — Bullish | 63.6 | 62.1% |
-| 🟢 BULLISH | **SOXL** | Chaikin Money Flow — Bullish | 59.0 | 59.9% |
-| 🟢 BULLISH | **XLK** | Chaikin Money Flow — Bullish | 57.0 | 63.6% |
-| 🟢 BULLISH | **CRWD** | Aroon — Strong Uptrend | 55.8 | 64.3% |
-| 🟢 BULLISH | **AMD** | CCI — Extreme Oversold | 54.4 | 56.8% |
-| 🟢 BULLISH | **ARKK** | Chaikin Money Flow — Bullish | 53.9 | 55.7% |
+| 🟢 BULLISH | **XBI** | VWAP Deviation — Oversold | 89.3 | 83.3% |
+| 🟢 BULLISH | **CL=F** | ATR — Volatility Surge (Up) | 80.0 | 66.7% |
+| 🟢 BULLISH | **MRVL** | Chaikin Money Flow — Bullish | 73.5 | 61.1% |
+| 🟢 BULLISH | **AERO-USD** | RSI Oversold | 73.2 | 60.3% |
+| 🟢 BULLISH | **AERO-USD** | Keltner — Lower Channel Touch | 72.7 | 56.5% |
+| 🟢 BULLISH | **SMH** | Chaikin Money Flow — Bullish | 71.3 | 62.5% |
+| 🟢 BULLISH | **XBI** | Williams %R — Oversold | 71.1 | 62.3% |
+| 🟢 BULLISH | **XBI** | Stochastic RSI Oversold | 58.1 | 59.0% |
+| 🟢 BULLISH | **SOXL** | Chaikin Money Flow — Bullish | 58.1 | 59.6% |
+| 🟢 BULLISH | **XBI** | Stochastic (Full) — Oversold | 57.5 | 62.2% |
+| 🟢 BULLISH | **XLK** | Chaikin Money Flow — Bullish | 56.4 | 63.6% |
+| 🟢 BULLISH | **AMD** | CCI — Extreme Oversold | 54.5 | 56.8% |
 
 ## Latest News
 
-- [Prediction market traders are split on rate outlook for 2027](https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html) — *CNBC Markets*
-- [Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show](https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html) — *CNBC Markets*
-- [Elon Musk disputes a New York Times article that's pressuring SpaceX stock](https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html) — *CNBC Markets*
-- [Fed officials backed December rate hike, signaled support for future increases after inflation fight ‘stalled,’ minutes show](https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories) — *MarketWatch*
-- [The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.](https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories) — *MarketWatch*
-- [BlackRock MuniYield Quality Fund III manager sells $29,592 in stock](https://www.investing.com/news/insider-trading-news/blackrock-muniyield-quality-fund-iii-manager-sells-29592-in-stock-93CH-5107745) — *Investing.com*
-- [Sterling Infrastructure director buys $296,606 in stock](https://www.investing.com/news/insider-trading-news/sterling-infrastructure-director-buys-296606-in-stock-93CH-5107744) — *Investing.com*
-- [Unum Group stock hits 52-week low at 17.91 USD](https://www.investing.com/news/company-news/unum-group-stock-hits-52week-low-at-1791-usd-93CH-5107743) — *Investing.com*
-- [‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?](https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories) — *MarketWatch*
-- [Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.](https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories) — *MarketWatch*
+- [My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?](https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories) — *MarketWatch*
+- [FDA drug approvals hit a record in 2026 despite internal turmoil](https://seekingalpha.com/news/4687868-fda-drug-approvals-hit-record-in-2026-despite-turmoil?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [CTT Pharmaceutical Holdings appoints Jerry Brocki as independent board member](https://www.investing.com/news/sec-filings/ctt-pharmaceutical-holdings-appoints-jerry-brocki-as-independent-board-member-93CH-5109046) — *Investing.com*
+- [Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027](https://www.investing.com/news/stock-market-news/beyond-nvidia-and-anthropic-6-stocks-to-keep-on-your-radar-in-2027-5109045) — *Investing.com*
+- [Micron stock on track for first 9-day losing streak since 2015](https://seekingalpha.com/news/4687867-micron-stock-on-track-for-first-9-day-losing-streak-since-2015?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Oil and Treasury yields jump as Trump weighs new strikes on Iran](https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1) — *Financial Times*
+- [Starcloud, backed by Nvidia, gets FCC approval for orbital data centers](https://seekingalpha.com/news/4687866-starcloud-backed-by-nvidia-gets-fcc-approval-for-orbital-data-centers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
+- [Kalshi held in contempt for violating Washington state gambling law injunction](https://www.investing.com/news/stock-market-news/kalshi-held-in-contempt-for-violating-washington-state-gambling-law-injunction-5109042) — *Investing.com*
+- [Wall Street slides on final day of 2026 as oil prices, yields surge](https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392) — *Investing.com*
+- [After late 2026 defensive rotation, Deutsche turns cautious on CPG valuations](https://seekingalpha.com/news/4687865-after-late-2026-defensive-rotation-deutsche-turns-cautious-on-cpg-valuations?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news) — *Seeking Alpha*
 
 ---
 *Investment Daily — Not financial advice.*

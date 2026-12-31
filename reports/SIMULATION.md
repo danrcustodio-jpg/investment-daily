@@ -1,13 +1,13 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 237** &nbsp;·&nbsp; Updated: Dec 31 2026 12:55 AM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 237** &nbsp;·&nbsp; Updated: Dec 31 2026 08:05 PM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
 | Portfolio P&L | **+3.79%** &nbsp; ($+7,358) |
-| SPY Benchmark | +3.08% &nbsp; ($+5,981 if 100% SPY) |
-| Alpha vs SPY | **+0.71%** &nbsp; ✅ Outperforming |
+| SPY Benchmark | +2.04% &nbsp; ($+3,947 if 100% SPY) |
+| Alpha vs SPY | **+1.76%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
 | Current Value | $201,358 |
 
@@ -192,31 +192,31 @@
 
 ## Strategy Advisor
 
-_Evaluated Dec 31 2026 12:55 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Dec 31 2026 08:05 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | ATR — Volatility Surge (Up) — Score 75.3, Win Rate 52.9%, Avg 5d Return 13.34%, Max Drawdo… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **MRVL** | Chaikin Money Flow — Bullish — Score 74.2, Win Rate 61.6%, Avg 5d Return 3.32%, Max Drawdo… |
-| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **SOL-USD** | SMA 30 — Bullish Reclaim — Score 65.7, Win Rate 60.0%, Avg 5d Return 2.34%, Max Drawdown -… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | RSI Oversold — Score 73.2, Win Rate 60.3%, Avg 5d Return 6.23%, Max Drawdown -56.68%, Shar… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **CL=F** | ATR — Volatility Surge (Up) — Score 80.0, Win Rate 66.7%, Avg 5d Return 1.36%, Max Drawdow… |
+| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **SOXL** | Chaikin Money Flow — Bullish — Score 58.1, Win Rate 59.6%, Avg 5d Return 3.13%, Max Drawdo… |
 
 ### 🔍 NEW OPPORTUNITY — AERO-USD
 
-**Signal Analysis:** ATR — Volatility Surge (Up) — Score 75.3, Win Rate 52.9%, Avg 5d Return 13.34%, Max Drawdown -33.82%, Sharpe 3.22. No conflicting bearish signals.
+**Signal Analysis:** RSI Oversold — Score 73.2, Win Rate 60.3%, Avg 5d Return 6.23%, Max Drawdown -56.68%, Sharpe 3.76. 1 minor bearish signal(s), max confidence 72.7.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
 
-### 🔍 NEW OPPORTUNITY — MRVL
+### 🔍 NEW OPPORTUNITY — CL=F
 
-**Signal Analysis:** Chaikin Money Flow — Bullish — Score 74.2, Win Rate 61.6%, Avg 5d Return 3.32%, Max Drawdown -59.54%, Sharpe 2.31. No conflicting bearish signals.
+**Signal Analysis:** ATR — Volatility Surge (Up) — Score 80.0, Win Rate 66.7%, Avg 5d Return 1.36%, Max Drawdown -4.39%, Sharpe 2.21. 1 minor bearish signal(s), max confidence 70.3.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
-### 🔍 NEW OPPORTUNITY — SOL-USD
+### 🔍 NEW OPPORTUNITY — SOXL
 
-**Signal Analysis:** SMA 30 — Bullish Reclaim — Score 65.7, Win Rate 60.0%, Avg 5d Return 2.34%, Max Drawdown -25.88%, Sharpe 1.87. No conflicting bearish signals.
+**Signal Analysis:** Chaikin Money Flow — Bullish — Score 58.1, Win Rate 59.6%, Avg 5d Return 3.13%, Max Drawdown -92.97%, Sharpe 1.35. No conflicting bearish signals.
 
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
 ## Position Rationale
 
