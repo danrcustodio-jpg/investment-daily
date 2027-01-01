@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 237** &nbsp;·&nbsp; Updated: Dec 31 2026 08:20 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 238** &nbsp;·&nbsp; Updated: Jan 01 2027 01:30 AM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.79%** &nbsp; ($+7,358) |
-| SPY Benchmark | +2.19% &nbsp; ($+4,240 if 100% SPY) |
-| Alpha vs SPY | **+1.61%** &nbsp; ✅ Outperforming |
+| Portfolio P&L | **+3.81%** &nbsp; ($+7,382) |
+| SPY Benchmark | +2.21% &nbsp; ($+4,281 if 100% SPY) |
+| Alpha vs SPY | **+1.60%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $201,358 |
+| Current Value | $201,382 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,716 | +2.92% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,741 | +2.93% |
 
 ## Daily Equity Curve
 
@@ -189,32 +189,26 @@
 | 2026-12-29 | 📈 +3.77% | +4.05% | ❌ -0.28% |
 | 2026-12-30 | 📈 +3.78% | +2.91% | ✅ +0.87% |
 | 2026-12-31 | 📈 +3.79% | +2.19% | ✅ +1.60% |
+| 2027-01-01 | 📈 +3.81% | +2.21% | ✅ +1.60% |
 
 ## Strategy Advisor
 
-_Evaluated Dec 31 2026 08:20 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Jan 01 2027 01:30 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | RSI Oversold — Score 73.2, Win Rate 60.3%, Avg 5d Return 6.23%, Max Drawdown -56.68%, Shar… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | Keltner — Lower Channel Touch — Score 72.7, Win Rate 56.5%, Avg 5d Return 4.97%, Max Drawd… |
 | 🔴 HIGH | 🔍 NEW OPPORTUNITY | **CL=F** | ATR — Volatility Surge (Up) — Score 80.0, Win Rate 66.7%, Avg 5d Return 1.36%, Max Drawdow… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **MRVL** | Chaikin Money Flow — Bullish — Score 73.5, Win Rate 61.1%, Avg 5d Return 3.25%, Max Drawdo… |
 
 ### 🔍 NEW OPPORTUNITY — AERO-USD
 
-**Signal Analysis:** RSI Oversold — Score 73.2, Win Rate 60.3%, Avg 5d Return 6.23%, Max Drawdown -56.68%, Sharpe 3.76. 1 minor bearish signal(s), max confidence 72.7.
+**Signal Analysis:** Keltner — Lower Channel Touch — Score 72.7, Win Rate 56.5%, Avg 5d Return 4.97%, Max Drawdown -70.4%, Sharpe 2.71. 1 minor bearish signal(s), max confidence 72.7.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
 
 ### 🔍 NEW OPPORTUNITY — CL=F
 
 **Signal Analysis:** ATR — Volatility Surge (Up) — Score 80.0, Win Rate 66.7%, Avg 5d Return 1.36%, Max Drawdown -4.39%, Sharpe 2.21. 1 minor bearish signal(s), max confidence 70.3.
-
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
-
-### 🔍 NEW OPPORTUNITY — MRVL
-
-**Signal Analysis:** Chaikin Money Flow — Bullish — Score 73.5, Win Rate 61.1%, Avg 5d Return 3.25%, Max Drawdown -59.54%, Sharpe 2.26. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
