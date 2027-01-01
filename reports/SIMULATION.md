@@ -1,5 +1,5 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 238** &nbsp;·&nbsp; Updated: Jan 01 2027 01:30 AM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 238** &nbsp;·&nbsp; Updated: Jan 01 2027 08:17 PM
 
 ## Performance Summary
 
@@ -193,22 +193,29 @@
 
 ## Strategy Advisor
 
-_Evaluated Jan 01 2027 01:30 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Jan 01 2027 08:17 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | Keltner — Lower Channel Touch — Score 72.7, Win Rate 56.5%, Avg 5d Return 4.97%, Max Drawd… |
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **CL=F** | ATR — Volatility Surge (Up) — Score 80.0, Win Rate 66.7%, Avg 5d Return 1.36%, Max Drawdow… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | ATR — Volatility Surge (Up) — Score 75.3, Win Rate 52.9%, Avg 5d Return 13.34%, Max Drawdo… |
+| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **BTC-USD** | Awesome Oscillator — Bullish Zero Line — Score 58.9, Win Rate 61.5%, Avg 5d Return 0.69%, … |
+| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **SOXL** | Chaikin Money Flow — Bullish — Score 58.1, Win Rate 59.6%, Avg 5d Return 3.14%, Max Drawdo… |
 
 ### 🔍 NEW OPPORTUNITY — AERO-USD
 
-**Signal Analysis:** Keltner — Lower Channel Touch — Score 72.7, Win Rate 56.5%, Avg 5d Return 4.97%, Max Drawdown -70.4%, Sharpe 2.71. 1 minor bearish signal(s), max confidence 72.7.
+**Signal Analysis:** ATR — Volatility Surge (Up) — Score 75.3, Win Rate 52.9%, Avg 5d Return 13.34%, Max Drawdown -33.82%, Sharpe 3.22. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
 
-### 🔍 NEW OPPORTUNITY — CL=F
+### 🔍 NEW OPPORTUNITY — BTC-USD
 
-**Signal Analysis:** ATR — Volatility Surge (Up) — Score 80.0, Win Rate 66.7%, Avg 5d Return 1.36%, Max Drawdown -4.39%, Sharpe 2.21. 1 minor bearish signal(s), max confidence 70.3.
+**Signal Analysis:** Awesome Oscillator — Bullish Zero Line — Score 58.9, Win Rate 61.5%, Avg 5d Return 0.69%, Max Drawdown -4.27%, Sharpe 1.38. No conflicting bearish signals.
+
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
+
+### 🔍 NEW OPPORTUNITY — SOXL
+
+**Signal Analysis:** Chaikin Money Flow — Bullish — Score 58.1, Win Rate 59.6%, Avg 5d Return 3.14%, Max Drawdown -92.88%, Sharpe 1.35. No conflicting bearish signals.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
