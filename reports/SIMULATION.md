@@ -1,21 +1,21 @@
 # Portfolio Simulation 📈
-**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 238** &nbsp;·&nbsp; Updated: Jan 01 2027 08:38 PM
+**Started:** 2026-05-08 &nbsp;·&nbsp; **Day 239** &nbsp;·&nbsp; Updated: Jan 02 2027 01:46 AM
 
 ## Performance Summary
 
 | Metric | Value |
 |---|---|
-| Portfolio P&L | **+3.81%** &nbsp; ($+7,382) |
+| Portfolio P&L | **+3.82%** &nbsp; ($+7,406) |
 | SPY Benchmark | +2.21% &nbsp; ($+4,281 if 100% SPY) |
-| Alpha vs SPY | **+1.60%** &nbsp; ✅ Outperforming |
+| Alpha vs SPY | **+1.61%** &nbsp; ✅ Outperforming |
 | Total Capital | $194,000 |
-| Current Value | $201,382 |
+| Current Value | $201,406 |
 
 ## Position Breakdown
 
 | Ticker | Name | Status | Allocated | Current Price | P&L $ | P&L % |
 |---|---|---|---|---|---|---|
-| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,741 | +2.93% |
+| **CASH** | Cash / Money Market | ✅ OPEN | $195,642 | — | $+5,765 | +2.95% |
 
 ## Daily Equity Curve
 
@@ -190,28 +190,29 @@
 | 2026-12-30 | 📈 +3.78% | +2.91% | ✅ +0.87% |
 | 2026-12-31 | 📈 +3.79% | +2.19% | ✅ +1.60% |
 | 2027-01-01 | 📈 +3.81% | +2.21% | ✅ +1.60% |
+| 2027-01-02 | 📈 +3.82% | +2.21% | ✅ +1.61% |
 
 ## Strategy Advisor
 
-_Evaluated Jan 01 2027 08:38 PM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
+_Evaluated Jan 02 2027 01:46 AM · Tax rates: 32% short-term / 15% long-term · Slippage: 0.1% per trade_
 
 | Priority | Action | Ticker | Summary |
 |---|---|---|---|
-| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | ATR — Volatility Surge (Up) — Score 75.3, Win Rate 52.9%, Avg 5d Return 13.34%, Max Drawdo… |
-| 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **BTC-USD** | Awesome Oscillator — Bullish Zero Line — Score 58.9, Win Rate 61.5%, Avg 5d Return 0.69%, … |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **AERO-USD** | RSI Oversold — Score 73.4, Win Rate 61.4%, Avg 5d Return 6.77%, Max Drawdown -56.68%, Shar… |
+| 🔴 HIGH | 🔍 NEW OPPORTUNITY | **MRVL** | Chaikin Money Flow — Bullish — Score 73.5, Win Rate 61.1%, Avg 5d Return 3.25%, Max Drawdo… |
 | 🟡 MEDIUM | 🔍 NEW OPPORTUNITY | **SOXL** | Chaikin Money Flow — Bullish — Score 58.1, Win Rate 59.6%, Avg 5d Return 3.14%, Max Drawdo… |
 
 ### 🔍 NEW OPPORTUNITY — AERO-USD
 
-**Signal Analysis:** ATR — Volatility Surge (Up) — Score 75.3, Win Rate 52.9%, Avg 5d Return 13.34%, Max Drawdown -33.82%, Sharpe 3.22. No conflicting bearish signals.
+**Signal Analysis:** RSI Oversold — Score 73.4, Win Rate 61.4%, Avg 5d Return 6.77%, Max Drawdown -56.68%, Sharpe 3.98. 1 minor bearish signal(s), max confidence 72.7.
 
 **Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
 
-### 🔍 NEW OPPORTUNITY — BTC-USD
+### 🔍 NEW OPPORTUNITY — MRVL
 
-**Signal Analysis:** Awesome Oscillator — Bullish Zero Line — Score 58.9, Win Rate 61.5%, Avg 5d Return 0.69%, Max Drawdown -4.27%, Sharpe 1.38. No conflicting bearish signals.
+**Signal Analysis:** Chaikin Money Flow — Bullish — Score 73.5, Win Rate 61.1%, Avg 5d Return 3.25%, Max Drawdown -59.54%, Sharpe 2.26. 1 minor bearish signal(s), max confidence 77.2.
 
-**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$25,000 of $195,642 deployable. Entry slippage est. $25.
+**Tax & Cost:** New position — no tax on entry. Suggested allocation: ~$30,000 of $195,642 deployable. Entry slippage est. $30.
 
 ### 🔍 NEW OPPORTUNITY — SOXL
 
